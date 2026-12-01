@@ -51,7 +51,7 @@ FX-Map 可以一再複製並細分影像或圖案的輸入，並透過參數與�
 
 >[!TIP]
 >
-> 請參考專門的指南](../../../../function-graphs/fxmaps/fxmaps.md)，[進一步了解 FX-Map 的流程。
+> 請參考專門的指南[&#128279;](../../../../function-graphs/fxmaps/fxmaps.md)，進一步了解 FX-Map 的流程。
 
 >[!IMPORTANT]
 >

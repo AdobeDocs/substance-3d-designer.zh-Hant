@@ -27,7 +27,7 @@ ht-degree: 0%
 
 #### 圖表項目
 
-圖表項目是可放置在圖表檢視](../../../../interface/the-graph-view/the-graph-view.md)中節點[旁及周圍的輔助物件。在這三者中，Frame 提供最快且最大的好處，而 Comment 和 Navigation Pin 則更適合特定情境。
+圖表項目是可放置在圖表檢視[&#128279;](../../../../interface/the-graph-view/the-graph-view.md)中節點旁及周圍的輔助物件。在這三者中，Frame 提供最快且最大的好處，而 Comment 和 Navigation Pin 則更適合特定情境。
 
 #### 框架
 
@@ -106,7 +106,7 @@ ht-degree: 0%
 
 ### 解析度控制
 
-控制 Substance 圖](../../../../compositing-graphs/substance-compositing-graphs.md)的[解析度可能令人困惑，因此必須謹慎處理才能正確執行。犯錯可能導致嚴重影響效能，或產生品質低劣、無法使用的結果。
+控制 Substance 圖[&#128279;](../../../../compositing-graphs/substance-compositing-graphs.md)的解析度可能令人困惑，因此必須謹慎處理才能正確執行。犯錯可能導致嚴重影響效能，或產生品質低劣、無法使用的結果。
 
 [要完全理解這個主題，請務必了解絕對輸出大小與相對輸出大小。](../../../../compositing-graphs/output-size/output-size.md)
 

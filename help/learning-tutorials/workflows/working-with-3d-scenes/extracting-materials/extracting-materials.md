@@ -30,7 +30,7 @@ ht-degree: 0%
 * 在所選位置建立以材料命名的物質圖。
 * 每個材質使用的材質都會建立一個 [點陣圖資源](../../../../resources/bitmap-resource/bitmap-resource.md) ，並放置在以材質命名的資料夾中，位於「資源」資料夾下方。
 * 在圖表中， [為每個位圖資源建立點陣](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 圖節點，並自動連接到 [材料屬性後使用貼圖設定的輸出](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點。
-* 如果同一材質的每個通道都用來驅動不同的材質屬性（稱為[通道封裝](../../../essentials/glossary/glossary.md#c)[），系統會自動加入灰階轉換](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)節點以選擇適當的通道。
+* 如果同一材質的每個通道都用來驅動不同的材質屬性（稱為[通道封裝](../../../essentials/glossary/glossary.md#c) [），系統會自動加入灰階轉換](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)節點以選擇適當的通道。
 * 圖表會自動與材質連結，其外觀在你對圖表進行編輯之前不會改變。
 
 <table>

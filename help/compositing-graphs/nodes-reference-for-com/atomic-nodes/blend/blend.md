@@ -32,7 +32,7 @@ ht-degree: 0%
 
 使用指定的混合模式及可選遮色片將兩張影像合併。
 
-它是所有 Atomic 節點中最有用的節點，幾乎你在 Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 裡[建立的任何圖形都會利用這個節點。
+它是所有 Atomic 節點中最有用的節點，幾乎你在 Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 裡建立的任何圖形都會利用這個節點。
 
 </td>
 </tr>
@@ -46,11 +46,11 @@ ht-degree: 0%
 </tr>
 </table>
 
-它的功能類似於在 Substance 3D Painter](https://www.adobe.com/products/substance3d-painter.html) 或 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html) 中，兩個層層彼此相疊[，並依照你在頂層設定的混合模式混合。
+它的功能類似於在 Substance 3D Painter[&#128279;](https://www.adobe.com/products/substance3d-painter.html) 或 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html) 中，兩個層層彼此相疊，並依照你在頂層設定的混合模式混合。
 
 >[!TIP]
 >
-> 在此專屬頁面](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)中了解混合節點[中可用的混合模式。
+> 在此專屬頁面[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)中了解混合節點中可用的混合模式。
 
 
 
@@ -59,7 +59,7 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>不透明度</b> *浮動* | 前景圖層與背景融合的不透明度。 它獨立於不透明度輸入運作，並作為額外的乘數。 |
-| <b>混合模式</b> *整數*[靜態](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 設定要使用的混合操作。   請參閱專門介紹混合模式](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)的[頁面。 |
+| <b>混合模式</b> *整數*[靜態](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 設定要使用的混合操作。   請參閱專門介紹混合模式[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)的頁面。 |
 | <b>Alpha 混合</b> *整數*[靜態](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 決定當色彩輸入具有 Alpha 通道時的混合行為：<ul data-preserve-html="true"> <li data-preserve-html="true">使用來源 alpha</li> <li data-preserve-html="true">忽略 alpha</li> <li data-preserve-html="true">直線 alpha 混合</li> <li data-preserve-html="true">預乘 alpha 混合</li> </ul> |
 | <b>作物面積</b> *Float4* [靜態](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 允許設定自訂裁切區域，使其行為類似額外的不透明度遮色片。 任何被裁切的區域都只會顯示背景。 |
 

@@ -21,7 +21,7 @@ ht-degree: 0%
 
 ![處理 3D 場景](working-with-3d-scenes.resources/workingWith3DScenes.png "處理 3D 場景"){zoomable="yes"}
 
-Designer 讓你載入 [3D 場景](../../essentials/glossary/glossary.md#0-9) ，在情境中處理材質。 您可以在此](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到支援的 3D 場景[檔案格式清單。
+Designer 讓你載入 [3D 場景](../../essentials/glossary/glossary.md#0-9) ，在情境中處理材質。 您可以在此[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到支援的 3D 場景檔案格式清單。
 
 在情境中工作涉及 [覆](overriding-scene-materials/overriding-scene-materials.md) 寫場景中的 [某個材質](../../essentials/glossary/glossary.md#m) ，以 Designer 撰寫的材質取代它。\
 你可以從頭開始，使用 Designer 中可用的任何 Substance 圖表範本，或 [從 3D 場景的材質中擷取數值與紋理](extracting-materials/extracting-materials.md) 作為起點。
@@ -40,7 +40,7 @@ Designer 讓你載入 [3D 場景](../../essentials/glossary/glossary.md#0-9) ，
 
 * <b>材質：</b> 場景中使用的所有材質都可以被 [Designer 建立的複本覆蓋](overriding-scene-materials/overriding-scene-materials.md) 。 你可以編輯 [該複本的材質屬性](../../../interface/3d-view/material-properties/material-properties.md) ，使用來自 Substance 圖表的原始值或紋理。
 * <b>網格：</b> 幾何體可以直接在視窗中選擇，或從 [場景瀏覽器](../../../interface/3d-view/scene-browser/scene-browser.md)中選取，以存取其材質操作（[覆蓋](overriding-scene-materials/overriding-scene-materials.md)、 [重置](overriding-scene-materials/overriding-scene-materials.md)、 [擷取至實體圖](extracting-materials/extracting-materials.md)）。
-* <b>燈光：</b>場景瀏覽器中可[](../../../interface/3d-view/scene-browser/scene-browser.md)停用場景中的所有燈光。
+* <b>燈光：</b>場景瀏覽器中可[&#128279;](../../../interface/3d-view/scene-browser/scene-browser.md)停用場景中的所有燈光。
 * <b>攝影機：</b> 在場景中偵測到的任何攝影機，都會作為預設加入設計師新增的攝影機。
 
 ![3D 場景](working-with-3d-scenes.resources/loaded3DScene.png "內容 3D 場景內容"){zoomable="yes"}
@@ -131,9 +131,9 @@ Designer 對其 3D 場景使用美元描述。 其版面配置可在場景瀏覽
 
 儲存的場景狀態也可以作為 3D 視圖的預設狀態，因此每當建立新的 3D 視圖時，該狀態都會被使用。 如果你想在 Sphere 2-Tiles 網格上預設預覽材質，且平鋪值為 2 且有特定環境貼圖，這很有用。
 
-與場景狀態檔相關的動作位於 3D 檢視的場景選單中，並在此處有[](../../../interface/3d-view/3d-view.md)詳細說明。
+與場景狀態檔相關的動作位於 3D 檢視的場景選單中，並在此處有[&#128279;](../../../interface/3d-view/3d-view.md)詳細說明。
 
-場景狀態檔案使用 XML 格式，若專案設定中有別名，則會使用[別名](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)。](../../../interface/preferences-window/project-settings/project-settings.md)[
+場景狀態檔案使用 XML 格式，若專案設定中有別名，則會使用[別名](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)。[&#128279;](../../../interface/preferences-window/project-settings/project-settings.md)
 
 >[!NOTE]
 >

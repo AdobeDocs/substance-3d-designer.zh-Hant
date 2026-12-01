@@ -25,7 +25,7 @@ SDF 函數是 Substance 函數圖，將工具組中可用的 SDF 節點組合在
 
 作為起點，請記住基本工作流程如下：
 
-1. 在 3D 檢視](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md)器節點中撰寫 SDF 函數[以視覺化結果。
+1. 在 3D 檢視[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md)器節點中撰寫 SDF 函數以視覺化結果。
 2. 將最終函數圖複製（或 [實](../../essentials/glossary/glossary.md#i)例化）到支援 SDF 函數的節點（例如 [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md)）的 SDF 函數參數中。
 
 <img style="display: block; margin: auto;" src="working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="Substance 3D Designer 中 3D SDF 功能節點的動態圖" />
@@ -95,7 +95,7 @@ SDF 函數節點設計用於專用的 Substance 函數圖，因此僅在該圖�
 
 與 Substance 函數圖中的所有節點一樣，SDF 函數節點沒有參數，只有作為參數使用的輸入連接器。
 
-要設定這些輸入的值，可以使用 Float、Float3 **和** Integer3 **等常數節點](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)**。 ****[\
+要設定這些輸入的值，可以使用 Float、Float3 **和** Integer3 **等常數節點[&#128279;](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)**。 **&#x200B;**\
 您可以透過節點選單以慣常方式建立這些，或是從連接器拖曳新連線，以利用篩選出符合類型節點的清單。
 
 大多數 SDF 函數節點的輸入連接器都有預設值，並會在其工具提示中揭露。
@@ -179,7 +179,7 @@ SDF 函數的基本組件，讓你能創造基本形狀，如球體、方框、�
 這些節點讓你能組合並修改使用原語建立的形狀。 它們包括：
 * **直布林** 運算子，如 [Union](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-union/3d-sdf-op-union.md)、 [Intersection](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection/3d-sdf-op-intersection.md) 和 [Subtraction](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-subtraction/3d-sdf-op-subtraction.md) ，讓你以不同方式組合形狀。
 * **變形布林** 運算子，如 [圓角](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-rounding/3d-sdf-op-rounding.md) 與 [變形](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-morph/3d-sdf-op-morph.md) ，讓你能將形狀與混合效果結合。
-* **其他專門**&#x200B;操作工具，如 [Shell 和 [Symmetry](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-shell/3d-sdf-op-shell.md)](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-symmetry/3d-sdf-op-symmetry.md)，讓你修改和/或複製形狀。
+* **其他專門**&#x200B;操作工具，如 [&#128279;](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-symmetry/3d-sdf-op-symmetry.md)Shell 和 [Symmetry](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-shell/3d-sdf-op-shell.md)，讓你修改和/或複製形狀。
 
 +++ 節點
 
@@ -201,7 +201,7 @@ SDF 函數的基本組件，讓你能創造基本形狀，如球體、方框、�
 
 ### 變換
 
-形狀可以透過多種方式變換，例如平移、旋轉、縮放、[扭曲](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-twist/3d-sdf-transform-twist.md)等。](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-scale/3d-sdf-transform-scale.md)[](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-rotate/3d-sdf-transform-rotate.md)[](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-offset/3d-sdf-transform-offset.md)[
+形狀可以透過多種方式變換，例如平移、旋轉、縮放、[扭曲](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-twist/3d-sdf-transform-twist.md)等。[&#128279;](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-scale/3d-sdf-transform-scale.md) [&#128279;](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-rotate/3d-sdf-transform-rotate.md) [&#128279;](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-offset/3d-sdf-transform-offset.md)
 這些節點讓你透過變換定義曲面的空間*本身來執行這些轉換*。
 
 這個空間被稱為 ，請 `P`繼續閱讀下一節，以進一步了解這代表什麼以及空間轉換是如何運作的。
@@ -227,7 +227,7 @@ SDF 函數的基本組件，讓你能創造基本形狀，如球體、方框、�
 您可以定義基本材質屬性：顏色、粗糙度與金屬度，用於 3D 檢視器節點的直接視覺化，或作為 Shape splatter v2 節點材質工作的基礎。\
 您也可以為形狀的不同部分指派材料 ID，以區分它們。
 
-以下了解更多[](#material-id)關於這些節點應用的資訊。
+以下了解更多[&#128279;](#material-id)關於這些節點應用的資訊。
 
 +++ 節點
 
@@ -265,13 +265,13 @@ SDF 函數的基本組件，讓你能創造基本形狀，如球體、方框、�
 
 在 3D 檢視器節點的情境下完成 SDF 函式後，你可以複製整個函式並貼到 [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點，作為該節點的形狀產生器。
 
-將 Shape type **參數設**&#x200B;為 `SDF function`，然後前往 **Pattern SDF 函數**&#x200B;參數，點擊&#x200B;**編輯函數**按鈕以開啟該參數的功能圖。
+將 Shape type **參數設**&#x200B;為 `SDF function`，然後前往 **Pattern SDF 函數**&#x200B;參數，點擊&#x200B;**編輯函數**&#x200B;按鈕以開啟該參數的功能圖。
 接著你可以將從 3D 檢視器節點複製的函式貼到該圖表中。 （別忘了再次設定函數圖的輸出節點！）
 
-請確保調整 **SDF 邊界框架大小**&#x200B;參數，使其與你在 3D 檢視器節點中使用的邊界框架](#the-bounding-frame)相符[，並確保形狀繪製正確。
+請確保調整 **SDF 邊界框架大小**&#x200B;參數，使其與你在 3D 檢視器節點中使用的邊界框架[&#128279;](#the-bounding-frame)相符，並確保形狀繪製正確。
 
 ![working-with-sdf-shape-splatter-v2.png](working-with-sdf-functions.resources/working-with-sdf-shape-splatter-v2.png)\
-*形狀濺射 v2，且形狀&#x200B;**類型**設為 `SDF function`。 請注意&#x200B;**，SDF 的邊界框架尺寸**已調整以符合該形狀。*
+*形狀濺射 v2，且形狀&#x200B;**類型**&#x200B;設為 `SDF function`。 請注意&#x200B;**，SDF 的邊界框架尺寸**&#x200B;已調整以符合該形狀。*
 
 >[!TIP]
 > 
@@ -280,11 +280,11 @@ SDF 函數的基本組件，讓你能創造基本形狀，如球體、方框、�
 > 這帶來多項好處：
 > * 你對函式所做的任何更新都會反映在兩個節點上，無需再複製貼上。 這對於複雜形狀來說，是一大提升生活品質的好方法。
 > * 圖表可以有一個描述性的名稱，在實例節點中可見，這會讓你使用自己的 SDF 形狀庫更易管理，圖表也更易讀。
-> * 你可以為函數圖建立輸入，並搭配 Get](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 節點使用[。這些輸入會在實例節點中以輸入連接器的形式顯示，讓你輕鬆做出形狀的變化。
+> * 你可以為函數圖建立輸入，並搭配 Get[&#128279;](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 節點使用。這些輸入會在實例節點中以輸入連接器的形式顯示，讓你輕鬆做出形狀的變化。
 
 ### 材料識別碼
 
-SDF 形狀可以被指派一個材質 ID，這是一個整數值，可以用來區分形狀的各部分，並在 3D 檢視器和](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點中為它們[指派不同的材質。
+SDF 形狀可以被指派一個材質 ID，這是一個整數值，可以用來區分形狀的各部分，並在 3D 檢視器和[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點中為它們指派不同的材質。
 
 請注意，具有不同材質 ID 的表面會在混合形狀上以硬邊分割，如下範例所示。
 
@@ -316,7 +316,7 @@ SDF 形狀可以被指派一個材質 ID，這是一個整數值，可以用來�
 
 [設定顏色](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-color/set-color.md)、[設定粗糙度](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)與[設定金屬度](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-metalness/set-metalness.md)節點可讓您在 SDF 函數中為形狀定義這些材質屬性。
 
-接著，當該 SDF 函式作為 Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點的形狀類型[時，這些材質屬性將以 SDF 顏色&#x200B;**、** SDF 粗糙度&#x200B;**及** SDF 金屬度&#x200B;**輸出的映射**&#x200B;形式提供。這些地圖可以作為使用其他節點進行更複雜材料工作的基礎。
+接著，當該 SDF 函式作為 Shape splatter v2[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點的形狀類型時，這些材質屬性將以 SDF 顏色&#x200B;**、** SDF 粗糙度&#x200B;**及** SDF 金屬度&#x200B;**輸出的映射**&#x200B;形式提供。這些地圖可以作為使用其他節點進行更複雜材料工作的基礎。
 
 請注意，與材質 ID 不同，數值會 *以漸層形式在* 混合形狀間插值，如下方範例所示。
 

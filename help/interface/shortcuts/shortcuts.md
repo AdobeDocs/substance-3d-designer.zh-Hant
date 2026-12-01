@@ -149,7 +149,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
-> 請參閱本文件的本頁](../the-graph-view/link-creation-modes/link-creation-modes.md)，了解連結建立模式[。
+> 請參閱本文件的本頁[&#128279;](../the-graph-view/link-creation-modes/link-creation-modes.md)，了解連結建立模式。
 
 ### 2D 視圖
 

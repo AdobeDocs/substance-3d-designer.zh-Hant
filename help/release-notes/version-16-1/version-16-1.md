@@ -99,7 +99,7 @@ ht-degree: 0%
 
 ## Illustrator 檔案匯入
 
-直接將您的向量藝術作品帶到 Designer 中！ Adobe Illustrator 檔案（`.ai`）現在[可以像 Photoshop 文件](../../resources/psd-resource/psd-resource.md)一樣，作為點陣圖資源](../../resources/ai-artboard-resource/ai-artboard-resource.md)[使用。
+直接將您的向量藝術作品帶到 Designer 中！ Adobe Illustrator 檔案（`.ai`）現在[可以像 Photoshop 文件](../../resources/psd-resource/psd-resource.md)一樣，作為點陣圖資源[&#128279;](../../resources/ai-artboard-resource/ai-artboard-resource.md)使用。
 
 標誌、貼紙、標籤、圖案......繼續在 Illustrator 中設計，並以你的作品作為無盡材質變化的起點。
 

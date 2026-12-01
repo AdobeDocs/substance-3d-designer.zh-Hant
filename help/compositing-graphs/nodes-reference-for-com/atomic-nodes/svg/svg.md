@@ -51,15 +51,15 @@ ht-degree: 0%
 
 >[!TIP]
 >
-> 產生或匯入的 SVG 影像可以使用 2D 檢視](../../../../interface/2d-view/2d-view.md)停靠區中的[向量編輯工具](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)進行編輯[。
+> 產生或匯入的 SVG 影像可以使用 2D 檢視[&#128279;](../../../../interface/2d-view/2d-view.md)停靠區中的[向量編輯工具](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)進行編輯。
 
 >[!IMPORTANT]
 >
 > 此節點依賴外部資源，因此在操作時需注意幾點：
 > 
 > * SVG 節點可以回傳顏色或灰階，但預設為顏色，即使資源是灰階向量。 這會影響圖表的效能與複雜度，因此如有需要，請務必切換到「灰階」 [色彩模式](#parameters) 。
-> * 刪除 SVG 節點並不會[刪除套件](../../../../learning-tutorials/essentials/glossary/glossary.md#p)中的 [SVG 資源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)，您必須在檔案管理器](../../../../interface/the-explorer-window/the-explorer-window.md)中[手動操作。
-> * SVG 形狀會被 [鑲](../../../../learning-tutorials/essentials/glossary/glossary.md#t) 嵌成幾何/多邊形，然後 *光柵化* ，以便在 Substance 圖形中作為點陣圖使用。 用於這些運算的技術不支援多種向量屬性，例如輪廓。 在這裡了解更多關於這些限制的[](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)資訊。
+> * 刪除 SVG 節點並不會[刪除套件](../../../../learning-tutorials/essentials/glossary/glossary.md#p)中的 [SVG 資源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)，您必須在檔案管理器[&#128279;](../../../../interface/the-explorer-window/the-explorer-window.md)中手動操作。
+> * SVG 形狀會被 [鑲](../../../../learning-tutorials/essentials/glossary/glossary.md#t) 嵌成幾何/多邊形，然後 *光柵化* ，以便在 Substance 圖形中作為點陣圖使用。 用於這些運算的技術不支援多種向量屬性，例如輪廓。 在這裡了解更多關於這些限制的[&#128279;](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)資訊。
 
 >[!WARNING]
 >
@@ -67,7 +67,7 @@ ht-degree: 0%
 > 
 > 用於這些運算的技術不支援多種向量屬性，例如輪廓。
 > 
-> 在這裡了解更多關於這些限制的[](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)資訊。
+> 在這裡了解更多關於這些限制的[&#128279;](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)資訊。
 
 
 ## 參數
@@ -75,12 +75,12 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>色彩模式</b> *布林* | 決定節點的輸出類型，要以彩色或灰階回傳。 |
-| <b>背景顏色</b> *色彩/灰階* | 設定輸出影像的背景顏色，或用於未被向量形狀覆蓋的區域。   *當「背景](#inputs)」輸入連接時，會被覆寫[。* |
-| <b>PKG 資源路徑</b> *String* | 節點所參考的 SVG 資源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)路徑[。建議不要手動輸入，而是從資源總管複製資源貼到參數文字欄位，或直接從總管](../../../../interface/the-explorer-window/the-explorer-window.md)拖放點陣圖資源[到圖表中的 SVG 節點。 |
+| <b>背景顏色</b> *色彩/灰階* | 設定輸出影像的背景顏色，或用於未被向量形狀覆蓋的區域。   *當「背景[&#128279;](#inputs)」輸入連接時，會被覆寫。* |
+| <b>PKG 資源路徑</b> *String* | 節點所參考的 SVG 資源[&#128279;](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)路徑[。建議不要手動輸入，而是從資源總管複製資源貼到參數文字欄位，或直接從總管](../../../../interface/the-explorer-window/the-explorer-window.md)拖放點陣圖資源到圖表中的 SVG 節點。 |
 
 ## 向量編輯工具
 
-向量形狀可以在 Designer 中進行編輯。 在此區](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)段中進一步了解編輯工具[。
+向量形狀可以在 Designer 中進行編輯。 在此區[&#128279;](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)段中進一步了解編輯工具。
 
 ## 輸入連接器
 

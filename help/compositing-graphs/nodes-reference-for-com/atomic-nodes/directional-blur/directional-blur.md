@@ -46,7 +46,7 @@ ht-degree: 1%
 </tr>
 </table>
 
-與「模糊」類似，它同樣是較快且品質較低的操作。 Anisotropic Blur](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了一個[更長且品質更高的替代方案，但需在性能上做出取捨
+與「模糊」類似，它同樣是較快且品質較低的操作。 Anisotropic Blur[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了一個更長且品質更高的替代方案，但需在性能上做出取捨
 
 
 ## 方向性與各向異性模糊
@@ -84,7 +84,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* [](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要處理的影像。 |
+| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* [&#128279;](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要處理的影像。 |
 
 
 ## 範例

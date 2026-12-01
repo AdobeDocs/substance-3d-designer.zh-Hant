@@ -19,13 +19,13 @@ ht-degree: 0%
 
 # 概觀
 
-在某些情況下，Substance 3D 資產（SBSAR）](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的[總檔案大小可能是一個重要因素。本頁涵蓋幾個在嘗試減小檔案大小時需注意的重要領域與設定。
+在某些情況下，Substance 3D 資產（SBSAR）[&#128279;](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的總檔案大小可能是一個重要因素。本頁涵蓋幾個在嘗試減小檔案大小時需注意的重要領域與設定。
 
 檔案大小主要由 [嵌入的點陣圖決定。](../../../../resources/bitmap-resource/bitmap-resource.md) 這些檔案會連結、嵌入或烘焙，並作為資源加入  [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 檔案（SBS）。 只有在圖形中使用，也就是直接或透過節點鏈連接到輸出的點陣圖，才會發佈在 Substance 3D 資產中。 在 Substance 3D 檔案中，點陣圖對檔案大小沒有影響，因為所有點陣圖資源仍儲存在檔案外部。
 
 >[!IMPORTANT]
 >
-> 請確保所有 Bitmap](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點的輸出大小](../../../../compositing-graphs/output-size/output-size.md)屬性都設定為 *Absolute [* 繼承方法](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)。[[若非如此，其參考 [的 Bitmap 資源](../../../../resources/bitmap-resource/bitmap-resource.md) 會在已發佈的 Substance 3D 資產檔案中以預設的 256\*256 解析度儲存，這會影響*&#x200B;一個或多個輸出的品質* 。
+> 請確保所有 Bitmap[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點的輸出大小[&#128279;](../../../../compositing-graphs/output-size/output-size.md)屬性都設定為 *Absolute [* 繼承方法](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)。若非如此，其參考 [的 Bitmap 資源](../../../../resources/bitmap-resource/bitmap-resource.md) 會在已發佈的 Substance 3D 資產檔案中以預設的 256\*256 解析度儲存，這會影響*&#x200B;一個或多個輸出的品質* 。
 
 ## 檔案大小因子
 
