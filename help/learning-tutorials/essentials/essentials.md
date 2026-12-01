@@ -2,7 +2,7 @@
 title: 基本知識
 description: 設計>學習中心>必備知識
 hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -14,14 +14,14 @@ ht-degree: 0%
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![關鍵概念](essentials.resources/essentials-key-concepts-card.png)](key-concepts/substance-graph-key-concepts.md)
 
 在 Designer 中成功運作，依賴於對某些核心概念的良好理解，例如子圖、繼承與參數暴露。
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![最佳實務](essentials.resources/essentials-best-practices-card.png)](best-practices/best-practices.md)
 
@@ -33,16 +33,16 @@ ht-degree: 0%
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![詞彙表](essentials.resources/essentials-glossary-card.png)](glossary/glossary.md)
 
 一套與 Designer 工作相關的術語與定義集合。
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/tw/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 深入了解物理基礎渲染（PBR）及其原理在撰寫素材時的應用。
 
