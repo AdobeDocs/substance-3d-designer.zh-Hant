@@ -42,7 +42,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/tw/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 深入了解物理基礎渲染（PBR）及其原理在撰寫素材時的應用。
 
