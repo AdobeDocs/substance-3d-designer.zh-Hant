@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
-description: 使用方向模糊節點，將模糊效果套用特定方向，以產生動態模糊和條紋效果。
+description: 使用「方向模糊」節點在特定方向套用模糊效果，以創造動態模糊與條紋效果。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Directional blur
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 方向模糊
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 1%
@@ -22,16 +23,16 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子節點：方向模糊](directional-blur.resources/comp_dirmotionblur_1.png "原子節點：方向模糊"){width="100%"}
+![原子節點：方向模糊](../atomic-nodes.resources/comp_dirmotionblur.png "原子節點：方向模糊"){width="200px"}
 
 <b>收錄於：</b> 原子節點
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
 
-根據強度圖，在指定方向施加模糊效果。
+依照強度貼圖在指定方向套用模糊。
 
-此節點執行類似動態模糊的操作。 與一般[「模糊](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blur/blur.md)」節點不同，後者在所有方向均勻模糊，「方向模糊」則是依照使用者定義的角度運作。
+此節點對輸入執行類似動態模糊的操作。 與一般[「模糊](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blur/blur.md)」節點不同，後者會在所有方向均勻模糊，「方向模糊」則沿使用者定義的角度運作。
 
 </td>
 </tr>
@@ -45,12 +46,12 @@ ht-degree: 1%
 </tr>
 </table>
 
-與「模糊」類似，它也是一種較快且品質較低的操作。 Anisotropic Blur[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了更長且高品質的替代方案，並在性能上有所取捨
+與「模糊」類似，它同樣是較快且品質較低的操作。 Anisotropic Blur[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了一個更長且品質更高的替代方案，但需在性能上做出取捨
 
 
-## 方向性模糊與各向異性模糊
+## 方向性與各向異性模糊
 
-下方這些圖片展示了方向模糊與[各向異性模糊](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 在相同輸入形狀下的影響，參數相似。 各向異性模糊設定為全各向異性且高品質。
+下方圖片顯示在同一輸入形狀上，方向模糊與[各向異性模糊](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 的效果，且參數相似。 各向異性模糊已設定為全各向異性且高品質。
 
 <table>
 <tr style="border: 0;">
@@ -65,7 +66,7 @@ ht-degree: 1%
 
 <b>各向異性模糊</b>
 
-![各向異性模糊比較](directional-blur.resources/aniso-01.png "各向異性模糊比較"){zoomable="yes"}
+![各向異性模糊比較](directional-blur.resources/aniso-01.png "各向性模糊比較"){zoomable="yes"}
 
 </td>
 </tr>
@@ -76,14 +77,14 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>強度</b> *浮標* | 設定模糊半徑以像素為單位。 |
-| <b>角度</b> *浮標* | 模糊效果的方向是順時針方向，從水平方向開始——即方向向量（1， 0）。 |
+| <b>強度</b> *浮動* | 設定模糊半徑（以像素為單位）。 |
+| <b>角度</b> *浮動* | 模糊效果的方向，以順時針方向（從水平開始）的圈數表示——即方向向量（1， 0）。 |
 
 ## 輸入連接器
 
 |  |  |
 | --- | --- |
-| <b>輸入</b> *灰階/彩色* [原色](../../../../glossary/glossary.md) | 要處理的影像。 |
+| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* [&#128279;](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要處理的影像。 |
 
 
 ## 範例
