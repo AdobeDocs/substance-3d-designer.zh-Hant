@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/system-requirements.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/getting-started/system-requirements.html"
 breadcrumb-title: ""
 description: 請檢視 Substance 3D Designer 的系統需求，確保您的電腦符合所需規格。
 helpx_creative_field: ""
@@ -75,7 +75,7 @@ ht-degree: 0%
 >
 > **TDR（僅限 Windows）**
 >
-> 為了在 GPU 上執行大量運算時達到最佳整體穩定性——例如渲染複雜圖表、以 3D 視圖渲染、從 3D 視圖匯出場景等——強烈建議確保&#x200B;**逾時偵測與恢復（TDR）**&#x200B;值符合本頁[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)文件中的建議。
+> 為了在 GPU 上執行大量運算時達到最佳整體穩定性——例如渲染複雜圖表、以 3D 視圖渲染、從 3D 視圖匯出場景等——強烈建議確保&#x200B;**逾時偵測與恢復（TDR）**&#x200B;值符合本頁[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)文件中的建議。
 
 ## 不支援的配置
 
@@ -105,7 +105,7 @@ ht-degree: 0%
 
 以下是應用程式無問題執行所需的最低 GPU 驅動程式版本清單。 隨著新版本推出，此清單可能會有所變動。
 
-要下載新驅動程式，請參考： [GPU 的驅動程式](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers)已過時。
+要下載新驅動程式，請參考： [GPU 的驅動程式](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers)已過時。
 
 | 作業系統 | NVIDIA | AMD | Intel |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ ht-degree: 0%
 
 **DXR** 要求以下最低配置：
 
-* **Windows 10** 版本 1809，請參閱 [此頁面](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) 以取得更多資訊
+* **Windows 10** 版本 1809，請參閱 [此頁面](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/features/gpu-raytracing) 以取得更多資訊
 * **搭載 Pascal 架構** 的 GPU（Nvidia GeForce 10XX）
 
 >[!TIP]
@@ -131,7 +131,7 @@ ht-degree: 0%
 
 ## 使用平板
 
-Windows 平&#x200B;**&#x200B;**&#x200B;板使用者應套用以下頁面所述的設定，以獲得最可靠的使用體驗：[設定筆與平板](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets)。
+Windows 平&#x200B;**&#x200B;**&#x200B;板使用者應套用以下頁面所述的設定，以獲得最可靠的使用體驗：[設定筆與平板](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets)。
 
 ## 語言
 

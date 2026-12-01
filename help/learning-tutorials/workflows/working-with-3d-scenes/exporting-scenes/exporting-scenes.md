@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes/exporting-scenes.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/working-with-3d-scenes/exporting-scenes.html"
 breadcrumb-title: ""
 description: 使用 3D 檢視場景選單中的匯出場景動作，匯出所有編輯皆在 Designer 中完成的 3D 場景。
 helpx_creative_field: ""

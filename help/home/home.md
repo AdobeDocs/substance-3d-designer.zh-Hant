@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: 了解如何使用 Substance 3D Designer 以節點式工作流程創建程序化材質、貼圖與 3D 資產。
 helpx_creative_field: ""
@@ -30,7 +30,7 @@ ht-degree: 2%
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
-[Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 是一款材質製作軟體，能讓你&#x200B;**利用**&#x200B;節點圖&#x200B;**從程序化圖案與噪音產生紋理**。它還包含強大的 3D 場景視覺化解決方案與 **烘焙材質**。
+[Substance 3D Designer](https://www.adobe.com/tw/products/substance3d-designer.html) 是一款材質製作軟體，能讓你&#x200B;**利用**&#x200B;節點圖&#x200B;**從程序化圖案與噪音產生紋理**。它還包含強大的 3D 場景視覺化解決方案與 **烘焙材質**。
 
 </td>
 </tr>

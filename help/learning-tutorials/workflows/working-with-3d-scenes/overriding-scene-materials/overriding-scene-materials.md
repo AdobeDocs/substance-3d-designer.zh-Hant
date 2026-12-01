@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes/overriding-scene-materials.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/working-with-3d-scenes/overriding-scene-materials.html"
 breadcrumb-title: ""
 description: 在 3D 場景中覆寫現有材質，以您自己的 Substance 材質進行測試與預覽。
 helpx_creative_field: ""

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
 breadcrumb-title: ""
 description: ""
 helpx_creative_field: ""
@@ -61,7 +61,7 @@ ht-degree: 0%
 | <b>識別碼</b> *String* | 輸出的唯一識別碼。 此屬性不能留空，且不得包含特殊字元或空格。   識別碼用於節點標籤，且「Label」屬性留空。 它也可能用來命名 [匯出的材質](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)。 |
 | <b>描述</b> *String* | 作為輸出工具提示的可選說明是 Substance 圖表。 |
 | <b>標籤</b> *String* | 此標籤用於輸出節點，以及代表此圖的實例節點[&#128279;](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中對應的連接器。標籤可能包含空格和特殊字元。 |
-| <b>使用者資料</b> *String* | 可用於特定篩選操作的選用元資料。 [Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) 利用這些資料來 [驅動部分功能](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/user-data)。 |
+| <b>使用者資料</b> *String* | 可用於特定篩選操作的選用元資料。 [Substance 3D Painter](https://www.adobe.com/tw/products/substance3d/apps/painter.html) 利用這些資料來 [驅動部分功能](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/content/creating-custom-effects/user-data)。 |
 | <b>團體</b> *String* | 用於將輸出群組在一起的屬性，適用於 Designer [的連結建立模式](../../../../interface/the-graph-view/link-creation-modes/link-creation-modes.md)。   具有相同「群組」屬性的輸出在「Compact Material」連結建立模式中會以單一連線呈現。 |
 
 ## 整合屬性
