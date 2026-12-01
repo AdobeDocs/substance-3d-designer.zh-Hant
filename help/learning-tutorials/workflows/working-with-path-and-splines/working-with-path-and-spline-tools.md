@@ -11,7 +11,7 @@ title: 使用路徑樣條工具
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ ht-degree: 0%
 
 當您將這兩種設定中的任何一項調整為建議狀態時，應該會注意到顯著的效能提升。
 
-![資料庫](working-with-path-and-spline-tools.resources/PathsTools.jpg "中的路徑工具資料庫中的路徑工具")
+![資料庫](working-with-path-and-spline-tools.resources/PathsTools.jpg "中的路徑工具資料庫中的路徑工具"){align="center" width="80%" zoomable="yes"}
 
 ## 路徑工具
 
@@ -96,7 +96,7 @@ ht-degree: 0%
 或者，也可以使用 [「遮罩到路徑](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 」節點從灰階影像中擷取路徑。\
 這是目前唯一能產生複雜形狀的方法，並且讓你能利用整個 Substance 圖形節點[&#128279;](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)的函式庫，產生最終會轉換成路徑的形狀。
 
-![路徑生成節點](working-with-path-and-spline-tools.resources/paths_generation.png "路徑生成節點"){width="600px"}
+![路徑生成節點](working-with-path-and-spline-tools.resources/paths_generation.png "路徑生成節點"){align="center" width="80%" zoomable="yes"}
 
 ### 編輯路徑
 
@@ -136,7 +136,7 @@ ht-degree: 0%
 
 <b>遮罩>遮罩到路徑>路徑到樣條</b>
 
-![路徑到樣條](working-with-path-and-spline-tools.resources/paths_to_spline.png "曲線路徑 路徑到樣條曲線")
+![路徑到樣條](working-with-path-and-spline-tools.resources/paths_to_spline.png "曲線路徑 路徑到樣條曲線"){align="center" width="80%" zoomable="yes"}
 
 ### 路徑格式規範
 
@@ -145,7 +145,7 @@ ht-degree: 0%
 
 您可以使用此規範製作自己的節點，並充分利用 [Paths 頂點處理器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) 節點。
 
-![函式庫中的樣條工具函](working-with-path-and-spline-tools.resources/SplineTools.jpg "式庫中的樣條工具")
+![函式庫中的樣條工具函](working-with-path-and-spline-tools.resources/SplineTools.jpg "式庫中的樣條工具"){align="center" width="80%" zoomable="yes"}
 
 ## 花鍵工具
 
@@ -184,7 +184,7 @@ ht-degree: 0%
 
 這會影響需要將樣條線合併的節點，例如 [&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)Spline Bridge （List）、[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)Spline Bridge Mapper 和 [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)。
 
-![附加連結建立模式的樣條 以連結建立模式](working-with-path-and-spline-tools.resources/splines_link_modes.gif "附加樣條")
+![附加連結建立模式的樣條 以連結建立模式](working-with-path-and-spline-tools.resources/splines_link_modes.gif "附加樣條"){align="center" width="80%" zoomable="yes"}
 
 ### 樣條輸入與輸出
 
@@ -211,7 +211,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![在樣條曲線節點](working-with-path-and-spline-tools.resources/spline_preview_output.png "上預覽輸出 在樣條節點上預覽輸出")
+![在樣條曲線節點](working-with-path-and-spline-tools.resources/spline_preview_output.png "上預覽輸出 在樣條節點上預覽輸出"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### 以分段形式渲染
 
@@ -228,7 +228,7 @@ ht-degree: 0%
 若要將樣條線繪製為像素，工具組會將其簡化為沿著樣條軌跡繪製的線條或段。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![以線段方式渲染的](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "樣條 以線段方式渲染的樣條")
 
