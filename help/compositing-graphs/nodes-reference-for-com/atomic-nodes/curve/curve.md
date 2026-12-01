@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
-description: 使用 Curve 節點調整材質值，使用可自訂曲線來精確控制顏色和亮度。
+description: 使用曲線節點調整材質值，使用可自訂曲線以精確控制色彩與亮度。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Curve
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 曲線
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '611'
 ht-degree: 0%
@@ -22,16 +23,16 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子節點：曲線](curve.resources/comp_curve_1.png "原子節點：曲線"){width="100%"}
+![原子節點：曲線](../atomic-nodes.resources/comp_curve.png "原子節點：曲線"){width="200px"}
 
 <b>收錄於：</b> 原子節點
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
 
-用自訂曲線重新映射影像中的數值。
+使用自訂曲線重新映射影像中的數值。
 
-該節點提供影像色調重映射介面，類似其他 2D 影像編輯應用程式。 使用者可以放置點並調整貝塞爾曲線，以重新映射輸入，輸入可為灰階或彩色。它在與漸層過渡搭配使用時特別有用，可以將它們重新映射到特定的高度剖面，因為它能非常精確地建模斜面剖面等。
+此節點提供影像色調重映射介面，類似其他 2D 影像編輯應用程式。 使用者可以放置點並調整貝茲曲線，以重新映射輸入，輸入可以是灰階或彩色。它在與漸變過渡搭配使用時特別有用，能將其重新映射到特定高度輪廓，能非常精確地建模斜角輪廓等。
 
 </td>
 </tr>
@@ -40,14 +41,14 @@ ht-degree: 0%
 <table>
 <tr style="border: 0">
 <td style="border: 0; width: 15%" width="15%"></td>
-<td style="border: 0; text-align: center" align="center"><img src="curve.resources/curve-tooltip.gif" alt="曲線提示" /></td>
+<td style="border: 0; text-align: center" align="center"><img src="curve.resources/curve-tooltip.gif" alt="曲線工具提示" /></td>
 <td style="border: 0; width: 15%" width="15%"></td>
 </tr>
 </table>
 
-與大多數其他節點不同，Curve 節點沒有典型的標準介面，包含滑桿和參數，而是呈現完整的曲線編輯器。 請參閱下方可擴充的使用說明。
+與大多數其他節點不同，曲線節點沒有典型的標準滑桿與參數介面，而是呈現完整的曲線編輯器。 請參閱下方可展開的使用說明。
 
-[然而，這也意味著曲線節點中的任何參數都無法暴露給子圖](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)。 唯一的選擇是使用 [多開關（Multi-Switch](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blending/multi-switch/multi-switch.md) ）來切換不同的曲線曲線。
+[然而，這也意味著曲線節點的所有參數都不能暴露在子圖](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)之下。 這裡唯一的選擇是使用 [多重切換](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blending/multi-switch/multi-switch.md) 器來切換不同的曲線曲線。
 
 
 
@@ -55,19 +56,19 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| <b>套用/暴露曲線</b> *布林值* | 允許將使用者曲線複製到輸出端，而非套用到輸入影像 |
-| <b>曲線定址</b> *布林值* | 此參數決定輸入中 [0， 1] 範圍外的 HDR 像素如何處理：是壓縮或折疊至 [0， 1]。 |
-| <b>曲線</b> *曲線鍵陣列* | 用來映射輸入灰階值的自訂曲線。   可使用 [曲線編輯器](#curve-editor)進行編輯。 |
+| <b>套用/顯示曲線</b> *布林* | 允許將使用者曲線複製到輸出，而非套用到輸入影像 |
+| <b>曲線尋址</b> *布林* | 此參數決定輸入中 [0， 1] 範圍外的 HDR 像素如何處理：是夾緊還是摺疊至 [0， 1]。 |
+| <b>曲線</b> *曲線鍵陣列* | 用於映射輸入灰階值的自訂曲線。   可使用 [曲線編輯器](#curve-editor)進行編輯。 |
 
 ## 曲線編輯器
 
 ### 建立並移動一個點
 
-要建立一個點，只需雙擊曲線視圖中的任意位置：
+若要建立一個點，只需在曲線檢視中任意位置按兩下：
 
 ![](curve.resources/createmovepoint.gif)
 
-### 控制點數影響
+### 控制點影響
 
 <table>
 <tr style="border: 0;">
@@ -86,33 +87,33 @@ ht-degree: 0%
 
 ![](curve.resources/image2017-2-17-14-13-27.png)  將點模式重設為預設值。
 
-![](curve.resources/image2017-2-17-14-12-6.png)  鎖定/解鎖兩個貝茲處理器，讓使用者能同時或獨立移動它們。
+![](curve.resources/image2017-2-17-14-12-6.png)  鎖定/解鎖兩個貝茲處理器，讓使用者可以同時或獨立移動它們。
 
-![](curve.resources/image2017-2-17-14-14-0.png)  兩端由貝濟爾（Bezier）處理員控制。
+![](curve.resources/image2017-2-17-14-14-0.png)  兩側的點數由貝茲處理員控制。
 
 ![](curve.resources/image2017-2-17-14-16-22.png)  點的右側由貝茲處理器控制，左側則保持平坦。
 
-![](curve.resources/image2017-2-17-14-18-25.png)  點的左側由貝茲爾處理器控制，右側則保持平坦。
+![](curve.resources/image2017-2-17-14-18-25.png)  點的左側由貝茲處理器控制，右側則保持平坦。
 
-![](curve.resources/image2017-2-17-14-19-32.png)  尖端側保持平坦
+![](curve.resources/image2017-2-17-14-19-32.png)  兩側保持平坦
 
 ![](curve.resources/curvepointsmodes.gif)
 
 ### 顯示輸入直方圖
 
-你可以只要點擊 ，就能顯示或隱藏輸入的直方圖 ![](curve.resources/image2017-2-17-14-50-13.png)
+你只要點擊輸入的直方圖，就能顯示或隱藏輸入的直方圖 ![](curve.resources/image2017-2-17-14-50-13.png)
 
 ![](curve.resources/image2017-2-17-14-48-35.png)
 
-### 分別控制每個通道（顏色輸入）
+### 分別控制每個通道（色彩輸入）
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-當你輸入 是色彩節點時，你可以調整每個通道的曲線：
+當你輸入一個色彩節點時，你可以調整每個通道的曲線：
 
-只要在右上角的下拉選單中選擇你想通過的曲線：
+只要在右上角的下拉選單中選擇你想要的曲線：
 
 </td>
 <td style="border: 0;" valign="top">
@@ -123,7 +124,7 @@ ht-degree: 0%
 </tr>
 </table>
 
-在 RGB 曲線模式下，你可以按/按開 ![](curve.resources/image2017-2-17-14-55-0.png)來隱藏或顯示各通道曲線：
+在 RGB 曲線模式下，您可以按/按住以下鍵 ![](curve.resources/image2017-2-17-14-55-0.png)隱藏或顯示個別通道曲線：
 
 ![](curve.resources/image2017-2-17-14-55-38.png)
 
@@ -133,11 +134,11 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-如果你右鍵點擊曲線視圖，會看到更多選項。
+如果你在曲線視圖上按右鍵，會看到更多選項。
 
-<b>對齊頂部：</b> 將選取的點與最高點水平對齊。
+<b>對齊上方：</b> 將所選點與最高點水平對齊。
 
-<b>對齊中間：</b> 將選取的點水平對齊到選取的平均高度。
+<b>對齊中間：</b> 將所選點水平對齊至選取範圍的平均高度。
 
 <b>對齊底部：</b> 將選取的點與最低點水平對齊。
 
@@ -152,9 +153,9 @@ ht-degree: 0%
 
 <b>水平/垂直分布：</b> 將選取軸上的點分布
 
-<b>水平/垂直翻轉：</b> 根據選定軸將選中的點翻轉。
+<b>水平/垂直翻轉：</b> 根據所選軸將所選點翻轉。
 
-<b>水平/垂直鏡像：</b> 根據所選軸線鏡像整條曲線
+<b>水平/垂直鏡像：</b> 依照所選軸對整條曲線進行鏡像
 
 ### 鍵盤快速鍵
 
@@ -162,9 +163,9 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>左鍵+阻力</b>
+<b>左鍵+拖曳</b>
 
-畫一個選擇框。
+繪製選取框。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -179,9 +180,9 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Shift + Drag</b>
+<b>Shift + 拖曳</b>
 
-限制 X 軸或 Y 軸的移動。
+限制 X 軸或 Y 軸上的移動。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -196,9 +197,9 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Alt + 左鍵 + 拖曳</b>
+<b>Alt + LMB + 拖曳</b>
 
-暫時折斷把手，讓它們能獨立移動。
+暫時把手折斷，讓它們能獨立移動。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -211,11 +212,11 @@ ht-degree: 0%
 
 ### 調整曲線的框架
 
-在調整處理器時，可能會遇到一個處理器在曲線視角上的情況。
+在調整處理器時，你可能會遇到某個處理器在曲線視圖上切換的情況。
 
-在這種情況下，你可以用按鈕 ![](curve.resources/image2017-2-20-19-11-53.png) 來調整大小。
+在這種情況下，你可以使用按鈕 ![](curve.resources/image2017-2-20-19-11-53.png) 來調整大小以符合內容。
 
-按鍵會 ![](curve.resources/image2017-2-20-19-12-45.png) 把縮放重設成 1
+按鈕會 ![](curve.resources/image2017-2-20-19-12-45.png) 將縮放等級重設為 1
 
 ![](curve.resources/viewzoom.gif)
 
@@ -223,7 +224,7 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| <b>輸入</b> *灰階/彩色* 原色 | 要處理的影像。 |
+| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* | 要處理的影像。 |
 
 
 ## 範例
