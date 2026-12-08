@@ -22,7 +22,7 @@ ht-degree: 5%
 
 >[!TIP]
 >
-> 我們強烈建議你先對 Substance 圖](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中的繼承有有良好理解[，作為有效運用 Output Size 屬性的基礎。
+> 我們強烈建議你先對 Substance 圖[&#128279;](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中的繼承有有良好理解，作為有效運用 Output Size 屬性的基礎。
 
 >[!NOTE]
 >
@@ -66,16 +66,16 @@ ht-degree: 5%
 
 >[!NOTE]
 >
-> 在函數圖](../../function-graphs/function-graphs.md)中[，`$size`和`$sizelog2`[系統變數會](../../function-graphs/variables/system-variables/system-variables.md)回傳一個 Float2 值，分別以原始像素數或二的冪次方等於節點或圖形目前解析度。\
+> 在函數圖[&#128279;](../../function-graphs/function-graphs.md)中，`$size`和`$sizelog2`[系統變數會](../../function-graphs/variables/system-variables/system-variables.md)回傳一個 Float2 值，分別以原始像素數或二的冪次方等於節點或圖形目前解析度。\
 > 例如，對於 1024\*512 的影像，回 `$size` 傳 `(1024,512)` 而回 `$sizelog2` 傳 `(10,9)`。
 
 ## 相對大小
 
-當輸出大小屬性使用&#x200B;*相對繼* [ 承方法](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)時，其值會以相對於繼承的對數值&#x200B;*的修飾符*&#x200B;表示。
+當輸出大小屬性使用&#x200B;*相對繼* [&#x200B; 承方法](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)時，其值會以相對於繼承的對數值&#x200B;*的修飾符*&#x200B;表示。
 
 相對於繼承解析度的修飾值在對數刻度上範圍為 -12 到 +12，預設值為 0。 這表示每超過或低於一個步驟，解析度就會加倍或減半。 右表示範了繼承值為 9（即 512 = 2^9）與 11（即 2048 = 2^11）時，相對解析度在一維度上的變化：
 
-注意，超過 8196 時，大小是 *有*&#x200B;上限的。 此上限由<b>偏好設定](../../interface/preferences-window/preferences-window.md)的「一般</b>」區段[中的「烹煮大小限制</b>」設定<b>控制。請注意，使用超高解析度會帶來成比例的效能成本與指數級的記憶體佔用。 此外，圖形處理的限制會對貼圖的最大大小設下硬性限制。
+注意，超過 8196 時，大小是 *有*&#x200B;上限的。 此上限由<b>偏好設定[&#128279;](../../interface/preferences-window/preferences-window.md)的「一般</b>」區段中的「烹煮大小限制</b>」設定<b>控制。請注意，使用超高解析度會帶來成比例的效能成本與指數級的記憶體佔用。 此外，圖形處理的限制會對貼圖的最大大小設下硬性限制。
 
 | -5 | -4 | -3 | -2 | -1 | 0 | +1 | +2 | +3 | +4 | +5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ ht-degree: 5%
 
 ## 範例問題
 
-如果你是 Adobe Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 的新用戶[，可能會遇到一些常見問題。我們將在下方列出一些範例及解決方案。
+如果你是 Adobe Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 的新用戶，可能會遇到一些常見問題。我們將在下方列出一些範例及解決方案。
 
 +++問題一
 **![（錯誤）](output-size.resources/error.svg) 問題**
@@ -132,7 +132,7 @@ ht-degree: 5%
 
 上面你可以看到一個情況：圖表的輸出解析度（512\*512）與父圖設定的解析度（1024\* 1024）不同，儘管圖本身設定 *為相對於父*圖。
 
-問題出在 [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點。 預設&#x200B;*採用絕對*&#x200B;繼承方法，並根據 Bitmap 資源](../../resources/bitmap-resource/bitmap-resource.md)選擇了 512\*512 作為解析[。連接其上的節點會設定為 *相對於輸入*，因此其輸出大小會繼承自點陣圖節點。
+問題出在 [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點。 預設&#x200B;*採用絕對*&#x200B;繼承方法，並根據 Bitmap 資源[&#128279;](../../resources/bitmap-resource/bitmap-resource.md)選擇了 512\*512 作為解析。連接其上的節點會設定為 *相對於輸入*，因此其輸出大小會繼承自點陣圖節點。
 
 **![（勾選）](output-size.resources/check.svg) 解決方案**
 
@@ -153,7 +153,7 @@ ht-degree: 5%
 
 上面你可以看到一個問題，解析度在鏈條中途跳得很高，導致輸出解析度遠高於父節點所定義的範圍。
 
-問題是因為轉換二維](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)節點的相對修飾符為 3[，使輸出變大 8 倍所造成。
+問題是因為轉換二維[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)節點的相對修飾符為 3，使輸出變大 8 倍所造成。
 
 **![（勾選）](output-size.resources/check.svg) 解決方案**
 

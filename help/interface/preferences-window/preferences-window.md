@@ -35,13 +35,13 @@ ht-degree: 0%
 
 |  |                                                                                                                                         |
 | --- |-----------------------------------------------------------------------------------------------------------------------------------------|
-| <b>近期文件清單包含</b>  *預設值：10* | 這讓您能選擇在主選單](../the-main-toolbar/the-main-toolbar.md)中「檔案</b>」項目[的「最近封裝」</b>項目<b>中列出<b>的文件數量。 |
+| <b>近期文件清單包含</b>  *預設值：10* | 這讓您能選擇在主選單[&#128279;](../the-main-toolbar/the-main-toolbar.md)中「檔案</b>」項目的「最近封裝」</b>項目<b>中列出<b>的文件數量。 |
 
 ### 歷史記錄
 
 |  |  |
 | --- | --- |
-| **歷史堆疊大小** *預設：200* | 這表示主選單](../the-main-toolbar/the-main-toolbar.md)中「編輯>復原</b>」項目[中，任一時間<b>可用的復原操作數量。**注意：** 您需要的復原操作越多，應用程式所需的記憶體就越多。 |
+| **歷史堆疊大小** *預設：200* | 這表示主選單[&#128279;](../the-main-toolbar/the-main-toolbar.md)中「編輯>復原</b>」項目中，任一時間<b>可用的復原操作數量。**注意：** 您需要的復原操作越多，應用程式所需的記憶體就越多。 |
 
 ### 語言
 
@@ -53,7 +53,7 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| <b>檢視中</b><br>反轉縮放 預設：未勾選 | 勾選後，縮放控制會在 2D 檢視](../../interface/2d-view/2d-view.md)、3D 檢視](../../interface/3d-view/3d-view.md)及[圖表](../../interface/the-graph-view/the-graph-view.md)中反轉[[。 |
+| <b>檢視中</b><br>反轉縮放 預設：未勾選 | 勾選後，縮放控制會在 2D 檢視[&#128279;](../../interface/2d-view/2d-view.md)、3D 檢視[&#128279;](../../interface/3d-view/3d-view.md)及[圖表](../../interface/the-graph-view/the-graph-view.md)中反轉。 |
 
 ### 路徑
 
@@ -67,7 +67,7 @@ ht-degree: 0%
 #### 影像快取
 
 應用程式會在快取中為當前圖表中每個渲染節點保留一張 *全解析度、未壓縮的影像* 。\
-實例節點會為其參考的所有圖節點產生這些影像，並在[](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)輸出結果計算完成後刪除它們。此時只有輸出會被保留在記憶體中。
+實例節點會為其參考的所有圖節點產生這些影像，並在[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)輸出結果計算完成後刪除它們。此時只有輸出會被保留在記憶體中。
 
 您可以設定系統記憶體中分配給縮圖和影像的最大快取大小，並查看目前的使用情況。 如果快取資料超出其分配的儲存池，多餘的資料會寫入 <b>暫存資料夾</b> （見上文 <b>「路徑>暫存資料夾</b>」）。
 
@@ -76,7 +76,7 @@ ht-degree: 0%
 | <b>記憶體預算</b><br>預設：自動 | 此配置會自動計算至約 75% 的系統記憶體池總量。 若要手動設定此值，請選擇「*自訂*」選項，並在旁邊的輸入欄位中設定一個值。 |
 
 請注意，寫入磁碟的速度比 *寫入系統記憶體慢好幾個數量級* 。 因此，隨著需要將溢出資料寫入暫存資料夾，圖形呈現時間將 *呈指數* 增加。\
-為避免這種情況發生，我們建議參考文件中效能優化指引](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)章節中減少圖形記憶體占用[的建議。
+為避免這種情況發生，我們建議參考文件中效能優化指引[&#128279;](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)章節中減少圖形記憶體占用的建議。
 
 #### 作業排程器
 
@@ -91,7 +91,7 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| **停用高 DPI** *預設：未勾選* | <b>高 DPI</b> 模式將獨立於系統的顯示與縮放設定，維持文字與使用者介面元素&#x200B;**&#x200B;的一致縮放。停用此設定（即勾選 *框填滿*）會允許介面縮放，這會讓部分顯示器上的文字變大且更易讀，但也可能造成文字大小不一致及其他版面配置問題。  **注意：** Designer 會從作業系統&#x200B;*取得使用者介面元素*&#x200B;的特定比例。因此，任何對使用者介面縮放的調整都應在作業系統的顯示設定中進行。 為確保在 Designer 中正確套用顯示設定，請登 *出* 作業系統使用者工作階段，並在變更這些設定後重新登入。  **注意：**  變更此設定僅會在重新啟動應用程式後生效。 |
+| **停用高 DPI** *預設：未勾選* | <b>高 DPI</b> 模式將獨立於系統的顯示與縮放設定，維持文字與使用者介面元素&#x200B;**&#x200B;的一致縮放。停用此設定（即勾選 *框填滿*）會允許介面縮放，這會讓部分顯示器上的文字變大且更易讀，但也可能造成文字大小不一致及其他版面配置問題。  &#x200B;** 注意：**&#x200B; Designer 會從作業系統&#x200B;*取得使用者介面元素*&#x200B;的特定比例。因此，任何對使用者介面縮放的調整都應在作業系統的顯示設定中進行。 為確保在 Designer 中正確套用顯示設定，請登 *出* 作業系統使用者工作階段，並在變更這些設定後重新登入。  &#x200B;** 注意：**  變更此設定僅會在重新啟動應用程式後生效。 |
 
 ### 自動備份
 
@@ -109,7 +109,7 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| <b>發佈至 .sbsar 或傳送至其他應用程式</b><br>時，請務必儲存 .sbs 檔案 預設：True | 控制發佈 SBS 套件或傳送至其他應用程式時[](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的自動儲存。 |
+| <b>發佈至 .sbsar 或傳送至其他應用程式</b><br>時，請務必儲存 .sbs 檔案 預設：True | 控制發佈 SBS 套件或傳送至其他應用程式時[&#128279;](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的自動儲存。 |
 
 ### 爐子
 
@@ -125,7 +125,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 我們建議參考文件中「效能優化指引](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)」章節中減少圖形記憶體佔用[的建議。
+> 我們建議參考文件中「效能優化指引[&#128279;](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)」章節中減少圖形記憶體佔用的建議。
 
 ## 專案
 
@@ -147,10 +147,10 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>開啟圖表</b><br>時自動計算所有節點的縮圖預設值：已勾選 | 如果勾選，載入圖表時會自動渲染所有節點縮圖。 |
-| <b>開啟圖表</b><br>時以 2D 視圖檢視輸出 預設：已勾選 | 勾選後，開啟 2D 檢視](../../interface/2d-view/2d-view.md)時，第一個圖表輸出會自動顯示[。這也會產生渲染所有屬於串流的節點，這些節點會導向該 [輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點。 |
+| <b>開啟圖表</b><br>時以 2D 視圖檢視輸出 預設：已勾選 | 勾選後，開啟 2D 檢視[&#128279;](../../interface/2d-view/2d-view.md)時，第一個圖表輸出會自動顯示。這也會產生渲染所有屬於串流的節點，這些節點會導向該 [輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點。 |
 | <b>自動顯示新建立的合成節點</b><br>預設：已勾選 | 勾選後， [2D 檢視](../../interface/2d-view/2d-view.md) 會自動更新，顯示新建立節點的輸出。 |
 | <b>自動插入色彩/灰階轉換節點</b><br>預設：未勾選 | 若勾選，則會自動解決色彩/灰階連線類型不匹配，透過 *放置特定節點* 執行適當的轉換。   當灰 *階* 輸出（灰色連接器）連接到 *色彩* 輸入（黃色連接器）時，會自動在兩個連接器之間放置一個 [漸層地圖](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) 節點。   當彩色&#x200B;**&#x200B;輸出（黃色連接器）連接到&#x200B;*灰階*&#x200B;輸入（灰色連接器）時，會自動在兩個連接器之間放置灰[階轉換](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)節點。 |
-| <b>在情境</b><br>中啟用圖表編輯預設：未勾選 | 預設情況下，當以右鍵點擊實例節點並選擇<b>「開啟參考</b>」開啟由[實例節點](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)參照的圖形時，該圖形會被單獨&#x200B;*載入並編輯*。勾選後，您可以使用目前圖傳入實例&#x200B;*的資訊來編輯實例*&#x200B;所參考的圖表。為此，請在實例節點上按右鍵，選擇 <b>「在情境</b>中開啟參考」，或使用 Ctrl+E 鍵。   這表示實例化圖表可以在其所實例化的圖形上下文中進行編輯。 這對於觀察編輯對你正在處理的圖表產生的影響非常有用。 請參考下方範例。  **注意：**<b>使用情境內編輯時，圖表屬性](../../compositing-graphs/graph-parameters/graph-parameters.md)中的[預覽</b>與<b>預設</b>標籤會&#x200B;*被停用*。 |
+| <b>在情境</b><br>中啟用圖表編輯預設：未勾選 | 預設情況下，當以右鍵點擊實例節點並選擇<b>「開啟參考</b>」開啟由[實例節點](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)參照的圖形時，該圖形會被單獨&#x200B;*載入並編輯*。勾選後，您可以使用目前圖傳入實例&#x200B;*的資訊來編輯實例*&#x200B;所參考的圖表。為此，請在實例節點上按右鍵，選擇 <b>「在情境</b>中開啟參考」，或使用 Ctrl+E 鍵。   這表示實例化圖表可以在其所實例化的圖形上下文中進行編輯。 這對於觀察編輯對你正在處理的圖表產生的影響非常有用。 請參考下方範例。  **注意：**<b>使用情境內編輯時，圖表屬性[&#128279;](../../compositing-graphs/graph-parameters/graph-parameters.md)中的預覽</b>與<b>預設</b>標籤會&#x200B;*被停用*。 |
 
 <table>
 <tr style="border: 0;">
@@ -214,4 +214,4 @@ ht-degree: 0%
 > 
 > 當 Python 外掛定義了指派給節點的鍵盤快捷鍵時，該外掛會覆寫該快捷鍵。 這表示該金鑰會觸發插件動作，而非建立節點。
 > 
-> 這已經適用於節點對齊工具](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md)所使用的 [H、S 和 V 鍵。
+> 這已經適用於節點對齊工具[&#128279;](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md)所使用的 H、S 和 V 鍵。
