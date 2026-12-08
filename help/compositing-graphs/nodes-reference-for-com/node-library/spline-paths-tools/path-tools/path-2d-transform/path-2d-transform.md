@@ -43,7 +43,7 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果[，或連接至另一個 Path-processing 節點。 |
+| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果，或連接至另一個 Path-processing 節點。 |
 
 <a name="outputs"></a>
 
@@ -59,7 +59,7 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>轉換矩陣</b> <i>Float4</i> | 套用到樣條上的變換矩陣。 提供三種編輯矩陣參數的模式：<br>*- 變換小工具：*&#x200B;當選取 Spline 2D 變換節點時，調整 2D 視圖](../../../../../../interface/2d-view/2d-view.md)中[顯示的小工具的控制柄;<br>*- 旋轉/拉伸：*&#x200B;個別控制樣條曲線的旋轉與拉伸。請注意，數值總是相對於電流轉換量來套用。 例如，將 50% 寬度套用兩次會得到 25% 寬度;<br>*- 矩陣值：* 點擊 <b>「編輯矩陣值</b> 」按鈕，直接輸入矩陣的原始數值。 |
+| <b>轉換矩陣</b> <i>Float4</i> | 套用到樣條上的變換矩陣。 提供三種編輯矩陣參數的模式：<br>*- 變換小工具：*&#x200B;當選取 Spline 2D 變換節點時，調整 2D 視圖[&#128279;](../../../../../../interface/2d-view/2d-view.md)中顯示的小工具的控制柄;<br>*- 旋轉/拉伸：*&#x200B;個別控制樣條曲線的旋轉與拉伸。請注意，數值總是相對於電流轉換量來套用。 例如，將 50% 寬度套用兩次會得到 25% 寬度;<br>*- 矩陣值：* 點擊 <b>「編輯矩陣值</b> 」按鈕，直接輸入矩陣的原始數值。 |
 | <b>偏移</b> <i>Float2</i> | 對 X 軸（水平）與 Y（垂直）樣條套用位置偏移。 |
 
 ## 範例

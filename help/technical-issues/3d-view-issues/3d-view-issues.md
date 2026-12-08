@@ -41,7 +41,7 @@ Substance 3D Designer 不使用系統的 *獨立* GPU（<b>dGP</b>），而是�
 
 >[!WARNING]
 >
-> 請注意，不支援&#x200B;*內建 GPU（iGPU）。*&#x200B;您可以在系統需求](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多[資訊。
+> 請注意，不支援&#x200B;*內建 GPU（iGPU）。*&#x200B;您可以在系統需求[&#128279;](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多資訊。
 
 ## 低效能：高多邊形網格上的位移
 
@@ -52,7 +52,7 @@ Substance 3D Designer 不使用系統的 *獨立* GPU（<b>dGP</b>），而是�
 ![（勾選）](3d-view-issues.resources/check.svg)**建議步驟**
 
 3D 視圖中可用的分片技術，透過細分網格以在位移時提供更多細節，這包含一個無論實際有沒有鋪砌都執行的準備步驟。
-本節](../../interface/3d-view/displacement/displacement.md#per-mesh)的[提示透過停用場景中每個`Mesh`物件的鑲嵌處理來解決效能問題。
+本節[&#128279;](../../interface/3d-view/displacement/displacement.md#per-mesh)的提示透過停用場景中每個`Mesh`物件的鑲嵌處理來解決效能問題。
 
 ## 3D 物件是平面的
 
@@ -76,7 +76,7 @@ Substance 3D Designer 不使用系統的 *獨立* GPU（<b>dGP</b>），而是�
 
 | 在 3D 視圖中 | 在圖表檢視中 |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 請使用 **左側工具列中的位移彈出視窗** 。<br>在專屬頁面](../../interface/3d-view/displacement/displacement.md)了解更多[資訊。 | 建立一個 [輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點，並在其屬性中設定 `heightScale` 使用量。<br>為此輸出提供一個值，例如使用 [常數浮點](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats) ，然後 *在 3D 視圖中重新套用該圖表* 。 |
+| 請使用 **左側工具列中的位移彈出視窗** 。<br>在專屬頁面[&#128279;](../../interface/3d-view/displacement/displacement.md)了解更多資訊。 | 建立一個 [輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點，並在其屬性中設定 `heightScale` 使用量。<br>為此輸出提供一個值，例如使用 [常數浮點](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats) ，然後 *在 3D 視圖中重新套用該圖表* 。 |
 
 {style="table-layout:fixed"}
 
@@ -134,7 +134,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) 推出了我
 
 支援的 GPU 包括 NVIDIA RTX 20 系列（Turing）或更高版本，依據 Designer 的 [系統需求](../../before-you-start/system-requirements/system-requirements.md)。
 
-在預設設定下，若專案設定](../../interface/preferences-window/project-settings/project-settings.md)中將「預設渲染器」選項設為「預設（預設渲染器）」[，3D 檢視會自動回退至 OpenGL 渲染器。
+在預設設定下，若專案設定[&#128279;](../../interface/preferences-window/project-settings/project-settings.md)中將「預設渲染器」選項設為「預設（預設渲染器）」，3D 檢視會自動回退至 OpenGL 渲染器。
 
 您可以依照以下步驟找到並調整該選項：
 
@@ -157,7 +157,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) 推出了我
 
 ![（錯誤）](3d-view-issues.resources/error.svg)**問題**
 
-處理送入&#x200B;**高度**[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的資料後，物件看起來有些體積，但&#x200B;*看起來完全平滑*，彷彿陰影中忽略了高度資訊。
+處理送入&#x200B;**高度**&#x200B;[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的資料後，物件看起來有些體積，但&#x200B;*看起來完全平滑*，彷彿陰影中忽略了高度資訊。
 
 <table style="margin-left: 0; margin-right: 0;">
 <tr style="border: 0;">
@@ -165,7 +165,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) 推出了我
 
 ![（勾選）](3d-view-issues.resources/check.svg)**建議步驟**
 
-請確保高度資料已&#x200B;*轉換為連接至&#x200B;**法線**[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的法線。*
+請確保高度資料已&#x200B;*轉換為連接至&#x200B;**法線**&#x200B;[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的法線。*
 
 使用 **鑲嵌位移技術（Tessellation Displacement** ）時——見上文「3D 物件是平面」——物件可能會 *為了配合高度資料而變形* ，但其表面 *對光的反應不會改變* ，直到 *法線* 也被修改以反映高度資料。
 
@@ -231,7 +231,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) 推出了我
 
 例如，刻度為 2 且偏向為 -1，會將 x 值 `[0, 1]` 從 調整到 `[-1, 1]` 如下： `x * 2 - 1`。
 
-除非由 3D 網格指定，否則 Designer 不會套用正常比例與偏壓。 若缺少該資訊，當覆寫任何內容](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)時[，主控台會顯示警告：
+除非由 3D 網格指定，否則 Designer 不會套用正常比例與偏壓。 若缺少該資訊，當覆寫任何內容[&#128279;](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)時，主控台會顯示警告：
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) 推出了我
 
 對於近期匯出為 USD 格式的場景：使用最新版本的 USD（包含必要資料）重新匯出場景。 如果有與正常比例和偏壓相關的屬性，請留意，這會依匯出場景所使用的軟體而異。
 
-當覆寫材質](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)時[，Designer 會處理網格，並計算與其法線、切線和雙法線相關的任何缺失資料。如果 Designer 預設的縮放與偏向剛好符合網格所需的設定，那麼當被覆寫時，網格看起來就會正確。
+當覆寫材質[&#128279;](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)時，Designer 會處理網格，並計算與其法線、切線和雙法線相關的任何缺失資料。如果 Designer 預設的縮放與偏向剛好符合網格所需的設定，那麼當被覆寫時，網格看起來就會正確。
 
 ## 啟動 3D 檢視時當機
 

@@ -33,7 +33,7 @@ ht-degree: 1%
 
 在給定背景上描繪路徑的段段與頂點。 每條路徑隨機一個顏色。
 
-你會得到與「遮罩到路徑](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)」預覽輸出[類似的結果<b></b>，但選項更多。
+你會得到與「遮罩到路徑[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)」預覽輸出類似的結果<b></b>，但選項更多。
 
 </td>
 </tr>
@@ -46,7 +46,7 @@ ht-degree: 1%
 |  |  |
 |:---|:---|
 | <b>背景</b> <i>顏色</i> | 在 之上放置一張背景圖片，並顯示路徑。 這同時也控制渲染大小。 |
-| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果[，或連接至另一個 Path-processing 節點。 |
+| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果，或連接至另一個 Path-processing 節點。 |
 
 <a name="parameters"></a>
 

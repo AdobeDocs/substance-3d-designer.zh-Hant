@@ -30,7 +30,7 @@ ht-degree: 0%
 
 ### 形狀散射的新方法
 
-新的 [Shape splatter v2](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點解鎖了過去一直很棘手的複雜散射行為，包括&#x200B;**更多形狀分布方式**（如泊松盤、均勻）預設無&#x200B;**&#x200B;碰撞，並能透過密度貼圖&#x200B;**控制特定區域**&#x200B;形狀的&#x200B;*乾淨聚集*。\
+新的 [Shape splatter v2](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 節點解鎖了過去一直很棘手的複雜散射行為，包括&#x200B;**更多形狀分布方式**（如泊松盤、均勻）預設無&#x200B;**&#x200B;碰撞，並能透過密度貼圖&#x200B;**&#x200B;控制特定區域**&#x200B;形狀的&#x200B;*乾淨聚集*。\
 進階使用者可以設定 *由功能圖定義的自訂發行版* 。
 
 <table style="margin-top: 32px; margin-bottom: 32px">
@@ -228,7 +228,7 @@ OpenPBR 著色器支援的效果比現有著色器更多，例如薄膜和薄壁
 
 ## 3D 視圖中的位移控制
 
-現在在 3D 視圖中調整位移與分片變得更快更簡單，且在 3D 視圖工具列中新增的位移彈出視窗](../../interface/3d-view/displacement/displacement.md)中提供直接存取[。
+現在在 3D 視圖中調整位移與分片變得更快更簡單，且在 3D 視圖工具列中新增的位移彈出視窗[&#128279;](../../interface/3d-view/displacement/displacement.md)中提供直接存取。
 
 在材質屬性與渲染器設定中，無需反覆來回調整 **高度縮放**、 **高度等級** 與 **鑲嵌** 值。
 

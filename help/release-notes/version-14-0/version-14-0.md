@@ -34,16 +34,16 @@ ht-degree: 0%
 
 ![量化顏色 2](version-14-0.resources/GIF3_2.gif){zoomable="yes"}
 
-* <b>桑原濾鏡</b>：如果你想在風格化上更進一步，可以透過各向異性桑原色彩](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara/anisotropic-kuwahara.md)/[灰階](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara-gra/anisotropic-kuwahara-grayscale.md)濾鏡，產生一些繪畫般的效果[。在細節上，它會套用各向異性的方向模糊，以符合影像的細節。 結果是一幅看起來沿著內部形狀方向流動的影像。
+* <b>桑原濾鏡</b>：如果你想在風格化上更進一步，可以透過各向異性桑原色彩[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara/anisotropic-kuwahara.md)/[灰階](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara-gra/anisotropic-kuwahara-grayscale.md)濾鏡，產生一些繪畫般的效果。在細節上，它會套用各向異性的方向模糊，以符合影像的細節。 結果是一幅看起來沿著內部形狀方向流動的影像。
 
-這些節點（Quantize color與Anisotropic Kuwahara）在本教學](https://www.adobe.com/go/designer-tutorial-quantize)中有[說明。它示範如何用它們來風格化材質，以及更有效率且直覺地處理顏色！
+這些節點（Quantize color與Anisotropic Kuwahara）在本教學[&#128279;](https://www.adobe.com/go/designer-tutorial-quantize)中有說明。它示範如何用它們來風格化材質，以及更有效率且直覺地處理顏色！
 
 其他強大的節點也加入了隊伍：
 
 * [<b>曲率平滑</b>](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md)：這個新版本現在正確支援所有平鋪模式，新增兩種輸出（凸與凹），並在準確度與效能上都有所提升。
-* <b>[直方圖平衡](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md）：</b> 此節點透過調整數值以取得均勻分布，使灰階影像的直方圖得到均衡。 此節點附有兩個伴隨節點： [直方圖渲染（Histogram render](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md) ）輸出影像直方圖，以及 [直方圖運算（Histogram compute）](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b>將直方圖編碼為一列像素。
-* <b>[斜角平滑](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/bevel-smooth/bevel-smooth.md）：</b> 多虧了他的那個，你可以從遮色片的邊界（向外、向內或兩者）繪製漸層或平面色彩。 節點 [方向距離](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/directional-distance/directional-distance.md)<b> </b>也會繪製漸層，但會朝特定方向。
-* <b>[正常解體](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-uncombine/normal-uncombine.md）：</b> 此節點與 [法線結合](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-combine/normal-combine.md) 節點相反，它會從法線貼圖中移除高度圖所描述的表面細節。
+* <b>[直方圖平衡](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md)：</b> 此節點透過調整數值以取得均勻分布，使灰階影像的直方圖得到均衡。 此節點附有兩個伴隨節點： [直方圖渲染（Histogram render](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md) ）輸出影像直方圖，以及 [直方圖運算（Histogram compute）](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b>將直方圖編碼為一列像素。
+* <b>[斜角平滑](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/bevel-smooth/bevel-smooth.md)：</b> 多虧了他的那個，你可以從遮色片的邊界（向外、向內或兩者）繪製漸層或平面色彩。 節點 [方向距離](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/directional-distance/directional-distance.md)<b> </b>也會繪製漸層，但會朝特定方向。
+* <b>[正常解體](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-uncombine/normal-uncombine.md)：</b> 此節點與 [法線結合](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-combine/normal-combine.md) 節點相反，它會從法線貼圖中移除高度圖所描述的表面細節。
 
 <table>
 <tr style="border: 0;">
@@ -130,10 +130,10 @@ ht-degree: 0%
 ## 生活品質改善
 
 * <b>在大型專案中，效能 </b>與 <b>反應</b> 速度都有所提升。 例如，移除節點的速度可能快多達 75 倍。 [對於參考同一個位圖的圖形，烹調](../../learning-tutorials/essentials/glossary/glossary.md#c) 時間也有所縮短。
-* <b>繼承的參數</b>：當參數被 [繼承](../../learning-tutorials/essentials/glossary/glossary.md#i)時，我們不再顯示預設值，而是顯示繼承的值，讓您知道目前使用的值。 在我們文件](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中這個專門頁面中，了解更多關於繼承的[資訊。
-* <b>MacOS 上的觸控板支援</b> 已經完全重新設計，使其更自然，也與其他軟體保持一致。 在將節點移出圖視圖](../../interface/the-graph-view/the-graph-view.md)邊[界方面也經過重新思考，以在所有作業系統間更流暢且一致。
+* <b>繼承的參數</b>：當參數被 [繼承](../../learning-tutorials/essentials/glossary/glossary.md#i)時，我們不再顯示預設值，而是顯示繼承的值，讓您知道目前使用的值。 在我們文件[&#128279;](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中這個專門頁面中，了解更多關於繼承的資訊。
+* <b>MacOS 上的觸控板支援</b> 已經完全重新設計，使其更自然，也與其他軟體保持一致。 在將節點移出圖視圖[&#128279;](../../interface/the-graph-view/the-graph-view.md)邊界方面也經過重新思考，以在所有作業系統間更流暢且一致。
 
-* <b>2D 視圖：</b>啟用 2D 視圖](../../interface/2d-view/2d-view.md)中平鋪顯示[時，即使像素不在原始圖塊上，也能取得數值：檢查[跨圖塊的取樣](../../learning-tutorials/essentials/glossary/glossary.md#t)與數值轉換非常有幫助。
+* <b>2D 視圖：</b>啟用 2D 視圖[&#128279;](../../interface/2d-view/2d-view.md)中平鋪顯示時，即使像素不在原始圖塊上，也能取得數值：檢查[跨圖塊的取樣](../../learning-tutorials/essentials/glossary/glossary.md#t)與數值轉換非常有幫助。
 
 ![2D 視角](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ ht-degree: 0%
 
 請注意，這些更新帶來兩大主要影響：
 
-* <b>Linux 需求</b> 已改變，Designer 現在要求 RHEL 版本 8 或 9（CentOS 已不再支援）。 所有詳細資訊可在系統需求](../../before-you-start/system-requirements/system-requirements.md)頁面找到[。
+* <b>Linux 需求</b> 已改變，Designer 現在要求 RHEL 版本 8 或 9（CentOS 已不再支援）。 所有詳細資訊可在系統需求[&#128279;](../../before-you-start/system-requirements/system-requirements.md)頁面找到。
 * <b>Designer 的外掛程式必須更新 </b>，因為 Qt6 中部分函式已被棄用。 你可以在 [社群論壇](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559)中找到更新外掛所需的所有資訊。
 
 ## 發行說明
@@ -196,7 +196,7 @@ ht-degree: 0%
 * [內容]棄用 Substance 函數圖中的「Negate Float1」節點
 * [內容]將「Quantize Color」重新命名為「Quantize Color（簡單）」
 * [2D 檢視]資訊面板中顯示 0-1 範圍外像素的數值
-* [引擎][文字]部分字型的新字距調整
+* [引擎]&#x200B;[文字]部分字型的新字距調整
 * [圖]在使用上下文編輯時，可縮短編輯深度子圖時的失效時間
 * [連結器]請勿在 SBSASM 中重複點陣圖
 * [參數]為所有輸入參數類型新增一個新的「函數」元件

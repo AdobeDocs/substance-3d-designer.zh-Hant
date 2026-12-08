@@ -63,7 +63,7 @@ ht-degree: 1%
 | 動作 | 說明 |
 |:--|:--|
 | **取消渲染** | 停止 Substance 引擎的當前運作。 可用來中止不受歡迎且繁重的作業。 |
-| **暫停引擎** | 暫停 Substance 引擎。 這能加快複雜 Substance 圖表](../../compositing-graphs/substance-compositing-graphs.md)的編輯[速度。 |
+| **暫停引擎** | 暫停 Substance 引擎。 這能加快複雜 Substance 圖表[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)的編輯速度。 |
 | **開關引擎** | 開啟視窗以選取渲染引擎。 選項包括：<ul><li><b>GPU 引擎：</b> DirectX（Windows）/ OpenGL（macOS、Linux）。</li><li><b>CPU 引擎：</b> NEON（Apple Silicon）/ SSE（其他所有）</li></ul> |
 | **Substance Player** | 管理 Designer 與 Substance Player 的整合： <ul><li><b>尋找玩家：</b> 讓設計師知道播放器安裝的位置。</li><li><b>下載播放器：</b> 開啟 Substance Player 文件 <a href="https://helpx.adobe.com/substance-3d-player/home.html"> 頁面</a>，可下載播放器。</li></ul> |
 | **外掛管理員** | 開啟 [外掛管理員](../../scripting/plugin-manager/plugin-manager.md) 視窗，您可以在此安裝、載入及卸載 [Substance 3D Designer 的 Python 外掛。](../../scripting/scripting.md) |
@@ -81,7 +81,7 @@ ht-degree: 1%
 | **取消最大化視窗** | 當任何面板被&#x200B;*最大化*&#x200B;時，此選項會將其取消最大化，並恢復視窗最大化前&#x200B;*的版面配置* |
 | **探險者** | 顯示/隱藏 [Explorer](../the-explorer-window/the-explorer-window.md)。 |
 | **圖表** | 顯示/隱藏 [圖表視窗](../../interface/the-graph-view/the-graph-view.md)。 |
-| **參數** | 顯示/隱藏屬性[](../properties/properties.md)。 |
+| **參數** | 顯示/隱藏屬性[&#128279;](../properties/properties.md)。 |
 | **主機** | 顯示/隱藏主控台視窗。 |
 | **3D 視圖** | 顯示/隱藏 [3D 視圖](../../interface/3d-view/3d-view.md)。 |
 | **相依管理工具** | 顯示/隱藏 [依賴管理器](../../interface/dependency-manager/dependency-manager.md)。 |
@@ -100,7 +100,7 @@ ht-degree: 1%
 | **教學** | 開啟 [Substance 3D 教學](https://substance3d.adobe.com/tutorials/) 網站（前稱 Substance Academy）。 |
 | **發行說明** | 開啟一個視窗，顯示最新版本的變更記錄。 |
 | **技術需求** | 顯示執行應用程式所需的技術需求。 |
-| **文件** | 在此文件](https://www.adobe.com/go/Substance-3D-doc-Designer)中[開啟您的預設網頁瀏覽器。 |
+| **文件** | 在此文件[&#128279;](https://www.adobe.com/go/Substance-3D-doc-Designer)中開啟您的預設網頁瀏覽器。 |
 | **腳本文件** | 在本地的 Python API 文件中開啟你的網頁瀏覽器。 |
 | **論壇** | 開啟您的網頁瀏覽器，進入我們的 [支援社群](https://forum.substance3d.com/) 論壇，與社群聯繫並提出問題。 |
 | **回報錯誤** | 開啟錯誤回報視窗。 |
@@ -116,4 +116,4 @@ ht-degree: 1%
 | **合作夥伴** | 讓您在 Designer 中存取來自合作夥伴的第三方整合免責聲明與通知。 |
 | **關於 Substance 3D Designer** | 顯示關於應用程式及其元件的資訊，例如版本號。 |
 
-\*：這些選項僅在透過 [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) 安裝的 Designer 版本中提供，該版本需要訂閱 [](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)Substance 3D。
+\*：這些選項僅在透過 [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) 安裝的 Designer 版本中提供，該版本需要訂閱 [&#128279;](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)Substance 3D。

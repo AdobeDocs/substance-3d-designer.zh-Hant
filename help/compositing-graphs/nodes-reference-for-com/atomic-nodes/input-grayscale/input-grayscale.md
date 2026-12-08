@@ -35,7 +35,7 @@ ht-degree: 0%
 
 與 [輸出節點](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)不同，您必須明確放置顏色、灰階或值輸入。 無法自行建立「中立」輸入，並根據連接的元件改變類型。
 
-輸入節點不如輸出節點](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)重要[：你可以擁有完美運作且先進的圖形，不需要輸入。輸入僅在您希望以外部輸入為基礎來建立圖形或節點實例的結果時使用，例如在為 Substance 3D Painter 建立 [實例](../../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 或 [濾鏡](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/filter) 時。
+輸入節點不如輸出節點[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)重要：你可以擁有完美運作且先進的圖形，不需要輸入。輸入僅在您希望以外部輸入為基礎來建立圖形或節點實例的結果時使用，例如在為 Substance 3D Painter 建立 [實例](../../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 或 [濾鏡](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/filter) 時。
 
 另見： [輸入顏色](../input-color/input-color.md)、 [輸入值](../input-value/input-value.md)
 
@@ -53,7 +53,7 @@ ht-degree: 0%
 
 ## 參數
 
-預設情況下，若未插入任何電源，輸入顏色或灰階會回傳黑色。 您可以設定不同的預設值，或將現有[的點陣資源](../../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)[從資源管理器](../../../../interface/the-explorer-window/the-explorer-window.md)拖曳到圖表中的輸入節點，以預覽欄位中的資料。這只適用於色彩和灰階輸入。 預設值在其他情境中使用時會持久，預覽點陣圖在其他處會被丟棄。
+預設情況下，若未插入任何電源，輸入顏色或灰階會回傳黑色。 您可以設定不同的預設值，或將現有[的點陣資源](../../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md) [從資源管理器](../../../../interface/the-explorer-window/the-explorer-window.md)拖曳到圖表中的輸入節點，以預覽欄位中的資料。這只適用於色彩和灰階輸入。 預設值在其他情境中使用時會持久，預覽點陣圖在其他處會被丟棄。
 
 如果你想在另一個圖的輸出中看到它，你必須將該圖匯出成點陣圖，以符合上述方法，或使用「情境內」編輯。
 
@@ -105,7 +105,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
-> *Substance 3D 資產（SBSAR）](../../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)不支援*[輸入節點&#x200B;*的相對於輸入*&#x200B;繼承方法。在發佈套件前，請將所有輸入節點的繼承方法設為 *相對於父* 節點。
+> *Substance 3D 資產（SBSAR）[&#128279;](../../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)不支援*輸入節點&#x200B;*的相對於輸入*&#x200B;繼承方法。在發佈套件前，請將所有輸入節點的繼承方法設為 *相對於父* 節點。
 
 ## 整合屬性
 

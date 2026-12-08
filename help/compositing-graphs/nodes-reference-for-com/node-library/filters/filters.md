@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 篩選器
 
-濾波器是處理輸入以產生修改過的「濾波」輸出的節點，類似你在其他知名影像應用中常見的做法。 材料濾波器](../../../../compositing-graphs/nodes-reference-for-com/node-library/material-filters/material-filters.md)最大的不同[在於它們只對一個（有時更多）輸入有效，且這些輸入並不代表完整的材料。
+濾波器是處理輸入以產生修改過的「濾波」輸出的節點，類似你在其他知名影像應用中常見的做法。 材料濾波器[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/material-filters/material-filters.md)最大的不同在於它們只對一個（有時更多）輸入有效，且這些輸入並不代表完整的材料。
 
 篩選器是最常見的主要分類之一。 除了 [Atomic 節點類別](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) 之外，沒有其他類別在從零開始建立貼圖時比它更實用。 花點時間了解每個子類別：
 

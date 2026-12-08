@@ -24,7 +24,7 @@ ht-degree: 3%
 
 設定 SDF 場景材質的基底顏色。
 
-接著，可以在 Shape splatter v2](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 [SDF 色彩&#x200B;*輸出中，針對所有已濺出的 SDF 形狀*&#x200B;擷取此顏色。
+接著，可以在 Shape splatter v2[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 SDF 色彩&#x200B;*輸出中，針對所有已濺出的 SDF 形狀*&#x200B;擷取此顏色。
 
 </td>
 </tr>

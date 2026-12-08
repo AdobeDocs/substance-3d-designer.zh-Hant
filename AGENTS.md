@@ -15,7 +15,7 @@ ht-degree: 0%
 ## 儲存庫結構
 
 * `help/` — 文件頁、可重複使用的包含內容及媒體。
-* `help/guide/TOC.md` — 目錄。 頁面條目使用儲存庫根相對連結（）`/help/...`;分組條目可以是帶有區段錨點的純標籤。 `TOC.md`同時也攜帶頁面樹元資料（`user-guide-title`， ， `breadcrumb-title``nudge`）。
+* `help/guide/TOC.md` — 目錄。 頁面條目使用儲存庫根相對連結（）`/help/...`;分組條目可以是帶有區段錨點的純標籤。 `TOC.md`同時也攜帶頁面樹元資料（`user-guide-title`， ， `breadcrumb-title`&#x200B;`nudge`）。
 * `help/assets/` — 共享資產，包括圖示與範本，以及舊有圖片。 請將新的頁面專屬媒體放入使用頁面的 `.resources` 資料夾，而非此處;保留共用資產及其參考資料。
 * `help/learning-tutorials/essentials/glossary/glossary.md` — 詞彙表，按字母順序排列，並以字母標頭錨點（如 `#a` 和 `#m`）排列。
 * `help/_includes/snippets.md` — 可重複使用的片段，包括以 `{{sample-<slug>}}`為參考的範例目錄列。
@@ -67,7 +67,7 @@ user-guide-title: ""
 * 英語是真實的來源;其他所有語言都是從英語翻譯而來。
 * 所有指向其他文件頁面的連結必須為 **相對** 連結;所有指向外部資源的連結必須為 **絕對** 連結。
 * 內容以 GitHub 風格的 Markdown 撰寫，並搭配 Experience League 自訂擴充功能/陷阱，詳見 [此](https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown)處。 在編輯頁面`help/`前先閱讀`.agents/skills/write-experience-league-markdown/SKILL.md`;同時也閱讀`.agents/skills/generate-node-documentation/SKILL.md`節點參考變更。
-* 每一次提交的變更都會經過自動化的 lint 檢查和 CI 中的連結驗證（見下文）——在判斷規則適用或連結需要修正之前，先檢查`markdownlint_custom.json``linkcheckexclude.json`並確認。
+* 每一次提交的變更都會經過自動化的 lint 檢查和 CI 中的連結驗證（見下文）——在判斷規則適用或連結需要修正之前，先檢查`markdownlint_custom.json`&#x200B;`linkcheckexclude.json`並確認。
 
 ## 驗證/配置範圍
 
@@ -80,5 +80,5 @@ user-guide-title: ""
 ## 工作慣例
 
 * 這是大量發佈說明的文件——發佈說明可存放於 `help/release-notes/`、 每個版本一個資料夾（例如 `version-16-0`）、plus `all-changes` 及 `old-versions` 彙總頁面下。 新增新版本時，請依照現有版本資料夾作為範本使用。
-* 若要使用工具新增範例，請執行 `python3 scripts/generate-sample.py <sample.yml>`。 YAML 需要非空字串欄位 、 （ 或 ）、 、 `Illustration` `Description`（`.png`、 或 `.jpeg`）、 （`Minimum version``<int>.<int>.<int>`）。 `.jpg``.zip``.sbs` `File` `Title`資產路徑是相對於 YAML 檔案來解析的。 在替換現有範例或資產前，此工具會提示。
-* 保持範例定義在 `help/_includes/snippets.md`、 中`help/learning-tutorials/all-samples/all-samples.md``all-samples.resources/`、且資產在其目錄中保持同步。保留 `<!-- sample-item -->` 插入標記。
+* 若要使用工具新增範例，請執行 `python3 scripts/generate-sample.py <sample.yml>`。 YAML 需要非空字串欄位 、 （ 或 ）、 、 `Illustration` `Description`（`.png`、 或 `.jpeg`）、 （`Minimum version`&#x200B;`<int>.<int>.<int>`）。 `.jpg`&#x200B;`.zip`&#x200B;`.sbs` `File` `Title`資產路徑是相對於 YAML 檔案來解析的。 在替換現有範例或資產前，此工具會提示。
+* 保持範例定義在 `help/_includes/snippets.md`、 中`help/learning-tutorials/all-samples/all-samples.md`&#x200B;`all-samples.resources/`、且資產在其目錄中保持同步。保留 `<!-- sample-item -->` 插入標記。

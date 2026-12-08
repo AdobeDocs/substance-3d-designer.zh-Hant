@@ -22,7 +22,7 @@ ht-degree: 0%
 
 ## 概觀
 
-在將自訂內容加入資料庫](../../../interface/preferences-window/project-settings/project-settings.md)後[，您需要讓它&#x200B;*變得可*&#x200B;被發現。
+在將自訂內容加入資料庫[&#128279;](../../../interface/preferences-window/project-settings/project-settings.md)後，您需要讓它&#x200B;*變得可*&#x200B;被發現。
 
 圖書館使用多項 *資料點* 來識別內容，以便篩選內容並在搜尋中呈現。 這些數據點包括：
 
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 ## 圖屬性
 
-SBS 和 SBSAR 檔案中的[圖表可&#x200B;*透過圖屬性區段中的](../../../compositing-graphs/graph-parameters/graph-parameters.md)[資料集進行篩選與搜尋*。](../../../before-you-start/overview/overview.md) [](../../../before-you-start/overview/overview.md)這些屬性中有些也可以設定在其他 [資源類型](../../../resources/resources.md)上。
+SBS 和 SBSAR 檔案中的[圖表可&#x200B;*透過圖屬性區段中的](../../../compositing-graphs/graph-parameters/graph-parameters.md) [資料集進行篩選與搜尋*。](../../../before-you-start/overview/overview.md) [&#128279;](../../../before-you-start/overview/overview.md)這些屬性中有些也可以設定在其他 [資源類型](../../../resources/resources.md)上。
 
 ## 自訂篩選器與資料夾
 
@@ -87,7 +87,7 @@ SBS 和 SBSAR 檔案中的[圖表可&#x200B;*透過圖屬性區段中的](../../
 
 >[!NOTE]
 >
-> 若未設定任何條件，則所有資料庫&#x200B;**內容都會&#x200B;****&#x200B;顯示。  
+> 若未設定任何條件，則所有資料庫&#x200B;**內容都會&#x200B;**&#x200B;**&#x200B;顯示。  
 
 ## 最佳實務
 
@@ -97,7 +97,7 @@ SBS 和 SBSAR 檔案中的[圖表可&#x200B;*透過圖屬性區段中的](../../
 * 除非你 *明確* 希望，否則不要建立與預設函式庫混合的自訂節點。 如果你的節點 *符合，它們會出現* 在預設篩選條件下，所以你必須確保使用 *不同的標籤/命名系統* 以避免這種情況
 * 使用&#x200B;*每個專案*&#x200B;唯一的&#x200B;**&#x200B;識別碼。只要在所有專案間保持一致&#x200B;*，這些欄位可以放在你想要的任何地方（例如</b><b>描述、<b>分類</b>或<b>使用者資料</b>）。*&#x200B;這讓依專案&#x200B;*搜尋與篩選內容*&#x200B;變得容易許多
 * 使用 <b>Author</b> 屬性來追蹤最初負責內容的人，無需翻查版本控制紀錄
-* 建立<b>圖示的一種有效率方式，是使用<b>圖示](../../../compositing-graphs/graph-parameters/graph-parameters.md)圖形屬性中的[「產生</b>」選項，或建立用於產生圖示</b>的圖形[範本](../../../interface/preferences-window/project-settings/project-settings.md)。這樣你才能確保一致性，也能省下製作它們的工作量。 所有預設的圖書館圖示都是透過這種方式在 Designer 中建立的！
+* 建立<b>圖示的一種有效率方式，是使用<b>圖示[&#128279;](../../../compositing-graphs/graph-parameters/graph-parameters.md)圖形屬性中的「產生</b>」選項，或建立用於產生圖示</b>的圖形[範本](../../../interface/preferences-window/project-settings/project-settings.md)。這樣你才能確保一致性，也能省下製作它們的工作量。 所有預設的圖書館圖示都是透過這種方式在 Designer 中建立的！
 
 ### 管理不同範圍的內容
 

@@ -45,7 +45,7 @@ ht-degree: 0%
 
 預設情況下，框架是一個帶有圓角的矩形，並以其 **框架顏色** 屬性中所選的顏色填滿。 該顏色的較深色調會套用在框架的輪廓上。
 
-標題屬性中的&#x200B;****&#x200B;標題會以灰色顯示在框架左上角。
+標題屬性中的&#x200B;**&#x200B;**&#x200B;標題會以灰色顯示在框架左上角。
 
 ![框架（預設狀態）](frame.resources/graph-frames-default.png "框架（預設狀態）"){width="512px" align="center"}
 
@@ -83,7 +83,7 @@ ht-degree: 0%
 
 +++ 捷徑
 
-如果在偏好設定中，鍵盤快速鍵已對應到「](../../../../interface/preferences-window/preferences-window.md)框架」項目[，當圖表檢視聚焦時按下該快捷鍵即可。
+如果在偏好設定中，鍵盤快速鍵已對應到「[&#128279;](../../../../interface/preferences-window/preferences-window.md)框架」項目，當圖表檢視聚焦時按下該快捷鍵即可。
 
 +++
 
@@ -125,7 +125,7 @@ ht-degree: 0%
 
 當框架建立時，其顏色預設會被設定為隨機色相。
 
-此行為可透過偏好設定](../../../../interface/preferences-window/preferences-window.md#graph)中圖表區段[的專用選項&#x200B;****「建立新框架時使用隨機顏色」切換。
+此行為可透過偏好設定[&#128279;](../../../../interface/preferences-window/preferences-window.md#graph)中圖表區段的專用選項&#x200B;**&#x200B;**「建立新框架時使用隨機顏色」切換。
 
 </td>
 <td width="40%" style="border: 0;" valign="top">
@@ -177,13 +177,13 @@ ht-degree: 0%
 
 ## 屬性
 
-選取框架時，屬性停靠欄[](../../../../interface/properties/properties.md)中可使用以下屬性：
+選取框架時，屬性停靠欄[&#128279;](../../../../interface/properties/properties.md)中可使用以下屬性：
 
 +++ 標題
 
 **標題**&#x200B;位於畫面左上角。其標題可見性可以透過「 **標題可見** 」屬性來開啟或關閉。
 
-標題的大小可以鎖定在最小螢幕尺寸，這樣縮小圖表時仍能清晰閱讀。 您可以透過勾選圖表檢視](../../../../interface/the-graph-view/the-graph-view.md)工具列的[「資訊&#x200B;**」下拉選單中的**「框架標題」選項來完成此操作。
+標題的大小可以鎖定在最小螢幕尺寸，這樣縮小圖表時仍能清晰閱讀。 您可以透過勾選圖表檢視[&#128279;](../../../../interface/the-graph-view/the-graph-view.md)工具列的「資訊&#x200B;**」下拉選單中的**「框架標題」選項來完成此操作。
 
 ![框架：標題](frame.resources/graph_frames_title.gif "框架：標題"){zoomable="yes"}
 
@@ -223,7 +223,7 @@ ht-degree: 0%
 
 <b>標題</b>以粗體字體顯示，位於畫面左上角。標題的可見性可以開啟或關閉。
 
-它的大小可以鎖定在最小螢幕尺寸，這樣在縮小圖表時仍能保持可讀性。 您可以透過勾選圖表檢視](../../../../interface/the-graph-view/the-graph-view.md)工具列的[「資訊</b>」下拉選單中的<b>「框架標題」選項來完成此操作。
+它的大小可以鎖定在最小螢幕尺寸，這樣在縮小圖表時仍能保持可讀性。 您可以透過勾選圖表檢視[&#128279;](../../../../interface/the-graph-view/the-graph-view.md)工具列的「資訊</b>」下拉選單中的<b>「框架標題」選項來完成此操作。
 
 </td>
 <td width="40%" style="border: 0;" valign="top">

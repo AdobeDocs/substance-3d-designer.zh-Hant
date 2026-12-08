@@ -24,11 +24,11 @@ ht-degree: 0%
 
 ![（錯誤）](parameters-not-working-as-expected.resources/error.svg)<b>問題</b>
 
-在使用 [Designer 的預覽模式](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)時，或從該圖表發佈](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的 Substance 3D 資產（SBSAR）[參數清單中，部分已暴露的圖形參數未&#x200B;*被列出*。
+在使用 [Designer 的預覽模式](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)時，或從該圖表發佈[&#128279;](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的 Substance 3D 資產（SBSAR）參數清單中，部分已暴露的圖形參數未&#x200B;*被列出*。
 
 ![（勾選）](parameters-not-working-as-expected.resources/check.svg)<b>建議步驟</b>
 
-缺失的參數很可能[是靜態參數](../../learning-tutorials/essentials/glossary/glossary.md#s)，圖&#x200B;*在處理*&#x200B;完成&#x200B;*後無法即時編輯——也就是說，這些參數無法即時編輯*&#x200B;以快速且有效地執行演算法。每次圖表被 *編輯* 或 *發佈*&#x200B;時，Designer 都會進行烹煮。 受此類限制影響的參數列於[本文件「暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」頁面的限制](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)部分[。
+缺失的參數很可能[是靜態參數](../../learning-tutorials/essentials/glossary/glossary.md#s)，圖&#x200B;*在處理*&#x200B;完成&#x200B;*後無法即時編輯——也就是說，這些參數無法即時編輯*&#x200B;以快速且有效地執行演算法。每次圖表被 *編輯* 或 *發佈*&#x200B;時，Designer 都會進行烹煮。 受此類限制影響的參數列於[本文件「暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」頁面的限制[&#128279;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)部分。
 
 因此，靜態參數在 Designer 中可見且可編輯，但在已發佈的 Substance 3D 資產中則隱藏&#x200B;**。您可以在發佈到 Substance 3D 資產之前，使用 [預覽模式](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 查看這些限制的生效情況。
 
@@ -51,4 +51,4 @@ ht-degree: 0%
 
 ![（勾選）](parameters-not-working-as-expected.resources/check.svg)<b>建議步驟</b>
 
-負整數目前尚未得到適當支援。 作為一個變通方法，可以在 Integer2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) 值中使用負整數值[，再用 [Swizzle Integer](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md) 節點將其擷取。
+負整數目前尚未得到適當支援。 作為一個變通方法，可以在 Integer2[&#128279;](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) 值中使用負整數值，再用 [Swizzle Integer](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md) 節點將其擷取。

@@ -18,9 +18,9 @@ ht-degree: 0%
 
 # 點陣圖資源
 
-點陣圖資源是套件](../../learning-tutorials/essentials/glossary/glossary.md#p)中的[一個資源。
+點陣圖資源是套件[&#128279;](../../learning-tutorials/essentials/glossary/glossary.md#p)中的一個資源。
 
-它可以透過 Bitmap 節點](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)在 Substance 圖中使用[，作為輸入輸入輸入[到 bakers](../../bakers/bakers.md)，直接在 3D 視圖](../../interface/3d-view/3d-view.md)中[套用成材質，......
+它可以透過 Bitmap 節點[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)在 Substance 圖中使用[&#128279;](../../interface/3d-view/3d-view.md)，作為輸入輸入輸入[到 bakers](../../bakers/bakers.md)，直接在 3D 視圖中套用成材質，......
 
 
 ## 儲存
@@ -30,7 +30,7 @@ ht-degree: 0%
 ### 在 Substance 3D 檔案（SBS）中
 
 點陣圖在 SBS 中如何儲存取決於你 [是連結還是匯入，](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)請先熟悉這個概念。\
-已建立或匯入的點陣圖可以使用點陣圖繪製工具](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)進行編輯[。
+已建立或匯入的點陣圖可以使用點陣圖繪製工具[&#128279;](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)進行編輯。
 
 與 SVG（向量圖形）資源不同，點陣圖總是外部儲存：
 * **連結** 點陣圖會在磁碟上的當前位置即時被參照，而 Designer 會在套件資料中保留對該位置的參考。
@@ -38,11 +38,11 @@ ht-degree: 0%
 
 ### 在 Substance 3D 資產（SBSAR）中
 
-在 SBSAR 檔案](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中[，積極參與圖形結果的位圖會&#x200B;*嵌入*&#x200B;檔案中。這表示它們對最終的 SBSAR 檔案大小有很大影響。
+在 SBSAR 檔案[&#128279;](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中，積極參與圖形結果的位圖會&#x200B;*嵌入*&#x200B;檔案中。這表示它們對最終的 SBSAR 檔案大小有很大影響。
 
 >[!TIP]
 >
-> 您可以在「最佳實務](../../learning-tutorials/essentials/best-practices/best-practices.md)」區段的「檔案大小減少指引」](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)頁面[中閱讀更多關於此影響[的資訊。\
+> 您可以在「最佳實務[&#128279;](../../learning-tutorials/essentials/best-practices/best-practices.md)」區段的「檔案大小減少指引」[&#128279;](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)頁面中閱讀更多關於此影響的資訊。\
 > 本頁面提供如何將嵌入 SBSAR 檔案中的位圖檔案大小降至最低的建議。
 
 
@@ -64,7 +64,7 @@ ht-degree: 0%
 | :-- | :-- |
 | **識別碼** | 用於參考套件中的點陣圖資源，必須是唯一的。 |
 | **檔案路徑** | 資源所參考的點陣圖在磁碟上的路徑。 |
-| **描述** | 此資源在資源的「總管](../../interface/the-explorer-window/the-explorer-window.md)」與[「資料庫](../../interface/the-library/the-library.md)」工具提示中所顯示[的描述。 |
+| **描述** | 此資源在資源的「總管[&#128279;](../../interface/the-explorer-window/the-explorer-window.md)」與[「資料庫](../../interface/the-library/the-library.md)」工具提示中所顯示的描述。 |
 | **類別** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |
 | **標籤** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |
 | **作者** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |

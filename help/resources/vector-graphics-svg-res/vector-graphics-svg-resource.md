@@ -20,9 +20,9 @@ ht-degree: 0%
 
 Substance 3D Designer 支援有限類型與功能集的向量圖形，透過 SVG 格式（可縮放向量圖形）提供。 SVG 檔案可以作為外部資源帶入，或直接在 Designer 中建立。
 
-匯入或建立時，資料會直接序列化成套件資料，因此不需要外部檔案。 接著可以使用向量編輯工具](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)在 2D 視圖[中進行編輯。
+匯入或建立時，資料會直接序列化成套件資料，因此不需要外部檔案。 接著可以使用向量編輯工具[&#128279;](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)在 2D 視圖中進行編輯。
 
-向量圖形可用於 Substance 圖形，透過 [SVG 節點](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/svg/svg.md)[將圖形光柵化](../../learning-tutorials/essentials/glossary/glossary.md#r)為像素。
+向量圖形可用於 Substance 圖形，透過 [SVG 節點](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/svg/svg.md) [將圖形光柵化](../../learning-tutorials/essentials/glossary/glossary.md#r)為像素。
 
 >[!TIP]
 >
@@ -37,7 +37,7 @@ Substance 3D Designer 支援有限類型與功能集的向量圖形，透過 SVG
 | :-- | :-- |
 | **識別碼** | 用於參考套件中的 SVG 資源，必須是唯一的。 |
 | **檔案路徑** | 資源所參考的 SVG 檔案在磁碟上的路徑。 |
-| **描述** | 此資源在資源的「總管](../../interface/the-explorer-window/the-explorer-window.md)」與[「資料庫](../../interface/the-library/the-library.md)」工具提示中所顯示[的描述。 |
+| **描述** | 此資源在資源的「總管[&#128279;](../../interface/the-explorer-window/the-explorer-window.md)」與[「資料庫](../../interface/the-library/the-library.md)」工具提示中所顯示的描述。 |
 | **類別** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |
 | **標籤** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |
 | **作者** | 用於[整理與整理圖書館](../../interface/the-library/the-library.md)中的[資源](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。 |

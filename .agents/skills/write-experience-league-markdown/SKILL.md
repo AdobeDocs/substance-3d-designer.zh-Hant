@@ -20,7 +20,7 @@ Experience League 透過自訂流程呈現帶有 GitHub 風味的 Markdown還有
 ## 文字格式
 
 * `**bold**`, `*italic*`, `***bold and italic***`.
-* 以反斜線`\*``\_`（、、等）跳脫字面特殊字元。
+* 以反斜線`\*`&#x200B;`\_`（、、等）跳脫字面特殊字元。
 * **標題/標題中的&amp;符號** 必須以（）或`and`編碼為
   `&amp;` — 標題中的 raw `&` 可能會破壞解析。
 * **用作字面文字（非真實 HTML）的角括號** 必須編碼：
@@ -136,8 +136,8 @@ Experience League 透過自訂流程呈現帶有 GitHub 風味的 Markdown還有
 </table>
 ```
 
-* 支援的資料表元素包括 `<table>`、 `<tbody>`、 `<thead>``<tfoot>`、
-  `<tr>`、、`<th>``<td>`、`<col>`、以及 `<colgroup>`，以及 supported內嵌元素如 `<p>`、 `<br>`、 `<ol>``<b>``<i>``<ul>`及
+* 支援的資料表元素包括 `<table>`、 `<tbody>`、 `<thead>`&#x200B;`<tfoot>`、
+  `<tr>`、、`<th>`&#x200B;`<td>`、`<col>`、以及 `<colgroup>`，以及 supported內嵌元素如 `<p>`、 `<br>`、 `<ol>`&#x200B;`<b>`&#x200B;`<i>`&#x200B;`<ul>`及
   `<li>`.
 * 請勿在 HTML 表格中使用 Markdown 語法。 例如，Markdown註解、圖片和連結可能會直接呈現;請改用 HTML 語法。
   `UICONTROL` 而 `DNL` 本地化標籤則是例外。
@@ -151,7 +151,7 @@ Experience League 透過自訂流程呈現帶有 GitHub 風味的 Markdown還有
 ## 程式碼
 
 * 內嵌程式碼：單次反向程式碼。
-* 有圍欄的區塊：三重反向引號，並可選擇語法語言高亮標示（` ```python `、 ` ```javascript `，等等）。
+* 有圍欄的區塊：三重反向引號，並可選擇語法語言高亮標示（` `&#x200B;``python `、 ` ``&#x200B;`javascript `，等等）。
 
 ## 備註/警示區塊
 
@@ -171,7 +171,7 @@ Experience League 透過自訂流程呈現帶有 GitHub 風味的 Markdown還有
 >This is an IMPORTANT note.
 ```
 
-支援類型：`NOTE`、、、 `IMPORTANT``CAUTION``WARNING``TIP`
+支援類型：`NOTE`、、、 `IMPORTANT`&#x200B;`CAUTION`&#x200B;`WARNING`&#x200B;`TIP`
 `ADMINISTRATION`, `AVAILABILITY`, `PREREQUISITES`, `ERROR`, `INFO`, `SUCCESS`.
 
 ## 影片嵌入

@@ -20,7 +20,7 @@ ht-degree: 0%
 
 這個 13.0.0 版本的 Substance 3D Designer 為材質美術師帶來了大量愛，新增了大量節點，Substance Engine 9.0 首次引入迴圈，圖表中新增了一個很棒的元素：傳送節點。 為了讓更多用戶滿意，我們引入全新的主畫面並提供更多語言。
 
-如前版本所述，此版本不再支援 Substance 模型圖表：這表示您無法再在 Designer 中開啟、編輯或匯出此類圖表。 你可以在我們社群論壇的這篇文章[](https://community.adobe.com/t5/substance-3d-designer-discussions/substance-model-graphs-end-of-life/td-p/13693731)中找到我們做出這個決定的所有原因。
+如前版本所述，此版本不再支援 Substance 模型圖表：這表示您無法再在 Designer 中開啟、編輯或匯出此類圖表。 你可以在我們社群論壇的這篇文章[&#128279;](https://community.adobe.com/t5/substance-3d-designer-discussions/substance-model-graphs-end-of-life/td-p/13693731)中找到我們做出這個決定的所有原因。
 
 *發行日期：2023 年 6 月 6 日*
 
@@ -53,7 +53,7 @@ ht-degree: 0%
 * [樣條多方二次曲線](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)：從一組點開始;
 * [樣條圓](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-circle/spline-circle.md)：沿著圓形形狀排列。
 
-你也可以在樣條之間建立<b>橋接</b>，讓 2 個樣條[](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-2-splines/spline-bridge-2-splines.md)曲線或 N 個樣條](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)曲線之間[有完整的樣條組合。
+你也可以在樣條之間建立<b>橋接</b>，讓 2 個樣條[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-2-splines/spline-bridge-2-splines.md)曲線或 N 個樣條[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)曲線之間有完整的樣條組合。
 
 <table>
 <tr style="border: 0;">
@@ -184,20 +184,20 @@ ht-degree: 0%
 
 上述所有新節點皆基於新的 Substance Engine 版本，並充分利用其主要新功能： <b>循環</b>。
 
-迴圈只設計給 Substance 函數圖](../../function-graphs/function-graphs.md)中使用[，你最有可能在[像素處理器](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)、[效果映射](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)或[值處理器](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)中實作它們。迴圈當然讓你可以輕鬆重複某個函式很多次，直到某個條件被遵守為止。 這會幫助你大幅減輕圖表的負擔，並提升準確度。
+迴圈只設計給 Substance 函數圖[&#128279;](../../function-graphs/function-graphs.md)中使用，你最有可能在[像素處理器](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)、[效果映射](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)或[值處理器](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)中實作它們。迴圈當然讓你可以輕鬆重複某個函式很多次，直到某個條件被遵守為止。 這會幫助你大幅減輕圖表的負擔，並提升準確度。
 
 這個專門的 [教學](https://www.youtube.com/watch?v=Ggoy8G90oDI)將幫助你開始操作迴圈。
 
 Substance Engine v9 也帶來了以下改進：
 
-* 漸層地圖](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)節點漸層編輯器中的[全新實體模式（即完全不插值）
+* 漸層地圖[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)節點漸層編輯器中的全新實體模式（即完全不插值）
 * Substance 函數圖中的原子 pow（） 節點
 * 在取樣器節點中新增邊框環繞選項（夾緊邊緣，重複此動作）
-* 在 Warp](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md) 與 [Directional Warp](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-warp/directional-warp.md) 節點中的[最近取樣
+* 在 Warp[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md) 與 [Directional Warp](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-warp/directional-warp.md) 節點中的最近取樣
 
 ## 入口節點
 
-[Portal](../../interface/the-graph-view/graph-items/graph-items.md) 節點是 Dot](../../interface/the-graph-view/graph-items/graph-items.md) 節點的新擴充[，可以隱藏圖形中的連結。
+[Portal](../../interface/the-graph-view/graph-items/graph-items.md) 節點是 Dot[&#128279;](../../interface/the-graph-view/graph-items/graph-items.md) 節點的新擴充，可以隱藏圖形中的連結。
 
 透過此功能，您可以隱藏非常長的連線來提升圖表的可讀性，並能從圖表中任何地方快速存取關鍵節點。
 

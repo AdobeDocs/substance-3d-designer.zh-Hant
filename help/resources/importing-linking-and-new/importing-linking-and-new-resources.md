@@ -25,7 +25,7 @@ Designer 支援三種模式來導入或建立用於專案的資源。
 [支援的資源](../resources.md#resource-types) 也可以放入套件中，以觸發匯入程序。
 如果資源可以匯入，系統會提示您選擇匯入模式。 如果沒有，該資源將會被連結。
 
-不支援或不支援[解壓](#extracted-resources)的檔案會作為通用資源](../resources.md#resource-types)連結[。
+不支援或不支援[解壓](#extracted-resources)的檔案會作為通用資源[&#128279;](../resources.md#resource-types)連結。
 
 
 ## 新資源
@@ -49,7 +49,7 @@ Designer 支援三種模式來導入或建立用於專案的資源。
 
 匯入的資源 **不再與其原始來源檔案連結** ：對來源檔案的變更不會帶到匯入的複本上。
 
-以 AxF 檔案](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)為例[，流程會稍微複雜一些;Substance 圖與點陣圖資源是從 AxF 套件建立的。不過這些都仍可在各自的編輯器中編輯：圖表檢視或 2D 檢視。
+以 AxF 檔案[&#128279;](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)為例，流程會稍微複雜一些;Substance 圖與點陣圖資源是從 AxF 套件建立的。不過這些都仍可在各自的編輯器中編輯：圖表檢視或 2D 檢視。
 
 >[!WARNING]
 >
@@ -78,7 +78,7 @@ Designer 支援三種模式來導入或建立用於專案的資源。
 
 ## 刪除資源
 
-從套件中刪除資源時， **會顯示「確認項目移除** 」對話框。 如果正在移除過程中的任何項目被其他資源&#x200B;*（例如[用於 [Substance 圖形](../../compositing-graphs/substance-compositing-graphs.md)的圖形實例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)與[點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)）所引用，對話框中會包含*&#x200B;警告及這些項目的清單&#x200B;*。*
+從套件中刪除資源時， **會顯示「確認項目移除** 」對話框。 如果正在移除過程中的任何項目被其他資源&#x200B;*（例如[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)用於 [Substance 圖形](../../compositing-graphs/substance-compositing-graphs.md)的圖形實例與[點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)）所引用，對話框中會包含*&#x200B;警告及這些項目的清單&#x200B;*。*
 
 >[!WARNING]
 >

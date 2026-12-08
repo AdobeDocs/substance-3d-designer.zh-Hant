@@ -18,11 +18,11 @@ ht-degree: 0%
 
 # 自訂您的工作空間
 
-本頁介紹在 Adobe Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 使用者介面中排列面板[的方法，並利用這些功能來強化您的工作流程。
+本頁介紹在 Adobe Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 使用者介面中排列面板的方法，並利用這些功能來強化您的工作流程。
 
 ## Windows 選單
 
-此選單讓您管理 Designer 的主要使用者介面元素。 每個選項都在本頁](../the-main-toolbar/the-main-toolbar.md)關於主要工具列的 <b>Windows</b> 章節[中說明。在這裡，我們將提供與此菜單相關的更多概念。
+此選單讓您管理 Designer 的主要使用者介面元素。 每個選項都在本頁[&#128279;](../the-main-toolbar/the-main-toolbar.md)關於主要工具列的 <b>Windows</b> 章節中說明。在這裡，我們將提供與此菜單相關的更多概念。
 
 <table style="border: 0">
 <tr style="border: 0;">
@@ -117,7 +117,7 @@ ht-degree: 0%
 > 當擴充基座被最大化時，某些介面行為可能會有所不同：
 > 
 > * 自動出現或更新的停靠點會在背景進行（例如屬性、2D 檢視）
-> * Windows 選單中的&#x200B;****&#x200B;選單項目已被停用&#x200B;**
+> * Windows 選單中的&#x200B;**&#x200B;**&#x200B;選單項目已被停用&#x200B;**
 > * 停靠標題列中的按鈕已被&#x200B;*停用*
 > * 主視窗&#x200B;*中已最大化的停靠點無法透過標題列移動*
 

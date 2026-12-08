@@ -24,7 +24,7 @@ ht-degree: 3%
 
 設定 SDF 場景的材質 ID。
 
-接著，就可以在 Shape splatter v2](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 [Splatter UVW *輸出中，針對所有已濺射的 SDF 形狀*&#x200B;擷取此值。
+接著，就可以在 Shape splatter v2[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 Splatter UVW *輸出中，針對所有已濺射的 SDF 形狀*&#x200B;擷取此值。
 
 </td>
 </tr>

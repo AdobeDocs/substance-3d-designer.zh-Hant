@@ -28,7 +28,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="70.00%" style="border: 0;" valign="top">
 
-烘焙視窗可以透過 Explorer](../interface/the-explorer-window/the-explorer-window.md) 視窗中的[網格檔進入。在網格名稱上按右鍵，選擇「**烘焙模型資訊**」以開啟烘焙視窗。
+烘焙視窗可以透過 Explorer[&#128279;](../interface/the-explorer-window/the-explorer-window.md) 視窗中的網格檔進入。在網格名稱上按右鍵，選擇「**烘焙模型資訊**」以開啟烘焙視窗。
 
 </td>
 <td width="30.00%" style="border: 0;" valign="top">

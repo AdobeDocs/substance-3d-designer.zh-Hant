@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 常數
 
-常數節點是一種建立靜態值、用於 Substance 函數圖中的方法。 與變](../../../../function-graphs/variables/variables.md)數不同[，它們無法被外部修改。
+常數節點是一種建立靜態值、用於 Substance 函數圖中的方法。 與變[&#128279;](../../../../function-graphs/variables/variables.md)數不同，它們無法被外部修改。
 
 此外，本頁也提供每種資料型態及常見使用情境的額外資訊。
 
@@ -41,8 +41,8 @@ ht-degree: 0%
 
 整數只有一個分量。 它作為選擇的索引非常有用，例如：
 
-* 選擇以下拉選單形式呈現給使用者的選項。 （請參閱本頁](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)的[「下拉清單」）
-* 選擇多重交換](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blending/multi-switch/multi-switch.md)器節點的[輸入。
+* 選擇以下拉選單形式呈現給使用者的選項。 （請參閱本頁[&#128279;](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)的「下拉清單」）
+* 選擇多重交換[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blending/multi-switch/multi-switch.md)器節點的輸入。
 
 >[!IMPORTANT]
 >
@@ -64,7 +64,7 @@ ht-degree: 0%
 **Integer2**
 
 Integer2 節點會產生一個靜態的 2 分量整數向量，其 `(X, Y)` 分量為\
-例如，它被用來在 Tile 產生器](../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/tile-generator/tile-generator.md)中設定 X 和 Y 的 2D 鋪磚[。
+例如，它被用來在 Tile 產生器[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/tile-generator/tile-generator.md)中設定 X 和 Y 的 2D 鋪磚。
 
 </td>
 </tr>
@@ -184,7 +184,7 @@ Float4 會產生一個靜態的四元件浮點向量。元件名稱 `X,Y,Z,W`為
 
 ## 其他
 
-Substance 函數圖中還有另外兩種資料型態：布林值與字串。 字串是在 Designer 第 6 版中與文字](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)節點同時[引入的。
+Substance 函數圖中還有另外兩種資料型態：布林值與字串。 字串是在 Designer 第 6 版中與文字[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)節點同時引入的。
 
 <table style="border: 0">
 <tr style="border: 0;">
@@ -198,7 +198,7 @@ Substance 函數圖中還有另外兩種資料型態：布林值與字串。 字
 **布林**
 
 布林值是目前最簡單的資料型態，只知道兩個狀態： `True` 或 `False`、 或 `1` `0`。\
-它以白色表示。 在沒有鑄造](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md)或使用[邏輯節點](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md)的情況下，無法在布[林與整數之間互換。
+它以白色表示。 在沒有鑄造[&#128279;](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md)或使用[邏輯節點](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md)的情況下，無法在布林與整數之間互換。
 
 這是一種極 [佳的方式，可以利用 If/Else 節點](../control-nodes/control-nodes.md#ifelse)來控制函數或圖的流動。
 
@@ -218,7 +218,7 @@ Substance 函數圖中還有另外兩種資料型態：布林值與字串。 字
 **String**
 
 字串節點會產生一個靜態字串，也就是一段文字。\
-它通常不太能與其他函數節點結合使用。 其主要目標是作為文字節點](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)的最終輸出[。
+它通常不太能與其他函數節點結合使用。 其主要目標是作為文字節點[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)的最終輸出。
 
 </td>
 </tr>

@@ -36,11 +36,11 @@ ht-degree: 0%
 
 只要選取節點，並使用情境選單中的「從選取建立圖表」，即可快速將節點拆分成新的圖表。 接著系統會提示您設定新圖的識別碼，該識別碼應為唯一。
 
-請注意，如果所選節點已連接圖中其他節點，您也應在新圖中建立[](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)輸入與[輸出](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)節點，以將這些連接帶入子圖。
+請注意，如果所選節點已連接圖中其他節點，您也應在新圖中建立[&#128279;](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)輸入與[輸出](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)節點，以將這些連接帶入子圖。
 
 此外，之後還應手動以參考新圖的實例節點替換原節點。
 
-最後，您應決定在將專案發佈至可共享的 SBSAR 檔案時，是否將子圖公開給使用者。 請參閱圖表屬性](../../../compositing-graphs/graph-parameters/graph-parameters.md)中的[「在 SBSAR 中暴露」參數。
+最後，您應決定在將專案發佈至可共享的 SBSAR 檔案時，是否將子圖公開給使用者。 請參閱圖表屬性[&#128279;](../../../compositing-graphs/graph-parameters/graph-parameters.md)中的「在 SBSAR 中暴露」參數。
 
 ### 關於繼承的一點話
 
@@ -52,7 +52,7 @@ ht-degree: 0%
 
 ### 我可以把自己的圖形實例加入節點函式庫嗎？
 
-<b>是的，這是可行 </b>的，但需要一些特定的設定。 請參閱本文件的「管理自訂內容與篩選器](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)」頁面以了解更多[資訊。
+<b>是的，這是可行 </b>的，但需要一些特定的設定。 請參閱本文件的「管理自訂內容與篩選器[&#128279;](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)」頁面以了解更多資訊。
 
 ### 你能檢查圖實例的來源圖嗎？
 
@@ -61,16 +61,16 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 在檢視來源圖表時，若&#x200B;**在偏好設定](../../../interface/preferences-window/preferences-window.md)的[「圖表**」區段勾&#x200B;*選***「情境內編輯**」選項，即可使用實例圖表的輸入資料。
+> 在檢視來源圖表時，若&#x200B;**在偏好設定[&#128279;](../../../interface/preferences-window/preferences-window.md)的「圖表**」區段勾&#x200B;*選&#x200B;***「情境內編輯**」選項，即可使用實例圖表的輸入資料。
 
-![（減號）](graph-instances-sub-graphs.resources/forbidden.svg)**&#x200B;無法檢查從 **Substance 3D 資產（SBSAR）**&#x200B;實例載入的圖表，因為這些圖表已經編譯完成。您只能在資源管理器&#x200B;**面板中載入資產**，以檢視已曝光的圖表清單及其參數。這些實例節點帶有 *綠色* 標籤。\
+![（減號）](graph-instances-sub-graphs.resources/forbidden.svg)**&#x200B;無法檢查從 &#x200B;** Substance 3D 資產（SBSAR）**&#x200B;實例載入的圖表，因為這些圖表已經編譯完成。您只能在資源管理器&#x200B;**&#x200B;面板中載入資產**，以檢視已曝光的圖表清單及其參數。這些實例節點帶有 *綠色* 標籤。\
 在節點上按右鍵以開啟其情境選單，並選擇 **「載入套件** 」選項。
 
 >[!NOTE]
 >
 > **原子節點**
 > 
-> *原子*&#x200B;節點是直接透過 Substance 引擎中的程式碼實作的，並非&#x200B;**&#x200B;圖形的實例，因此稱為 atomic：它們是 *Substance 圖](../../../compositing-graphs/substance-compositing-graphs.md)中所有*&#x200B;其他節點[最小的組件&#x200B;**。
+> *原子*&#x200B;節點是直接透過 Substance 引擎中的程式碼實作的，並非&#x200B;**&#x200B;圖形的實例，因此稱為 atomic：它們是 *Substance 圖[&#128279;](../../../compositing-graphs/substance-compositing-graphs.md)中所有*&#x200B;其他節點最小的組件&#x200B;**。
 
 ### 範例專案
 

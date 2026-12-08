@@ -41,7 +41,7 @@ ht-degree: 0%
 * 你是 **從圖表**&#x200B;匯出，不是從套件匯出。 套件本身不會產生影像內容。
 * 匯出的位圖數量（及解析度）由 **圖形的輸出** 決定。
 * 所有輸出/點陣圖都設定了檔案類型。
-* 出口和出版](../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)是不[一樣的，務必清楚了解兩者的差異！
+* 出口和出版[&#128279;](../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)是不一樣的，務必清楚了解兩者的差異！
 
 ## 顯示「匯出輸出」對話方塊
 
@@ -58,7 +58,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-在圖表檢視](../../interface/the-graph-view/the-graph-view.md)中[，點擊工具按鈕![](exporting-bitmaps.resources/tools-button.png)並選擇&#x200B;**「匯出輸出...」**
+在圖表檢視[&#128279;](../../interface/the-graph-view/the-graph-view.md)中，點擊工具按鈕![](exporting-bitmaps.resources/tools-button.png)並選擇&#x200B;**「匯出輸出...」**
 
 ![](exporting-bitmaps.resources/export-graph.gif){zoomable="yes"}
 
@@ -94,7 +94,7 @@ ht-degree: 0%
 
 ## 批次材質
 
-在 Designer 中處理 UV 圖塊網格時，匯出對話框可以用稍微不同的方式使用，允許一次批次匯出多個 UV 圖塊。 請確認你了解這個工作流程，並且已正確地將一個 Substance 圖](../../compositing-graphs/substance-compositing-graphs.md)指派[給一個或多個 UV-Tiles。\
+在 Designer 中處理 UV 圖塊網格時，匯出對話框可以用稍微不同的方式使用，允許一次批次匯出多個 UV 圖塊。 請確認你了解這個工作流程，並且已正確地將一個 Substance 圖[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)指派給一個或多個 UV-Tiles。\
 批次分頁也是匯出圖表解析度與工作（父）解析度不同的快速方式。
 
 以上述相同的方法開始對話框，只要確保你在資源管理器&#x200B;*中右鍵點擊* UV-Tile 指派的圖表，或在使用工具按鈕時，*已在圖表檢視中開啟該 UV-Tile 指派的圖表*&#x200B;即可。

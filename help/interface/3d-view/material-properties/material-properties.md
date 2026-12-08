@@ -177,7 +177,7 @@ Designer 會自動匹配部分識別碼，以確保與預設模型 OpenPBR 相�
 
 ### 環境遮蔽
 
-環境遮蔽屬性並非 ** OpenPBR 模型的一部分，但仍支援在 Rasterizer **與** OpenGL [**3D 渲染器](../3d-renderers/3d-renderers.md)中對 OpenPBR 材質**&#x200B;進行著色。
+環境遮蔽屬性並非 **&#x200B; OpenPBR 模型的一部分，但仍支援在 Rasterizer &#x200B;** 與**&#x200B; OpenGL [**&#x200B;3D 渲染器](../3d-renderers/3d-renderers.md)中對 OpenPBR 材質**&#x200B;進行著色。
 
 | 參數 | 使用識別碼 | 類型 | 預設 | 說明 |
 |---|---|---|---|---|
@@ -200,7 +200,7 @@ Adobe 標準材質（ASM）模型於 Designer 11.2 中引入，並一直是 Desi
 
 雖然 Designer 已轉為 OpenPBR 作為新的預設模型，但 ASM 仍然包含在內，且其屬性也被共享跨越 Rasterizer、GPU 路徑追蹤器以及 OpenGL [3D 渲染器](../3d-renderers/3d-renderers.md)。
 
-此模型在此有文件說明[](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)。
+此模型在此有文件說明[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)。
 
 <a name="usdpreviewsurface"></a>
 
@@ -210,4 +210,4 @@ UsdPreviewSurface 模型的目的是預覽具備基本功能集以促進相容�
 
 在 Designer 中，此材質模型僅支援 Rasterizer 與 GPU 路徑追蹤 [器的 3D 渲染器](../3d-renderers/3d-renderers.md)。
 
-此模型在此有文件說明[](https://openusd.org/dev/spec_usdpreviewsurface.html)。
+此模型在此有文件說明[&#128279;](https://openusd.org/dev/spec_usdpreviewsurface.html)。

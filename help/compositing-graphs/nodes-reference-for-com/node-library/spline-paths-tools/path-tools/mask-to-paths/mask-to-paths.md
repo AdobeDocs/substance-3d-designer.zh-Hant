@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 編碼路徑的方法在「路徑格式規範」](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)頁面中有說明[。
+> 編碼路徑的方法在「路徑格式規範」[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)頁面中有說明。
 
 <a name="inputs"></a>
 

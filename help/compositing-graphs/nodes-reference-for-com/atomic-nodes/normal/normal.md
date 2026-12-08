@@ -45,7 +45,7 @@ ht-degree: 1%
 </tr>
 </table>
 
-這是一個非常有用的節點，經常用於將高度貼圖輸入轉換為即時準備材料的法線貼圖。 在正常索貝](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-sobel/normal-sobel.md)爾單位和身高到正常世界單位中，還有其他替代方案[。
+這是一個非常有用的節點，經常用於將高度貼圖輸入轉換為即時準備材料的法線貼圖。 在正常索貝[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-sobel/normal-sobel.md)爾單位和身高到正常世界單位中，還有其他替代方案。
 
 
 

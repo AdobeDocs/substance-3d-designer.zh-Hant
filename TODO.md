@@ -50,7 +50,7 @@ ht-degree: 0%
 * [ ] 更新 `values-in-compositing-graphs` 頁面以配合新的常數值節點（並移除黃色輪廓的提及）
 * [X] 更新節點連接器視覺化 [inheritance-in-substance-compositing-graphs.md](/help/compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
 * [ ] 決定是否要在 [navigation-pin.md](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md) 和 [the-graph-view.md](help/interface/the-graph-view/the-graph-view.md) 頁面重複顯示導覽釘圖，或只在其中一頁顯示。
-  * [ ]完成後，將舊 GIF](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) 從釘選頁面移除[。
+  * [ ]完成後，將舊 GIF[&#128279;](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) 從釘選頁面移除。
 * [ ] 更新 [3d-scene-resource.md](help\resources\3d-scene-resource\3d-scene-resource.md) 頁面（舊 gif、稱為網格的場景、場景 UDIM 狀態的過時資訊）
 * [ ] 更新 [working-with-sdf-functions.md](help\learning-tutorials\workflows\working-with-sdf-functions.md) 頁面中的「P」輸入區，GIF 已變更，描述需要相應更新
 * [ ] 在節點參考頁面裡，刷新面板的視覺效果（不是節點本身），它們在機制上並不過時，但看起來非常過時（尤其是漸層和等級）。
@@ -84,7 +84,7 @@ ht-degree: 0%
 
 ### 學習中心（`learning` 分行）
 
-- [X] 了解哪些阻礙下載 SBS 檔案（在此](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379)提問[）
+- [X] 了解哪些阻礙下載 SBS 檔案（在此[&#128279;](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379)提問）
 - [X] 了解我們如何在不公開或納入目錄的情況下，進行頁面即時測試：
   - 頁面：新增至 `hold: true` 前言
   - 目錄：在目錄項目上新增 `{hide-from-toc}` 標籤

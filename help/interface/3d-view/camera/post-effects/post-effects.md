@@ -24,7 +24,7 @@ ht-degree: 1%
 
 這些效果由內部開發，僅適用於光柵化器與 GPU 路徑追蹤 [渲染器](../../../../interface/3d-view/3d-renderers/3d-renderers.md)。
 
-儲存 3D 場景資源](../../../../resources/3d-scene-resource/3d-scene-resource.md)或[場景狀態檔案](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)時啟用[的任何後製效果，都會作為場景狀態的一部分被儲存。
+儲存 3D 場景資源[&#128279;](../../../../resources/3d-scene-resource/3d-scene-resource.md)或[場景狀態檔案](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)時啟用的任何後製效果，都會作為場景狀態的一部分被儲存。
 
 ## 色調對應
 

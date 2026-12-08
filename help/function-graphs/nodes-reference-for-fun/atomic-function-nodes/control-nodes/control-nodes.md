@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 控制節點
 
-本頁說明功能圖](../../../../function-graphs/the-function-graph/the-function-graph.md)的節點[，其目的是控制&#x200B;*執行*&#x200B;流程。
+本頁說明功能圖[&#128279;](../../../../function-graphs/the-function-graph/the-function-graph.md)的節點，其目的是控制&#x200B;*執行*&#x200B;流程。
 
 <table style="border: 0">
 <tr style="border: 0;">
@@ -71,7 +71,7 @@ ht-degree: 0%
 
 這對於控制變數的狀態至關重要，無論是在建立、讀取還是更新時。
 
-您可以在本文件中的「使用集合/序列節點」](../../../../function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)頁面中了解更多關於序列節點[的資訊。
+您可以在本文件中的「使用集合/序列節點」[&#128279;](../../../../function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)頁面中了解更多關於序列節點的資訊。
 
 +++ 輸入連接器
 

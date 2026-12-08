@@ -55,7 +55,7 @@ ht-degree: 0%
 
 +++ 捷徑
 
-如果在偏好設定中，鍵盤快速鍵已對應到「](../../../../interface/preferences-window/preferences-window.md)註解」項目[，當圖表檢視聚焦時按下該快捷鍵。
+如果在偏好設定中，鍵盤快速鍵已對應到「[&#128279;](../../../../interface/preferences-window/preferences-window.md)註解」項目，當圖表檢視聚焦時按下該快捷鍵。
 
 +++
 
@@ -108,6 +108,6 @@ ht-degree: 0%
 
 >[!TIP]
 >
-> 在框架](../../../../interface/the-graph-view/graph-items/frame/frame.md)文件的說明</b>部分[了解更多此功能<b>。
+> 在框架[&#128279;](../../../../interface/the-graph-view/graph-items/frame/frame.md)文件的說明</b>部分了解更多此功能<b>。
 
 ![註解：HTML 標記](comment.resources/graph-comment_html-markup.gif "註解：HTML 標記"){zoomable="yes" align="center"}

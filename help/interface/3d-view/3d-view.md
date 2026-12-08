@@ -68,7 +68,7 @@ ht-degree: 0%
 > * 滑鼠滾輪向上&#x200B;*拉近場景*
 > * 右鍵加拖曳向上&#x200B;*推移畫面*
 > 
-> 縮放方向可在偏好設定](../../interface/preferences-window/preferences-window.md)中[反轉。
+> 縮放方向可在偏好設定[&#128279;](../../interface/preferences-window/preferences-window.md)中反轉。
 
 ### 選取並聚焦
 
@@ -122,15 +122,15 @@ Designer 預設支援基於影像的光照（IBL）。 高動態範圍點陣圖�
 
 ### 實質圖表
 
-您可以在 3D 檢視中將整個材質視為完整材質檢視。 這是最常見的工作方式，會將輸出節點](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的使用屬性與 3D 檢視材質的相關貼圖槽匹配[。這代表你的輸出必須正確設定（使用範本確保如此），並且你選擇了材質/視窗著色器支援
+您可以在 3D 檢視中將整個材質視為完整材質檢視。 這是最常見的工作方式，會將輸出節點[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的使用屬性與 3D 檢視材質的相關貼圖槽匹配。這代表你的輸出必須正確設定（使用範本確保如此），並且你選擇了材質/視窗著色器支援
 
 您可以在圖表檢視中點擊&#x200B;*右鍵（RMB*）一個空區[，並在情境選單中選擇「**在 3D 檢視**&#x200B;中檢視輸出」選項，以檢視圖表的所有](../../interface/the-graph-view/the-graph-view.md)輸出。
 
-您也可以在不打開圖表的情況下查看圖形的輸出，方法是在 Explorer](../the-explorer-window/the-explorer-window.md) 停靠區點選圖資源[上的 RMB，並在情境選單中選擇「**在 3D 檢視**&#x200B;中檢視輸出」選項。
+您也可以在不打開圖表的情況下查看圖形的輸出，方法是在 Explorer[&#128279;](../the-explorer-window/the-explorer-window.md) 停靠區點選圖資源上的 RMB，並在情境選單中選擇「**在 3D 檢視**&#x200B;中檢視輸出」選項。
 
 作為圖表情境選單的替代方案，您可以將圖表 [從資源管理器](../the-explorer-window/the-explorer-window.md) 停靠欄拖曳至3D檢視，以達到相同效果。
 
-載入圖表&#x200B;*時*，其輸出預設會自動套用在 3D 檢視中。您可以在偏好設定](../../interface/preferences-window/preferences-window.md)中[停用此行為。前往&#x200B;**「編輯>偏好設定>圖>常用**」，並在開啟圖表&#x200B;**選項時取消勾選「** 3D 檢視中的檢視輸出」。
+載入圖表&#x200B;*時*，其輸出預設會自動套用在 3D 檢視中。您可以在偏好設定[&#128279;](../../interface/preferences-window/preferences-window.md)中停用此行為。前往&#x200B;**「編輯>偏好設定>圖>常用**」，並在開啟圖表&#x200B;**選項時取消勾選「** 3D 檢視中的檢視輸出」。
 
 >[!NOTE]
 >
@@ -142,13 +142,13 @@ Designer 預設支援基於影像的光照（IBL）。 高動態範圍點陣圖�
 
 ### 單一節點/圖形輸出
 
-在 3D 檢視](https://substance3d.adobe.com/)中[，您可以在任何可用的材質通道中只檢視單一輸出。這雖然較少使用，但適合預覽快速測試或沒有輸出的單一節點。
+在 3D 檢視[&#128279;](https://substance3d.adobe.com/)中，您可以在任何可用的材質通道中只檢視單一輸出。這雖然較少使用，但適合預覽快速測試或沒有輸出的單一節點。
 
-您可以在圖表檢視](../../interface/the-graph-view/the-graph-view.md)中右鍵點擊[任何節點，並選擇<b>「在 3D 檢視</b>中檢視」，而非僅輸出節點。系統會顯示一個可用頻道清單，供您指派節點。 點選任一以確認。
+您可以在圖表檢視[&#128279;](../../interface/the-graph-view/the-graph-view.md)中右鍵點擊任何節點，並選擇<b>「在 3D 檢視</b>中檢視」，而非僅輸出節點。系統會顯示一個可用頻道清單，供您指派節點。 點選任一以確認。
 
 您也可以使用 *RMB* 將圖表檢視中的任何節點拖放到 3D 檢視中。 系統會顯示一個可用頻道清單，供您指派節點。 點選任一以確認。
 
-您可以透過在總管](../the-explorer-window/the-explorer-window.md)停靠欄中展開圖表資源[，並使用 *LMB* 將該輸出拖曳至 3D 檢視，來檢視任何單一的圖形輸出。系統會顯示一份可用頻道清單，列出可指派節點的頻道。 點選任一以確認。
+您可以透過在總管[&#128279;](../the-explorer-window/the-explorer-window.md)停靠欄中展開圖表資源，並使用 *LMB* 將該輸出拖曳至 3D 檢視，來檢視任何單一的圖形輸出。系統會顯示一份可用頻道清單，列出可指派節點的頻道。 點選任一以確認。
 
 ![檢視自訂 3D 網格](3d-view.resources/3d-mesh.gif "檢視自訂 3D 網格")
 
@@ -177,17 +177,17 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 >
 > **關於鑲嵌**
 > 
-> 網格的分格可透過&#x200B;**位移彈出視窗](displacement/displacement.md#tessellation)中的[分格因子**參數調整。
+> 網格的分格可透過&#x200B;**位移彈出視窗[&#128279;](displacement/displacement.md#tessellation)中的分格因子**&#x200B;參數調整。
 > 受該參數控制的特定屬性會依目前的 3D 渲染器而異：
 > 
-> * **Rasterizer/GPU 路徑追蹤器：** 每個物件的屬性，名為 **Refine level**。 在場景瀏覽器](scene-browser/scene-browser.md)中[選取物件`Mesh`，即可顯示其屬性並直接編輯。
+> * **Rasterizer/GPU 路徑追蹤器：** 每個物件的屬性，名為 **Refine level**。 在場景瀏覽器[&#128279;](scene-browser/scene-browser.md)中選取物件`Mesh`，即可顯示其屬性並直接編輯。
 > * **OpenGL：** 每個材質的屬性，名為 **Tessellation factor**。 前往 [材質屬性](#change-shader-properties) 頁面直接編輯。
 
 ![匯出場景](3d-view.resources/3d-view-export-scene.gif "匯出場景")
 
 ## 匯出場景
 
-在此頁面](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)了解如何匯出 3D 場景[。
+在此頁面[&#128279;](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)了解如何匯出 3D 場景。
 
 ### 匯出鑲嵌網格（僅限 OpenGL 渲染器）
 
@@ -220,7 +220,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 >
 > **TDR（僅限 Windows）**
 > 
-> 此功能要求逾時偵測與恢復（TDR</b>）<b>必須符合我們文件本頁](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)所列[建議值，並符合 Designer [技術需求](../../before-you-start/system-requirements/system-requirements.md)中所述。
+> 此功能要求逾時偵測與恢復（TDR</b>）<b>必須符合我們文件本頁[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)所列建議值，並符合 Designer [技術需求](../../before-you-start/system-requirements/system-requirements.md)中所述。
 
 ## 選單列
 
@@ -265,7 +265,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 * 環面
 
-<b>在 2D 檢視中顯示 UV：</b>啟用目前選取網格的 UV 以疊加形式在 2D 檢視](../2d-view/2d-view.md)中[顯示。
+<b>在 2D 檢視中顯示 UV：</b>啟用目前選取網格的 UV 以疊加形式在 2D 檢視[&#128279;](../2d-view/2d-view.md)中顯示。
 
 <b>從目前場景建立 3D 資源...：</b> 從目前場景建立一個新的 [3D 場景資源](../../resources/3d-scene-resource/3d-scene-resource.md) ，並以套件形式建立。
 
@@ -275,7 +275,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 <b>儲存狀態檔...： </b>將 3D 視圖目前狀態儲存到 [場景狀態檔](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) （\*.sbsscn）。
 
-<b>將目前狀態儲存為預設： </b>將 3D 視圖的當前狀態設定為 [場景狀態檔案](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) ，以在建立新 3D 視圖時預設使用。 每次重設或初始化 3D 視圖時，都會載入此檔案，且可在專案設定](../../interface/preferences-window/project-settings/project-settings.md)中[設定。
+<b>將目前狀態儲存為預設： </b>將 3D 視圖的當前狀態設定為 [場景狀態檔案](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) ，以在建立新 3D 視圖時預設使用。 每次重設或初始化 3D 視圖時，都會載入此檔案，且可在專案設定[&#128279;](../../interface/preferences-window/project-settings/project-settings.md)中設定。
 
 <b>出口場景：</b> *（僅限光柵化器/GPU 路徑追蹤渲染器）* 匯出目前場景為 [扁](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)平化場景，僅寫入結果場景，且對原始場景的任何參考都會遺失。 匯出場景的內容取決於所選匯出格式所支援的功能。\
 可用格式：STL、FBX、GLB、GLTF、PLY、USDC、USD、USDA、USDZ、OBJ。
@@ -300,19 +300,19 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 <b>編輯</b> - 在屬性視窗中編輯目前材質的設定。
 
-<b>著色器清單</b> - 目前 3D 渲染器](../../interface/3d-view/3d-renderers/3d-renderers.md)可用的[所有[著色器](../../learning-tutorials/essentials/glossary/glossary.md#s)。
+<b>著色器清單</b> - 目前 3D 渲染器[&#128279;](../../interface/3d-view/3d-renderers/3d-renderers.md)可用的所有[著色器](../../learning-tutorials/essentials/glossary/glossary.md#s)。
 
 <b>載入定義...： </b>（僅限 OpenGL 渲染器）讓你載入自訂 [的 GLSLFX 著色器。](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) 著色器已加入上述清單中。
 
-<b>重設共用參數：</b> 重設所有在著色器間通用的參數。 例如，在 Rasterizer/GPU 路徑追蹤器與 OpenGL 渲染器之間切換時，Adobe 標準材質](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中的[多個參數值會被帶入。
+<b>重設共用參數：</b> 重設所有在著色器間通用的參數。 例如，在 Rasterizer/GPU 路徑追蹤器與 OpenGL 渲染器之間切換時，Adobe 標準材質[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中的多個參數值會被帶入。
 
 <b>重新命名：</b> 變更此素材的標籤。
 
 <b>重設材質：</b> 將所有著色器參數重設為預設值。 如果貼圖連接到著色器的任一個取樣器，它們會被斷開連接。
 
-<b>將材質重設為場景狀態：</b>*（僅限 Rasterizer/GPU 路徑追蹤渲染器）*&#x200B;會將所有覆寫材質](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)的屬性[重設為場景原始值，包括原始材質（如有的話）。
+<b>將材質重設為場景狀態：</b>*（僅限 Rasterizer/GPU 路徑追蹤渲染器）*&#x200B;會將所有覆寫材質[&#128279;](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)的屬性重設為場景原始值，包括原始材質（如有的話）。
 
-<b>新增： </b>將一項新材料加入清單。 預設情況下，它未被使用，並可[透過場景瀏覽器](../../interface/3d-view/scene-browser/scene-browser.md)連接到場景材質](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)[。
+<b>新增： </b>將一項新材料加入清單。 預設情況下，它未被使用，並可[透過場景瀏覽器](../../interface/3d-view/scene-browser/scene-browser.md)連接到場景材質[&#128279;](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)。
 
 +++
 
@@ -430,7 +430,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 >[!INFO]
 >
->場景瀏覽器及其功能在專屬頁面](../../interface/3d-view/scene-browser/scene-browser.md)中有詳細[介紹。
+>場景瀏覽器及其功能在專屬頁面[&#128279;](../../interface/3d-view/scene-browser/scene-browser.md)中有詳細介紹。
 
 
 <img src="3d-view.resources/3d-view-scene-toolbar-select.png" width="24" />  <b>選擇</b>
@@ -439,7 +439,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 <code>LMB</code> 在場景中選取一個網格。
 
-選取場景中的單一網格。 選取的網格在視窗中會顯示藍色輪廓，並在場景瀏覽器](../../interface/3d-view/scene-browser/scene-browser.md)中[被標示出來。
+選取場景中的單一網格。 選取的網格在視窗中會顯示藍色輪廓，並在場景瀏覽器[&#128279;](../../interface/3d-view/scene-browser/scene-browser.md)中被標示出來。
 
 選取網格可使用情境選單，點擊右鍵即可顯示<code></code>.
 
@@ -471,25 +471,25 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 <img src="3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="24" />  <b>渲染器設定</b>
 
-在屬性](../properties/properties.md)停靠欄中顯示目前渲染器的[設定。
+在屬性[&#128279;](../properties/properties.md)停靠欄中顯示目前渲染器的設定。
 
 <br>
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width="24" />  <b>啟用 Pathtracer</b>
 
-切換 GPU 路徑追蹤](3d-renderers/3d-renderers.md#gpu-path-tracer)渲染器的選取[範圍。
+切換 GPU 路徑追蹤[&#128279;](3d-renderers/3d-renderers.md#gpu-path-tracer)渲染器的選取範圍。
 
 <br>
 
 <img src="3d-view.resources/3d-view-scene-toolbar-shadows.png" width="24" />  <b>啟用陰影</b>
 
-切換 Rasterizer](3d-renderers/3d-renderers.md#rasterizer) 渲染器中[即時陰影的渲染。
+切換 Rasterizer[&#128279;](3d-renderers/3d-renderers.md#rasterizer) 渲染器中即時陰影的渲染。
 
 <br>
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width="24" />  <b>啟用接地平面</b>
 
-切換 Rasterizer](3d-renderers/3d-renderers.md#rasterizer) 與 [GPU 路徑追蹤](3d-renderers/3d-renderers.md#gpu-path-tracer)渲染器中[地面平面的渲染。
+切換 Rasterizer[&#128279;](3d-renderers/3d-renderers.md#rasterizer) 與 [GPU 路徑追蹤](3d-renderers/3d-renderers.md#gpu-path-tracer)渲染器中地面平面的渲染。
 
 <br>
 
@@ -581,4 +581,4 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 為了最準確地呈現顏色，影像預設會以&#x200B;*與螢幕*&#x200B;所使用的&#x200B;*色彩空間相符的色彩空間*&#x200B;顯示。
 
-可用的控制項會依專案設定](../../interface/preferences-window/project-settings/project-settings.md)中[設定的色彩管理模式而定。在本頁的 [色彩管理](../../color-management/color-management.md) 區段中，進一步了解這些控制項。
+可用的控制項會依專案設定[&#128279;](../../interface/preferences-window/project-settings/project-settings.md)中設定的色彩管理模式而定。在本頁的 [色彩管理](../../color-management/color-management.md) 區段中，進一步了解這些控制項。

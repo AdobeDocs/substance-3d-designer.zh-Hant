@@ -59,7 +59,7 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果[，或連接至另一個 Path-processing 節點。 |
+| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果，或連接至另一個 Path-processing 節點。 |
 | <b>輸入#</b> <i>色彩/灰階</i> | 應在「每個頂點函數</b>」參數函數中<b>取樣的影像輸入。 |
 
 <a name="outputs"></a>

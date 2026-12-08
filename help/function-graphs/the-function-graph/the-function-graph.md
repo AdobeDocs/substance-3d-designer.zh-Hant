@@ -42,7 +42,7 @@ ht-degree: 0%
 
 ### 節點
 
-Substance 函數圖中可用的節點與你在 Substance 圖中會遇到的節點完全不同。 你可以在這裡](../nodes-reference-for-fun/nodes-reference-for-function-graphs.md)查看目錄[。
+Substance 函數圖中可用的節點與你在 Substance 圖中會遇到的節點完全不同。 你可以在這裡[&#128279;](../nodes-reference-for-fun/nodes-reference-for-function-graphs.md)查看目錄。
 
 ### 產出
 

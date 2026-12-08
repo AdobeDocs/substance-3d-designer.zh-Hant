@@ -24,7 +24,7 @@ ht-degree: 2%
 
 設定 SDF 場景材質的基底顏色、粗糙度與金屬度。
 
-接著可以針對 Shape splatter v2](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 輸出[中所有已濺射的 SDF 形狀擷取這些值。
+接著可以針對 Shape splatter v2[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 輸出中所有已濺射的 SDF 形狀擷取這些值。
 
 </td>
 </tr>

@@ -48,7 +48,7 @@ Substance 3D Designer 在使用 Windows 10 或 Windows 11 的系統上無法啟�
 
 舊版 Designer 可能因授權驗證過程中使用的函式庫過時而無法在 Windows 10 或 Windows 11 ** `libeay32.dll` 上啟動。
 
-您可以嘗試以&#x200B;*更新版本*&#x200B;取代函式庫，例如此](https://support.networkoptix.com/hc/en-us/articles/115015730007-Nx-Software-crashes-due-to-libeay32-dll-on-Windows)處所提供[版本（請選擇 32 位元 Windows 的檔案），依照以下步驟操作：
+您可以嘗試以&#x200B;*更新版本*&#x200B;取代函式庫，例如此[&#128279;](https://support.networkoptix.com/hc/en-us/articles/115015730007-Nx-Software-crashes-due-to-libeay32-dll-on-Windows)處所提供版本（請選擇 32 位元 Windows 的檔案），依照以下步驟操作：
 
 1. 在 Designer 的安裝目錄中找到該 `libeay32.dll` 檔案
 1. 若未來需要還原，請將檔案備份到安全位置
@@ -59,7 +59,7 @@ Substance 3D Designer 在使用 Windows 10 或 Windows 11 的系統上無法啟�
 >
 > 不支援的配置
 > 
-> 不支援 Windows 10。 您可以在系統需求](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多[資訊。
+> 不支援 Windows 10。 您可以在系統需求[&#128279;](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多資訊。
 > 
 > 已過維護期的 Designer 版本不予支援。 若系統進行重大變更，例如作業系統升級，這些版本可能無法穩定執行。
 
@@ -74,13 +74,13 @@ Substance 3D Designer 在使用 Windows 7、Windows 8 或 Windows 8.1 的系統�
 作為 11.3.0 版本&#x200B;**更新的一部分，我們升級了多個圖書館、工具與 SDK，導致&#x200B;*與 Windows 10 以下版本的 Windows 相容性受損*。**
 
 我們 *強烈* 建議升級到 Windows 10，因為 Microsoft 本身已不再支援主流使用的舊版本 Windows（請參見 [這裡](https://www.microsoft.com/en-us/windows/windows-7-end-of-life-support-information) 和 [這裡](https://docs.microsoft.com/en-us/lifecycle/faq/windows#windows-8.1)）。 因此，持續使用這些版本會 *帶來安全問題*。\
-如果無法升級至 Windows 10，*請勿將* Designer *安裝更新至 11.2.2 **版本**以上*。
+如果無法升級至 Windows 10，*請勿將* Designer *安裝更新至 11.2.2 **版本**&#x200B;以上*。
 
 >[!WARNING]
 >
 > 不支援的配置
 > 
-> 請注意，Windows 7、Windows 8 和 Windows 8.1 並不 *被官方支援*。 您可以在系統需求](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多[資訊。
+> 請注意，Windows 7、Windows 8 和 Windows 8.1 並不 *被官方支援*。 您可以在系統需求[&#128279;](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多資訊。
 
 ## Linux
 
@@ -123,7 +123,7 @@ Steam 版 Designer 無法啟動，且不會出現錯誤訊息。
 
 你可以透過記錄 Steam 應用程式來取得錯誤訊息。
 
-如同此處](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260)建議[，請完全關閉 Steam，然後從終端機執行以下指令（或為此指令建立捷徑）：
+如同此處[&#128279;](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260)建議，請完全關閉 Steam，然後從終端機執行以下指令（或為此指令建立捷徑）：
 
 ```
 steam 2>&1 | tee /path/to/logfile
@@ -208,4 +208,4 @@ progl <designer-application-path>
 
 >[!WARNING]
 >
-> 請注意，不支援&#x200B;*基於 Arch 的 Linux*&#x200B;發行版。您可以在系統需求](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多[資訊。
+> 請注意，不支援&#x200B;*基於 Arch 的 Linux*&#x200B;發行版。您可以在系統需求[&#128279;](../../before-you-start/system-requirements/system-requirements.md)頁面了解更多資訊。

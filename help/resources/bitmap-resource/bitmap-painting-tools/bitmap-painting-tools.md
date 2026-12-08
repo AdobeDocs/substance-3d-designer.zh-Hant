@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 點陣圖繪製工具
 
-本頁說明 2D 檢視](../../../interface/2d-view/2d-view.md)面板中適用於[相容點陣圖的繪畫工具。
+本頁說明 2D 檢視[&#128279;](../../../interface/2d-view/2d-view.md)面板中適用於相容點陣圖的繪畫工具。
 
 ![2D 檢視](bitmap-painting-tools.resources/2dview-paintingtools-main_1.png "中的點陣繪製工具 2D 檢視中的點陣繪製工具"){width="512px"}
 
@@ -26,13 +26,13 @@ ht-degree: 0%
 
 [2D 檢視](../../../interface/2d-view/2d-view.md)面板提供基本的點陣圖繪製工具，讓您能直接在應用程式內手動&#x200B;*建立或編輯影像*。這些工具特別有用，例如快速繪製 *遮罩*。
 
-這些工具支援筆輸入，包括 *筆壓*。 為了善用手繪顯示器，你可以[先把 2D 檢視](../../../interface/2d-view/2d-view.md)面板拆下來[](../../../interface/customizing-your-wor/customizing-your-workspace.md)，然後把它放到任何看起來更方便上色的配置中調整大小。
+這些工具支援筆輸入，包括 *筆壓*。 為了善用手繪顯示器，你可以[先把 2D 檢視](../../../interface/2d-view/2d-view.md)面板拆下來[&#128279;](../../../interface/customizing-your-wor/customizing-your-workspace.md)，然後把它放到任何看起來更方便上色的配置中調整大小。
 
 編輯可以 *單獨*&#x200B;復原，而在編輯影像時，2D 檢視面板的其他功能仍 *可使用* ，例如 [直方圖](../../../interface/2d-view/2d-view.md) 面板、 [平鋪顯示](../../../interface/2d-view/2d-view.md)和 [背景影像](../../../interface/2d-view/2d-view.md)。
 
 >[!IMPORTANT]
 >
-> 你只能在新進或匯](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)入的 8 位元&#x200B;*[點陣圖資源](../../../resources/bitmap-resource/bitmap-resource.md)[上繪製*。**
+> 你只能在新進或匯[&#128279;](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)入的 8 位元&#x200B;*[點陣圖資源](../../../resources/bitmap-resource/bitmap-resource.md)上繪製*。**
 
 >[!WARNING]
 >
@@ -44,16 +44,16 @@ ht-degree: 0%
 
 ## 啟用繪畫工具
 
-當符合以下關於點陣圖的條件時，繪製工具會在 2D 檢視](../../../interface/2d-view/2d-view.md)面板中自動[啟用：
+當符合以下關於點陣圖的條件時，繪製工具會在 2D 檢視[&#128279;](../../../interface/2d-view/2d-view.md)面板中自動啟用：
 
 * 點陣圖是[新資源或匯入資源](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
 * 點陣圖精度為 *8 位元*
-* 點陣圖會顯示在 2D 檢視](../../../interface/2d-view/2d-view.md)面板中[
+* 點陣圖會顯示在 2D 檢視[&#128279;](../../../interface/2d-view/2d-view.md)面板中
 
 **&#x200B;新的點陣圖可以透過以下方式建立：
 
 * 在[總管](../../../interface/the-explorer-window/the-explorer-window.md)面板中，按一下 SBS 套件&#x200B;*或套件內資料夾**上的* RMB 鍵以開啟其右鍵選單，然後開啟<b>「新增</b>」子選單並選擇「點陣圖</b>」<b>選項
-* 在圖表](../../../interface/the-graph-view/the-graph-view.md)中[建立點[陣圖節點](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)，並在情境選單中選擇「<b>從新資源...</b>」選項
+* 在圖表[&#128279;](../../../interface/the-graph-view/the-graph-view.md)中建立點[陣圖節點](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)，並在情境選單中選擇「<b>從新資源...</b>」選項
 
 <b>「新增點陣圖</b>」視窗會開啟，讓你設定&#x200B;*新點陣圖資源的名稱*、*解析度*&#x200B;與&#x200B;*背景顏色*。
 
@@ -67,13 +67,13 @@ ht-degree: 0%
 
 ## 工具列
 
-繪畫工具與選項排列在 *2D 檢視](../../../interface/2d-view/2d-view.md)面板內[的工具*&#x200B;列中。這些工具列可透過點擊並按住其控制柄&#x200B;*上的 LMB</b>（以三條線顯示）來移動至*&#x200B;面板任一側&#x200B;*或浮*&#x200B;動工具列&#x200B;*，然後在所需位置放開 <b>LMB</b>。*<b>
+繪畫工具與選項排列在 *2D 檢視[&#128279;](../../../interface/2d-view/2d-view.md)面板內的工具*&#x200B;列中。這些工具列可透過點擊並按住其控制柄&#x200B;*上的 LMB</b>（以三條線顯示）來移動至*&#x200B;面板任一側&#x200B;*或浮*&#x200B;動工具列&#x200B;*，然後在所需位置放開 <b>LMB</b>。*<b>
 
 啟用繪製工具時會顯示兩個工具列： [工具選擇工具列](#tool-selection-toolbar) 與工具選項工具列，以下將說明。
 
 ## 工具選擇工具列
 
-繪製工具可在預設位於 2D 檢視面板左側的「工具選取工具列&#x200B;****」中找到**。[](../../../interface/2d-view/2d-view.md)鍵盤快速鍵讓您能快速存取這些工具，並會在工具/函式名稱後方括號內標示：
+繪製工具可在預設位於 2D 檢視面板左側的「工具選取工具列&#x200B;**&#x200B;**」中找到**。[&#128279;](../../../interface/2d-view/2d-view.md)鍵盤快速鍵讓您能快速存取這些工具，並會在工具/函式名稱後方括號內標示：
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-secondary.png)<b>色彩選擇</b> <b>縮圖：</b> 讓您定義 *主* 色與 *次色* 。 點擊任一縮圖以顯示 <b>色彩編輯器</b> 視窗並定義顏色。 工具會使用 *原色* 。 主色與次色可 *隨時互換* （<b>X</b>）
 

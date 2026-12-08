@@ -34,8 +34,8 @@ ht-degree: 0%
 
 共有三種選擇：
 
-* <b>評估此產品</b>：舊版試用版已不再提供。 相反地，你可以在這裡或透過 Creative Cloud 桌面版，為每款 Substance 3D 應用程式[](https://www.adobe.com/creativecloud/3d-augmented-reality.html)開始 30 天試用。每個試用都獨立於其他 Substance 3D 應用程式，因此你可以一次試一個，也可以同時全部試。
-* <b>使用授權檔案</b>啟用：使用2022年9月30日前從Substance 3D網站](https://store.substance3d.com/user)帳戶頁面[下載的授權檔案（<b>\*.key</b>）啟用產品。
+* <b>評估此產品</b>：舊版試用版已不再提供。 相反地，你可以在這裡或透過 Creative Cloud 桌面版，為每款 Substance 3D 應用程式[&#128279;](https://www.adobe.com/creativecloud/3d-augmented-reality.html)開始 30 天試用。每個試用都獨立於其他 Substance 3D 應用程式，因此你可以一次試一個，也可以同時全部試。
+* <b>使用授權檔案</b>啟用：使用2022年9月30日前從Substance 3D網站[&#128279;](https://store.substance3d.com/user)帳戶頁面下載的授權檔案（<b>\*.key</b>）啟用產品。
 * <b>使用您的帳戶</b>啟用：舊有物質帳戶將不再可用於啟用。
 
 >[!IMPORTANT]
@@ -105,4 +105,4 @@ ht-degree: 0%
 
 ### 環境變數
 
-您可以使用環境變數](../../pipeline-and-project-con/environment-variables/environment-variables.md)覆寫 Designer 對檔案`license.key`[所檢查的位置。
+您可以使用環境變數[&#128279;](../../pipeline-and-project-con/environment-variables/environment-variables.md)覆寫 Designer 對檔案`license.key`所檢查的位置。

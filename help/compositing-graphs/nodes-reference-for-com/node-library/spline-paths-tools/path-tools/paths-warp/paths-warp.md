@@ -31,7 +31,7 @@ ht-degree: 1%
 
 ## 說明
 
-依據漸層輸入</b>變形輸入路徑<b>。（效果與傳送](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md)節點相同[。）
+依據漸層輸入</b>變形輸入路徑<b>。（效果與傳送[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md)節點相同。）
 
 </td>
 </tr>
@@ -43,8 +43,8 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果[，或連接至另一個 Path-processing 節點。 |
-| <b>漸層輸入</b> <i>灰階</i> | 高度狀的輸入控制扭曲的數量與方向。 （效果與傳送](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md)節點相同[。） |
+| <b>路徑</b> <i>顏色</i> | 編碼區段路徑的清單。 將此輸入連接到 Mask to Paths[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 的結果，或連接至另一個 Path-processing 節點。 |
+| <b>漸層輸入</b> <i>灰階</i> | 高度狀的輸入控制扭曲的數量與方向。 （效果與傳送[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/warp/warp.md)節點相同。） |
 
 <a name="outputs"></a>
 

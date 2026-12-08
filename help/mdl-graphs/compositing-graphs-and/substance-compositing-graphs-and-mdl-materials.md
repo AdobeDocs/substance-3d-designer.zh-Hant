@@ -18,13 +18,13 @@ ht-degree: 0%
 
 # 物質圖表與 MDL 材料
 
-本頁說明 Substance 圖形](../../compositing-graphs/substance-compositing-graphs.md)與 MDL 圖形之間的[協同效應，以及如何將 Substance 圖形[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的材質連結到 MDL 圖形輸入。
+本頁說明 Substance 圖形[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)與 MDL 圖形之間的協同效應，以及如何將 Substance 圖形[輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)的材質連結到 MDL 圖形輸入。
 
 ## 概觀
 
 Substance 圖的輸出可 *透過兩種方式傳遞給 MDL 材料的暴露參數* ，詳見本頁說明。
 
-如果目前套用在 3D 視圖中的 MDL 材質有暴露參數，而](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)該參數的類型正在&#x200B;*[變化](../../mdl-graphs/main-mdl-graph-concepts/main-mdl-graph-concepts.md)*——此類型可透過<b>暴露參數屬性中的[類型修改器</b>選項設定，這些參數可與&#x200B;*貼圖*&#x200B;連結：
+如果目前套用在 3D 視圖中的 MDL 材質有暴露參數，而[&#128279;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)該參數的類型正在&#x200B;*[變化](../../mdl-graphs/main-mdl-graph-concepts/main-mdl-graph-concepts.md)*——此類型可透過<b>暴露參數屬性中的類型修改器</b>選項設定，這些參數可與&#x200B;*貼圖*&#x200B;連結：
 
 * <b>可以將 Color</b> 參數連接到 RGBA 材質
 * 灰 <b>階紋理的 Float</b> 參數
@@ -50,7 +50,7 @@ Substance 圖實例可直接從 Explorer</b> 面板拖<b>曳到 MDL 圖中。來
 
 
 
-*[來自 [Substance 3D 檔案](../../before-you-start/overview/overview.md)（SBS）的 MDL](../../compositing-graphs/substance-compositing-graphs.md) 圖譜實例*
+*[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)來自 [Substance 3D 檔案](../../before-you-start/overview/overview.md)（SBS）的 MDL 圖譜實例*
 
 +++
 
@@ -59,7 +59,7 @@ Substance 圖實例可直接從 Explorer</b> 面板拖<b>曳到 MDL 圖中。來
 
 
 
-*[來自 [Substance 3D 資產](../../before-you-start/overview/overview.md)（SBSAR）的 Substance 圖](../../compositing-graphs/substance-compositing-graphs.md)實例，位於 MDL 圖中*
+*[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)來自 [Substance 3D 資產](../../before-you-start/overview/overview.md)（SBSAR）的 Substance 圖實例，位於 MDL 圖中*
 
 +++
 

@@ -71,7 +71,7 @@ Adobe 的 3D 渲染器從零開始打造，以支援現代技術，例如 [Mater
 
 >[!TIP]
 >
-> 您可以在專案設定](../../../interface/preferences-window/project-settings/project-settings.md)的「3D 檢視」區段中選擇啟動新 3D 檢視[時預設使用的渲染器。
+> 您可以在專案設定[&#128279;](../../../interface/preferences-window/project-settings/project-settings.md)的「3D 檢視」區段中選擇啟動新 3D 檢視時預設使用的渲染器。
 
 <a name="rasterizer"></a>
 
@@ -161,7 +161,7 @@ OpenGL 渲染器提供快速即時渲染，根據你的使用情境預設提供�
 
 <b>Tesselation + Displacement</b> - 將幾何體細分，並沿其法線排列頂點。
 
-在此了解更多關於 Designer [](../material-properties/material-properties.md#openpbr)中的 OpenPBR 的資訊。
+在此了解更多關於 Designer [&#128279;](../material-properties/material-properties.md#openpbr)中的 OpenPBR 的資訊。
 
 +++
 
@@ -176,7 +176,7 @@ Adobe 標準化的著色器。 確保所有 Adobe Substance 3D 應用程式之�
 
 <b>Tesselation + Displacement</b> - 將幾何體細分，並沿其法線排列頂點。
 
-Adobe 標準教材在本節](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)文件中有詳細[說明。
+Adobe 標準教材在本節[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)文件中有詳細說明。
 
 +++
 
@@ -288,7 +288,7 @@ Unlit 除錯著色器，無需任何光照即可視覺化貼圖。 只使用「�
 
 +++
 
-Designer 也提供使用 GLSLFX 檔案](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)為 OpenGL 渲染器[設定自己的著色器的功能。
+Designer 也提供使用 GLSLFX 檔案[&#128279;](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)為 OpenGL 渲染器設定自己的著色器的功能。
 
 >[!IMPORTANT]
 > 

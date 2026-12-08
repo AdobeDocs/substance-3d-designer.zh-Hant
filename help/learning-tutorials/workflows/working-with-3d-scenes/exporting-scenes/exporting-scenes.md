@@ -18,9 +18,9 @@ ht-degree: 0%
 
 # 匯出場景
 
-當你需要匯出包含 Designer 中所有編輯的場景時，請使用「匯出場景...」在 3D 檢視](../../../../interface/3d-view/3d-view.md)的「場景」選單中[執行操作。
+當你需要匯出包含 Designer 中所有編輯的場景時，請使用「匯出場景...」在 3D 檢視[&#128279;](../../../../interface/3d-view/3d-view.md)的「場景」選單中執行操作。
 
-對於匯出為 USD 格式，場景內容將與場景瀏覽器](../../../../interface/3d-view/scene-browser/scene-browser.md)中顯示[的樹狀結構相符。
+對於匯出為 USD 格式，場景內容將與場景瀏覽器[&#128279;](../../../../interface/3d-view/scene-browser/scene-browser.md)中顯示的樹狀結構相符。
 
 對於其他格式，場景內容及其內部結構會依所選檔案格式所支援的功能而有所不同。
 

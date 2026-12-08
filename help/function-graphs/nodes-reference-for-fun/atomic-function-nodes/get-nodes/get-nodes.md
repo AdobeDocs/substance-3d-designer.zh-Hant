@@ -22,7 +22,7 @@ ht-degree: 0%
 
 ![Substance 函數圖 - 取得 float](get-nodes.resources/assign-getfloat.gif "Substance 函數圖 - 取得 float"){width="80%" zoomable="yes" align="center"}
 
-Get 節點基本上就是抓取一個動態變數，然後從 Get Nodes 的輸出中回傳它，用於函式。 這些 Get 節點構成圖參數中定義[的輸入參數與[參數函數](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)之間的](../../../../compositing-graphs/graph-parameters/graph-parameters.md)連結。
+Get 節點基本上就是抓取一個動態變數，然後從 Get Nodes 的輸出中回傳它，用於函式。 這些 Get 節點構成圖參數中定義[&#128279;](../../../../compositing-graphs/graph-parameters/graph-parameters.md)的輸入參數與[參數函數](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)之間的連結。
 
 每次使用 Get 節點時，必須從下拉選單中選擇一個可用的值。 Get 節點會 **擷取對應類型的**&#x200B;值。 這表示你只會在 Get 節點的選單中看到有效的選項，永遠不能選擇無效的選項。 如果變數無法使用，代表存在型別不匹配
 

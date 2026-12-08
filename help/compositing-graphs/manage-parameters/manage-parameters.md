@@ -52,7 +52,7 @@ ht-degree: 0%
 
 此選單中的動作會影響 *該區段列出的所有* 參數：
 
-* <b>公開參數：</b> 開啟「批次暴露參數」對話框。 每暴露一個參數，動作會建立一個新的圖形輸入，並自動使用該圖形輸入設定函數。 在此專頁](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)中了解更多關於公開參數[的資訊。
+* <b>公開參數：</b> 開啟「批次暴露參數」對話框。 每暴露一個參數，動作會建立一個新的圖形輸入，並自動使用該圖形輸入設定函數。 在此專頁[&#128279;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)中了解更多關於公開參數的資訊。
 * <b>複製參數：</b> 請參閱 [下方「複製與貼上參數](#copy-and-paste-parameters) 」章節。
 * <b>貼上參數：</b> 請參閱 [下方「複製與貼上參數](../../compositing-graphs/manage-parameters/manage-parameters.md) 」章節。
 * <b>將參數儲存為預設檔：</b> 在此 [專頁](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)中進一步了解參數預設。
@@ -80,11 +80,11 @@ ht-degree: 0%
 </tr>
 </table>
 
-您可以透過三種方式將 Substance 函數圖](../../function-graphs/the-function-graph/the-function-graph.md)套用[到該參數：
+您可以透過三種方式將 Substance 函數圖[&#128279;](../../function-graphs/the-function-graph/the-function-graph.md)套用到該參數：
 
-* <b>作為新的圖形輸入顯示：</b> 這會建立一個新的圖形輸入，並自動使用該圖形輸入設定函數。 在此專頁](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)中了解更多關於公開參數[的資訊。
+* <b>作為新的圖形輸入顯示：</b> 這會建立一個新的圖形輸入，並自動使用該圖形輸入設定函數。 在此專頁[&#128279;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)中了解更多關於公開參數的資訊。
 * <b>空函數：</b> 從零開始撰寫函式。
-* <b>常數值：</b>從設定為參數目前值的常數值節點](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)開始[編輯函數。
+* <b>常數值：</b>從設定為參數目前值的常數值節點[&#128279;](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)開始編輯函數。
 * <b>重設：</b> 將參數重設為預設值與範圍。 如果對參數套用了函數，則會駁回該參數。
 
 >[!NOTE]
@@ -135,7 +135,7 @@ ht-degree: 0%
 
 ## 原子節點的限制
 
-由於某些原子節點](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md)的特定實作與控制方式，部分功能無法使用[。
+由於某些原子節點[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md)的特定實作與控制方式，部分功能無法使用。
 
 這些行動......
 

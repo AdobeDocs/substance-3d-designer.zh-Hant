@@ -88,7 +88,7 @@ top[uv\_pos] 和 bottom[uv\_pos] 共同構成文件的語意單元 U[uv\_pos]，
 
 本文件中定義的最後一個頂點的位址。 這對於新增新資料很有用。
 
-因此，它實際上可以是任何位於掃描線順序上大於最後一個頂點位址的位址。 它必須在 ]0， 1[×]0，.5[
+因此，它實際上可以是任何位於掃描線順序上大於最後一個頂點位址的位址。 它必須在 &rbrack;0， 1[×]0，.5&lbrack;
 
 <b>ZW</b>
 
@@ -259,7 +259,7 @@ E.g. 如果文件中有三條路徑，它們會儲存在 U[（0,1）\*pixel\_siz
 +++
 
 +++sample_next，sample_prev
-給定取樣頂端的值及其位置`*sampled\_position*`，回傳下一個（分別是前一個）頂點取樣值，並將 Float2 變數`*next\_sampled\_pos*`設定為該鄰居的位置（在上半部）（例如 &lt;returned value=&quot;&quot;> = SampleColor（next\_sampled\_pos， image0））。 &lt;/returned> `*sampled*``*input0PixSize*`必須等於路徑的像素大小（top[（0,0）]。YZ）。
+給定取樣頂端的值及其位置`*sampled\_position*`，回傳下一個（分別是前一個）頂點取樣值，並將 Float2 變數`*next\_sampled\_pos*`設定為該鄰居的位置（在上半部）（例如 &lt;returned value=&quot;&quot;> = SampleColor（next\_sampled\_pos， image0））。 &lt;/returned> `*sampled*`&#x200B;`*input0PixSize*`必須等於路徑的像素大小（top[（0,0）]。YZ）。
 
 如果目前像素 （`*sampled*`） 是 <b>起始</b> 頂點， *sample\_prev* 會回傳該頂點的下一個兄弟節點;同樣地，如果是 <b>End</b> 頂點， *sample\_next* 會回傳該頂點的下一個兄弟節點（也就是可能不是你想要的）。 請參考 `*sample\_next\_advanced*` 下方， `*sample\_prev\_advanced*` 以解決這個問題。
 
@@ -286,7 +286,7 @@ E.g. 如果文件中有三條路徑，它們會儲存在 U[（0,1）\*pixel\_siz
 
 在資料夾`Write`下方，你會找到一些小型輔助程式，可以建立一個 Float4，讓 <b>[Fx-Map]（../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md）。</b>
 
-事實上， [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) 會在繪製前先將 RGB 乘以 Alpha，因此實際數值會被取消預乘以補償這點。 如果你想在 Pixel 處理器](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)中使用這些功能[，我們建議你自己重新套用預乘法，或自行撰寫自訂版本（更符合你的使用情境且更易使用）。
+事實上， [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) 會在繪製前先將 RGB 乘以 Alpha，因此實際數值會被取消預乘以補償這點。 如果你想在 Pixel 處理器[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)中使用這些功能，我們建議你自己重新套用預乘法，或自行撰寫自訂版本（更符合你的使用情境且更易使用）。
 
 +++document_header
 建立文件標頭的上半部，並宣告您提供的路徑數量。
@@ -310,7 +310,7 @@ E.g. 如果文件中有三條路徑，它們會儲存在 U[（0,1）\*pixel\_siz
 
 +++
 
-沒有底部部分的路徑標頭或頂點建構器：兩者都編碼兩個連結到頂部部分，因此這個函式本質上是兩個 Float2 的向量 Float4 建構子。 如果你用 Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) 來寫[，別忘了把 XYZ 除以 W（W 是位址的 Y，永遠不應該是空）。
+沒有底部部分的路徑標頭或頂點建構器：兩者都編碼兩個連結到頂部部分，因此這個函式本質上是兩個 Float2 的向量 Float4 建構子。 如果你用 Fx-Map[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) 來寫，別忘了把 XYZ 除以 W（W 是位址的 Y，永遠不應該是空）。
 
 您可以在承載 [Paths 多邊形](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)節點的 path\_polygon.sbs </b>*套件中找到相關範例，說明如何使用這些函式<b>*。
 
@@ -323,7 +323,7 @@ E.g. 如果文件中有三條路徑，它們會儲存在 U[（0,1）\*pixel\_siz
 
 你首先需要熟悉 Fx-Map。 如果不是這樣，請查看 [具體文件](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)。
 
-我們建議您參考 paths\_trace.sbs 中的 <b>*Paths 預覽](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)功能，以及 [paths\_polygon.sbs*</b> 中的 <b>*Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 實作[，了解如何使用 Fx-Map 分別讀取與寫入*</b>&#x200B;路徑。
+我們建議您參考 paths\_trace.sbs 中的 <b>*Paths 預覽[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)功能，以及 [paths\_polygon.sbs*</b> 中的 <b>*Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 實作，了解如何使用 Fx-Map 分別讀取與寫入*</b>&#x200B;路徑。
 
 +++
 

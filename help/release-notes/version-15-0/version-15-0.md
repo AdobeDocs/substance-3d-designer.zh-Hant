@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ### 全新光柵化器與路徑追蹤器
 
-這次新版本讓你能使用進階 [的 3D 渲染器](../../interface/3d-view/3d-renderers/3d-renderers.md)，具備光柵化模式（可在處理材質時即時預覽）以及路徑追蹤模式（光線追蹤模式，以獲得完美且精確的渲染效果）。 這款新渲染器透過光柵化模式中的陰影等功能強化，提升品質與效能，並專為支援像 MaterialX](https://materialx.org/) 這[類未來技術而設計。它補充了 Designer 中現有的 OpenGL 與 Iray 渲染器，並與 Substance 3D Viewer 和 Substance 3D Sampler 中的渲染器相呼應，確保整個生態系統的使用體驗一致。
+這次新版本讓你能使用進階 [的 3D 渲染器](../../interface/3d-view/3d-renderers/3d-renderers.md)，具備光柵化模式（可在處理材質時即時預覽）以及路徑追蹤模式（光線追蹤模式，以獲得完美且精確的渲染效果）。 這款新渲染器透過光柵化模式中的陰影等功能強化，提升品質與效能，並專為支援像 MaterialX[&#128279;](https://materialx.org/) 這類未來技術而設計。它補充了 Designer 中現有的 OpenGL 與 Iray 渲染器，並與 Substance 3D Viewer 和 Substance 3D Sampler 中的渲染器相呼應，確保整個生態系統的使用體驗一致。
 
 ![光柵化器中的陰影與半透明](version-15-0.resources/feature_1b.png)
 
@@ -196,7 +196,7 @@ ht-degree: 0%
 ### 修正
 
 * [3D 視圖]匯出的 USD 場景中的貼圖未正確套用
-* [3D 檢視][UDIM]在圖表偏好設定中關閉「自動開啟圖表」時，無法在 3D 檢視中檢視 UDIM 圖表輸出
+* [3D 檢視]&#x200B;[UDIM]在圖表偏好設定中關閉「自動開啟圖表」時，無法在 3D 檢視中檢視 UDIM 圖表輸出
 * [Bakers]「反別名。」以及「Avg. 非適用烘焙師的法線儲存格為空白且可編輯
 * [Bakers]「重新整理」動作在偏好設定中停用時會使用光線追蹤後端
 * [烘焙師]在「重新整理所有烘焙地圖」過程中失敗後，烘焙師被封鎖為忙碌

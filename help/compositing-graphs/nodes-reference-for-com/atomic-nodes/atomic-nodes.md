@@ -56,7 +56,7 @@ ht-degree: 1%
 
 [![原子節點：方向模糊](atomic-nodes.resources/comp_dirmotionblur.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
-[方向模糊](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)[](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
+[方向模糊](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
 </td>
 </tr>
@@ -278,7 +278,7 @@ ht-degree: 1%
 
 ### 圖書館
 
-函式庫](../../../interface/the-library/the-library.md)中的[「原子節點」類別涵蓋所有原子節點。它們可以拖放到實體圖中。
+函式庫[&#128279;](../../../interface/the-library/the-library.md)中的「原子節點」類別涵蓋所有原子節點。它們可以拖放到實體圖中。
 
 ### 鍵盤快速鍵
 

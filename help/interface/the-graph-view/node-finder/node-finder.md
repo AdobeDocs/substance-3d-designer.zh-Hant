@@ -30,7 +30,7 @@ ht-degree: 0%
 * 節點的 **UID** （唯一識別碼）
 * 節點的 **標籤**
 
-搜尋可以遞迴遍歷[圖實例](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)，因此節點與變數可以在子](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)圖間找到[。\
+搜尋可以遞迴遍歷[圖實例](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)，因此節點與變數可以在子[&#128279;](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)圖間找到。\
 如果您不確定需要搜尋的確切詞彙，則提供模糊搜尋選項，以套用容差範圍。
 
 ## 介面
@@ -170,7 +170,7 @@ ht-degree: 0%
 
 ### 暴露的參數與變數
 
-可直接搜尋外洩參數](../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)的識別碼[，或任何其他變數。
+可直接搜尋外洩參數[&#128279;](../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)的識別碼，或任何其他變數。
 
 </td>
 <td width="30%" style="border: 0;" valign="top">
@@ -229,7 +229,7 @@ ht-degree: 0%
 
 +++ Get/Set 節點
 
-在圖中搜尋變數（包括外露參數）時，搜尋會突顯所有 Get](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 或 [Set](../../../function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md) 節點在該節點參數函數中使用該變數的節點[。
+在圖中搜尋變數（包括外露參數）時，搜尋會突顯所有 Get[&#128279;](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 或 [Set](../../../function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md) 節點在該節點參數函數中使用該變數的節點。
 
 ![節點尋找器：搜尋變數匹配 取得使用該變](node-finder.resources/node-finder-exposed-parameter-01.gif "數的節點尋找器 尋找變數 取得使用該變數的節點"){zoomable="yes" align="center"}
 

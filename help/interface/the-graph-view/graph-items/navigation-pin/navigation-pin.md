@@ -49,7 +49,7 @@ ht-degree: 0%
 
 +++ 捷徑
 
-如果在偏好設定](../../../../interface/preferences-window/preferences-window.md)中[將鍵盤快速鍵對應到「釘選」項目，當圖表檢視聚焦時按下該快捷鍵。
+如果在偏好設定[&#128279;](../../../../interface/preferences-window/preferences-window.md)中將鍵盤快速鍵對應到「釘選」項目，當圖表檢視聚焦時按下該快捷鍵。
 
 +++
 

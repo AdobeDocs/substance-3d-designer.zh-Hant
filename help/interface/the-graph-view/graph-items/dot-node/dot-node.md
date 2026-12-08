@@ -124,14 +124,14 @@ ht-degree: 0%
 
 ### 刪除入口網站
 
-當傳送端&#x200B;****&#x200B;名稱被清除，或隱藏連線被以下方式刪除時，入口網站會被刪除：
+當傳送端&#x200B;**&#x200B;**&#x200B;名稱被清除，或隱藏連線被以下方式刪除時，入口網站會被刪除：
 
 * 選擇一個入口網站，然後選擇隱藏的連線並刪除它;
 * 選擇接收器，並在屬性中按下&#x200B;**輸入入口旁**&#x200B;的 X **鍵**。
 
 >[!IMPORTANT]
 >
-> FX-Map 圖表](../../../../function-graphs/fxmaps/fxmaps.md)不支援[將點節點作為入口。
+> FX-Map 圖表[&#128279;](../../../../function-graphs/fxmaps/fxmaps.md)不支援將點節點作為入口。
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">

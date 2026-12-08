@@ -47,12 +47,12 @@ ht-degree: 0%
 +++
 
 +++為什麼不自動、隨時公開所有參數呢？
-<b> [Substance 圖表](../../../compositing-graphs/substance-compositing-graphs.md）可能相當複雜，且可能同時包含數百個參數。 每次都向使用者展示所有參數並不合理，尤其是當你建立一個目標很簡單、不需要太多參數的圖表時。</b> 在公開參數時，你扮演 UI 或 UX 設計師：思考哪些控制項合理、需要哪些數值，以及如何讓它對自己、線上其他使用者或同事都容易使用。
+<b> [Substance 圖表](../../../compositing-graphs/substance-compositing-graphs.md)可能相當複雜，且可能同時包含數百個參數。 每次都向使用者展示所有參數並不合理，尤其是當你建立一個目標很簡單、不需要太多參數的圖表時。</b> 在公開參數時，你扮演 UI 或 UX 設計師：思考哪些控制項合理、需要哪些數值，以及如何讓它對自己、線上其他使用者或同事都容易使用。
 
 +++
 
 +++我需要懂數學才能曝光嗎？ 我應該理解 Substance 函數圖表嗎？
-***充分運用暴露參數不需要數學知識，函數的使用也同樣如此。***  作為初學者，你幾乎可以完全避免在函數圖](../../../function-graphs/function-graphs.md)中[進行數學運算。唯一強烈建議 [的是對不同資料型態有不錯的基礎知識，例如整數、浮點數和布林。](../../../function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
+***充分運用暴露參數不需要數學知識，函數的使用也同樣如此。***  作為初學者，你幾乎可以完全避免在函數圖[&#128279;](../../../function-graphs/function-graphs.md)中進行數學運算。唯一強烈建議 [的是對不同資料型態有不錯的基礎知識，例如整數、浮點數和布林。](../../../function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
 
 +++
 
@@ -64,7 +64,7 @@ ht-degree: 0%
 
 ### 單曝光法
 
-1. 在屬性](../../../interface/properties/properties.md)面板的「特定參數」標籤下找到您想要公開的[參數
+1. 在屬性[&#128279;](../../../interface/properties/properties.md)面板的「特定參數」標籤下找到您想要公開的參數
 1. 點擊 ![](exposing-a-parameter.resources/image2020-9-17-15-35-59.png) 下拉選項按鈕
 1. 從下拉清單中選擇![](exposing-a-parameter.resources/image2020-9-17-15-37-7.png)<b>「顯示為新圖形輸入</b>」，這是第一個選項。
 1. <b>會出現「顯示參數」</b>對話框，依您所需要設定任何參數屬性。
@@ -77,7 +77,7 @@ ht-degree: 0%
 >[!NOTE]
 >
 > 大多數數值領域都支援 *基本的數學公式* 作為輸入——例如 `17+3.5`， ， `7/3`， `(4+2)*3`。 按下 *Enter* 鍵以驗證公式，結果將輸入欄位。 如果公式無效，欄位會回復到先前的值。\
-> 應用程式其他部分的部分數值欄位，例如[](../../../interface/properties/properties.md)屬性擴充包，也支援此功能。
+> 應用程式其他部分的部分數值欄位，例如[&#128279;](../../../interface/properties/properties.md)屬性擴充包，也支援此功能。
 
 ![批次暴露方法導覽](exposing-a-parameter.resources/batch-expose-2.gif "批次暴露方法導覽"){width="512px"}
 
@@ -102,7 +102,7 @@ ht-degree: 0%
 | --- | --- |
 | [漸層漸變](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)、 [曲線編輯器](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md)、 [字型](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)、 [層級直方圖](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | 要求使用無法用於使用者自訂參數的小工具。 |
 
-另一個重要的限制與靜態參數](../../../learning-tutorials/essentials/glossary/glossary.md#s)有關[。這些在已發佈的 Substance 3D 資產（SBSAR）](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中無法更改[。
+另一個重要的限制與靜態參數[&#128279;](../../../learning-tutorials/essentials/glossary/glossary.md#s)有關[。這些在已發佈的 Substance 3D 資產（SBSAR）](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中無法更改。
 
 靜態參數——相較於動態參數——*在圖*&#x200B;被烹煮&#x200B;*後——也就是說，為了快速且有效率地執行演算法而進行處理，無法即時編輯*。每次圖表被 *編輯* 或 *發佈*&#x200B;時，Designer 都會進行烹煮。
 
@@ -183,7 +183,7 @@ ht-degree: 0%
 
 >[!WARNING]
 >
-> 預覽模式旨在盡可能準確地呈現已發佈的 Substance 3D 資產（SBSAR](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)）的[使用體驗。因此，本頁面列出的限制將適用於此模式，例如 *清單中缺少*&#x200B;靜態參數。
+> 預覽模式旨在盡可能準確地呈現已發佈的 Substance 3D 資產（SBSAR[&#128279;](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)）的使用體驗。因此，本頁面列出的限制將適用於此模式，例如 *清單中缺少*&#x200B;靜態參數。
 
 ![複製並貼上輸入參數](exposing-a-parameter.resources/copy-paste-params-2.gif "複製並貼上輸入參數"){width="512px"}
 

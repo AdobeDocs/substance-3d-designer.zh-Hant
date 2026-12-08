@@ -24,7 +24,7 @@ ht-degree: 0%
 
 由於 Designer 使用 [USD](https://openusd.org/release/index.html) 來描述和管理其場景，其術語與概念都可在該場景樹中找到。
 
-透過點擊 3D 視圖場景工具列](../../../interface/3d-view/3d-view.md)中[專屬的切換按鈕![](scene-browser.resources/sceneBrowser-toggleButton.png)來顯示。
+透過點擊 3D 視圖場景工具列[&#128279;](../../../interface/3d-view/3d-view.md)中專屬的切換按鈕![](scene-browser.resources/sceneBrowser-toggleButton.png)來顯示。
 
 ![場景瀏覽器 - 已載入的 3D 場景](scene-browser.resources/loaded3DScene.png "場景瀏覽器 - 已載入的 3D 場景"){zoomable="yes"}
 
@@ -38,7 +38,7 @@ ht-degree: 0%
 
 物件會被父子化到其他物件，直到場景根節點。 父物件有一個箭頭按鈕，用來展開或摺疊其子物件的清單。
 
-部分物件具有可在屬性停靠中選取時顯示與編輯[的屬性：環境、攝影機、燈光、`Mesh`物件及材質[覆寫](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)。](../../../interface/properties/properties.md)
+部分物件具有可在屬性停靠中選取時顯示與編輯[&#128279;](../../../interface/properties/properties.md)的屬性：環境、攝影機、燈光、`Mesh`物件及材質[覆寫](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)。
 
 </td>
 <td width="30.00%" style="border: 0;" valign="top">
@@ -67,7 +67,7 @@ ht-degree: 0%
 
 在使用「編輯...」時在「燈光」、「相機」和「環境」選單中操作，這些物件即為正在編輯的物件，無論場景中是否存在其他燈光、相機或環境。
 
-這些物件在匯出](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)時[會包含在場景中。
+這些物件在匯出[&#128279;](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)時會包含在場景中。
 
 </td>
 <td width="30.00%" style="border: 0;" valign="top">

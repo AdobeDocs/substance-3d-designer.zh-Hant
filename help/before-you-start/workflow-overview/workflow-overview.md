@@ -37,7 +37,7 @@ Substance 3D Designer 是一款基於節點的編輯器。 這表示幾乎所有
 實例化圖表是 Designer 中的一個關鍵流程。 它允許你透過將圖或圖的一部分打包成可重複使用的節點來建立自己的節點。 這些稱為 [實例節點](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) ，透過重複使用圖形，讓你能更有效率地工作。\
 舉例來說：你有沒有發展出一套很棒的邊緣磨損技巧？ 把它拆成獨立的圖表，在其他專案中重複使用！
 
-關於圖實例的更多資訊，請參閱[](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)專門介紹其在 [Substance 圖](../../compositing-graphs/substance-compositing-graphs.md)中的應用的章節。
+關於圖實例的更多資訊，請參閱[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)專門介紹其在 [Substance 圖](../../compositing-graphs/substance-compositing-graphs.md)中的應用的章節。
 
 ![圖表參數簡化](workflow-overview.resources/parameters-5.png "圖形參數簡化"){zoomable="yes"}
 
@@ -46,7 +46,7 @@ Substance 3D Designer 是一款基於節點的編輯器。 這表示幾乎所有
 操作鏈中的任何節點都會有某種控制方式：按鈕、滑桿、可調整的設定，這些都會影響最終結果。\
 如果你建立子圖或想將 Substance 檔案匯出到其他應用程式，你可以為圖表建立自己的「控制面板」，讓其他使用者能透過完全獨特的控制面板調整和修改圖表。
 
-在這裡](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)了解自訂參數[的一般概念，或更深入[地開始暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)。
+在這裡[&#128279;](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)了解自訂參數的一般概念，或更深入[地開始暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)。
 
 ## 圖類型
 
@@ -128,7 +128,7 @@ Substance 圖是最 [廣泛支援的圖形](../overview/overview.md)類型，可
 
 函數可以在許多不同的情境中使用，主要包括：
 * 修改暴露參數的 [行為](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
-* 撰寫像素處理器](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)或 [FX-Maps 的[行為](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
+* 撰寫像素處理器[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)或 FX-Maps 的[行為](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
 * 在 Substance 圖表中，針對特定目的使用 [數值](../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md) 而非影像
 
 #### 範例
@@ -139,7 +139,7 @@ Substance 圖是最 [廣泛支援的圖形](../overview/overview.md)類型，可
 
 ![簡單函數圖 簡單函數圖](workflow-overview.resources/lerpfunction.png ""){width="256px" zoomable="yes"}
 
-在暴露參數情境下的一個簡單函數。 它會取得一個名為「Intensity」的輸入浮點值，該值被判定為從 0 到 1（一個容易理解的範圍），並將其重新映射到 0.1 - 0.8 的設定範圍。 這表示如果使用者將強度設為 0，內部會使用 0.1;如果介面設為 1，則使用 0.8，中間的值則會線性插值。 這種函式在暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)時很常用[，但使用自訂函數。
+在暴露參數情境下的一個簡單函數。 它會取得一個名為「Intensity」的輸入浮點值，該值被判定為從 0 到 1（一個容易理解的範圍），並將其重新映射到 0.1 - 0.8 的設定範圍。 這表示如果使用者將強度設為 0，內部會使用 0.1;如果介面設為 1，則使用 0.8，中間的值則會線性插值。 這種函式在暴露參數[&#128279;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)時很常用，但使用自訂函數。
 
 這個函數也可以寫 `lerp(0.1, 0.8, Intensity)` 成類似 HLSL 或 GLSL 的偽程式碼。
 

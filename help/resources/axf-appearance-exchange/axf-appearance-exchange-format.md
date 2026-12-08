@@ -37,7 +37,7 @@ Substance 3D Designer 支援 [X-Rite 的外觀變更格式。](https://www.xrite
 
 簡單來說，AxF 檔案包含由 X-Rite TAC7 掃描器硬體擷取的多種材質，並搭配描述材質額外屬性的元資料。 這表示 AxF 不只是貼圖資料：它還帶有著色特性。
 
-AxF 檔案 *不會* 匯入為套件 [資源](../../resources/resources.md)。 匯入過程](#importing-axf-files)是[從 AxF 檔案中擷取材質與元資料，然後用這些資料準備從專用範本](#graph-templates)製作的[圖表。
+AxF 檔案 *不會* 匯入為套件 [資源](../../resources/resources.md)。 匯入過程[&#128279;](#importing-axf-files)是[從 AxF 檔案中擷取材質與元資料，然後用這些資料準備從專用範本](#graph-templates)製作的圖表。
 
 可用的範本針對兩種 AxF 工作流程：
 
@@ -60,7 +60,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 +++主畫面
 
-在主畫面](../../interface/home-screen/home-screen.md)左側區段點擊<b>「匯入 AxF...」</b>按鈕[。
+在主畫面[&#128279;](../../interface/home-screen/home-screen.md)左側區段點擊<b>「匯入 AxF...」</b>按鈕。
 
 ![AxF：從主畫面](axf-appearance-exchange-format.resources/axf_home-screen.png "開始匯入AxF：從主畫面開始匯入"){width="600px"}
 
@@ -68,7 +68,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 +++總管
 
-在檔案總管](../../interface/the-explorer-window/the-explorer-window.md)中[點選套件上的 RMB，然後在套件的情境選單中切換到<b>匯入 AxF</b>>。
+在檔案總管[&#128279;](../../interface/the-explorer-window/the-explorer-window.md)中點選套件上的 RMB，然後在套件的情境選單中切換到<b>匯入 AxF</b>>。
 
 ![AxF：從檔案管理器](axf-appearance-exchange-format.resources/axf_explorer.png "開始匯入 AxF：從資源管理器開始匯入"){width="600px"}
 
@@ -92,7 +92,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 ### 結果
 
-點擊<b>確定</b>按鈕後，會在檔案總管](../../interface/the-explorer-window/the-explorer-window.md)中[建立一個套件。該套件包含以下資源：
+點擊<b>確定</b>按鈕後，會在檔案總管[&#128279;](../../interface/the-explorer-window/the-explorer-window.md)中建立一個套件。該套件包含以下資源：
 
 <table>
 <tr style="border: 0;">
@@ -103,7 +103,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 每個子資料夾包含另一個子資料夾，裡面包含 *從 AxF 檔案中擷取的材質貼圖* 。 最後這個子資料夾以 *材質材質表示* 方式命名（目前僅 <b>為 SVBRDF</b>）。
 
 匯入對話框中「範本」</b>區段中為每個範本設置<b>的圖表。\
-以 Substance 圖表](../../compositing-graphs/substance-compositing-graphs.md)為例[，這些圖已預先配置，包含從 AxF 檔案擷取的材質與資料，以及您所選範本設定（請參閱下方「圖表範本」章節）。
+以 Substance 圖表[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)為例，這些圖已預先配置，包含從 AxF 檔案擷取的材質與資料，以及您所選範本設定（請參閱下方「圖表範本」章節）。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -179,7 +179,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 > 
 > 它們指定了陰影屬性，這些屬性對於正確解讀貼圖中的數值至關重要。
 > 
-> 因此，更改這些設定會導致在 3D 視圖](../../interface/3d-view/3d-view.md)中視覺化材質[時呈現錯誤的渲染效果。
+> 因此，更改這些設定會導致在 3D 視圖[&#128279;](../../interface/3d-view/3d-view.md)中視覺化材質時呈現錯誤的渲染效果。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -192,7 +192,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 ## 匯出 AxF 檔案
 
-現有的 AxF 檔案可以直接在 Designer 中編輯，其資源會透過 [Substance 圖表](../../compositing-graphs/substance-compositing-graphs.md)的輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)[來更新。
+現有的 AxF 檔案可以直接在 Designer 中編輯，其資源會透過 [Substance 圖表](../../compositing-graphs/substance-compositing-graphs.md)的輸出[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)來更新。
 
 由於能將圖形輸出匯出為 AxF 檔案，Designer 中的典型 AxF 工作流程可能如下：
 
@@ -274,7 +274,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 ## 在 3D 檢視中檢視 AxF 檔案
 
-在 3D 檢視](../../interface/3d-view/3d-view.md)中渲染 AxF SVBRDF 材質[的方法取決於匯入設定。[](#importing-axf-files)
+在 3D 檢視[&#128279;](../../interface/3d-view/3d-view.md)中渲染 AxF SVBRDF 材質的方法取決於匯入設定。[&#128279;](#importing-axf-files)
 
 +++轉換為 PBR
 
@@ -295,19 +295,19 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 
 著色器可在<b>材質</b>選單中使用：開啟場景材質的子選單（預設為「預設」），並在 AxF SVBRDF</b> 條目中<b>選擇任一技術。
 
-在同一<b>子選單中使用「編輯</b>」選項，在屬性](../../interface/properties/properties.md)停靠欄中顯示著色器的屬性[。\
+在同一<b>子選單中使用「編輯</b>」選項，在屬性[&#128279;](../../interface/properties/properties.md)停靠欄中顯示著色器的屬性。\
 特別是， <b>「平鋪」</b> 屬性可讓您調整模型上貼圖的平鋪，讓您能以適當的比例觀測材質。
 
-選擇著色器後，在圖表空白處點選 RMB，並選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以在 3D 檢視](../../interface/3d-view/3d-view.md)中顯示其輸出。[
+選擇著色器後，在圖表空白處點選 RMB，並選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以在 3D 檢視[&#128279;](../../interface/3d-view/3d-view.md)中顯示其輸出。
 
 ![AxF： SVBRDF GLSLFX 著色器](axf-appearance-exchange-format.resources/axf_glslfx-svbrdf.png "AxF： SVBRDF GLSLFX 著色器"){width="600px"}
 
 這個著色器目前 *仍在開發* 中，有些功能尚未支援。 因此，雖然它可以提供材料特性的概覽，但不應用於細微調整。
 
-在同一<b>子選單中使用「編輯</b>」選項，在屬性](../../interface/properties/properties.md)停靠欄中顯示著色器的屬性[。\
+在同一<b>子選單中使用「編輯</b>」選項，在屬性[&#128279;](../../interface/properties/properties.md)停靠欄中顯示著色器的屬性。\
 特別是， <b>「平鋪」</b> 屬性可讓您調整模型上貼圖的平鋪，讓您能以適當的比例觀測材質。
 
-選擇著色器後，在圖表空白處點選 RMB，並選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以在 3D 檢視](../../interface/3d-view/3d-view.md)中顯示其輸出。[
+選擇著色器後，在圖表空白處點選 RMB，並選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以在 3D 檢視[&#128279;](../../interface/3d-view/3d-view.md)中顯示其輸出。
 
 ![AxF：版本檢視](axf-appearance-exchange-format.resources/axf-view-for-edit.gif "AxF：版本檢視")
 <i>注意：</i> 從切換到 Iray 渲染器這段影片請忽略，直到最後，因為 Iray 渲染器和 MDL 支援已 <i>在 Designer 16.0.0 版本中移除</i> 。
