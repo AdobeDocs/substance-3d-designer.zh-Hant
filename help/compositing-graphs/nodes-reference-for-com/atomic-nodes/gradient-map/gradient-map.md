@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 梯度圖
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 0%
@@ -65,17 +64,14 @@ ht-degree: 0%
 * 點擊漸層編輯器</b>按鈕上的 <b>LMB;
 * 在漸層列上的釘點上按兩下 LMB。 點擊的釘腳會自動在漸層編輯器中選取，讓您能直接編輯其數值。
 
-![漸層編輯器](gradient-map.resources/image2017-2-17-16-13-5.png "漸層編輯器")
+![漸層編輯器](gradient-map.resources/gradient_editor.png "漸層編輯器")
 
 ### 編輯漸層針腳
 
 顏色及其在漸層條上的位置是由放置在漸層條上的針碼來控制。
 
-每個針腳會在漸層上的位置設定一種顏色。
-
+每個針腳會在漸層上的位置設定一種顏色。\
 第一與最後針腳之前與之後的漸層部分分別設定為該針的顏色。
-
-![漸層編輯器 - 漸層檢視](gradient-map.resources/image2017-2-17-17-27-46.png "漸層編輯器 - 漸層檢視")
 
 以下控制項可用於編輯針腳：
 
@@ -92,7 +88,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![漸層編輯器 - 新增釘選](gradient-map.resources/move-pin.gif "漸層編輯器 - 新增釘選")
+![漸層編輯器 - 新增釘選](gradient-map.resources/insertpin.gif "漸層編輯器 - 新增釘選")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ ht-degree: 0%
 
 您也可以選取針腳並使用<b></b>位置參數來設定其位置。位置是位於 [0;1] 範圍內的一個值，其中 0 是梯度的起點，1 是其終點。
 
-![漸層編輯器 - 針腳位置參數漸](gradient-map.resources/image2015-8-27-13-56-2.png "層編輯器 - 針腳位置參數")
+![漸層編輯器 - 針腳位置參數漸](gradient-map.resources/pinposition.png "層編輯器 - 針腳位置參數")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![漸層編輯器 - 移動釘](gradient-map.resources/movepin2.gif "漸層編輯器 - 移動釘")
+![漸層編輯器 - 移動釘選](gradient-map.resources/movepin.gif "漸層編輯器 - 移動釘選")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![漸層編輯器：反轉位置](gradient-map.resources/invert.gif "漸層編輯器：反轉位置")
+![漸層編輯器 - 反轉位置](gradient-map.resources/invert.gif "漸層編輯器 - 反轉位置")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![漸層編輯器 - 全部清除](gradient-map.resources/remove.gif "漸層編輯器 - 全部清除")
+![漸層編輯器 - 全部清除](gradient-map.resources/clearall.gif "漸層編輯器 - 全部清除")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ ht-degree: 0%
 ### 插值模式
 
 針腳設定好後，您可以使用可用的插值模式控制顏色如何從一個針腳過渡到下一個針腳：
+
+![漸層編輯器 - 插值模式](gradient-map.resources/interpolationmodes.gif "漸層編輯器 - 插值模式")
 
 +++線性
 預設插值模式：在每個針腳間套用簡單的線性插值，使漸層均勻地推進。
@@ -217,7 +215,7 @@ ht-degree: 0%
 
 ### 色彩選擇器
 
-![漸層編輯器 - 色彩選擇器](gradient-map.resources/image2017-2-17-18-21-29.png "漸層編輯器 - 色彩選擇器")
+![漸層編輯器 - 色彩選擇器](gradient-map.resources/colorpicker.png "漸層編輯器 - 色彩選擇器")
 
 色彩選擇器允許您以多種方式設定顏色：
 
@@ -232,7 +230,7 @@ ht-degree: 0%
   </td>
   <td style="border: 0;" valign="top">
 
-  ![色彩選擇器 - 漸層區域與色相條](gradient-map.resources/colorpalette.gif "顏色選擇器 - 漸層區域與色相條")
+  ![色彩選擇器 - 漸層區域與色相條](gradient-map.resources/colorpalette.gif "色彩選擇器 - 漸層區域與色相條")
 
   </td>
   </tr>
@@ -251,7 +249,7 @@ ht-degree: 0%
   </td>
   <td style="border: 0;" valign="top">
 
-  ![色彩選擇器 - RGB、HSV 與 Alpha 滑桿](gradient-map.resources/image2017-2-17-18-31-41.png "顏色選擇器 - RGB、HSV 與 Alpha 滑桿")
+  ![色彩選擇器 - RGB、HSV 與 Alpha 滑桿](gradient-map.resources/sliders.png "顏色選擇器 - RGB、HSV 與 Alpha 滑桿")
 
   </td>
   </tr>
@@ -268,7 +266,7 @@ ht-degree: 0%
   </td>
   <td style="border: 0;" valign="top">
 
-  ![色彩選擇器 - 螢幕上](gradient-map.resources/pick.gif "選擇 顏色選擇器 - 螢幕上選擇")
+  ![色彩選擇器 - 螢幕選擇](gradient-map.resources/pick.gif "顏色選擇器 - 螢幕選擇")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ ht-degree: 0%
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![顏色選擇器 - 還原顏色](gradient-map.resources/image2015-8-27-14-40-39.png "顏色 顏色選擇器 - 還原顏色")
+![色彩選擇器 - 還原顏色](gradient-map.resources/revertcolor.png "顏色 顏色選擇器 - 還原顏色")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ ht-degree: 0%
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![色彩選擇器 - 按鈕](gradient-map.resources/invert2.gif "顏色選擇器 - 按鈕")
+![色彩選擇器 - 按鈕](gradient-map.resources/colorthumb_buttons.gif "顏色選擇器 - 按鈕")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ ht-degree: 0%
 
 漸層吸管是此節點最實用的功能之一，只要在參考圖片上畫一條線，就能創造出複雜的漸層。
 
-![漸層編輯器 - 漸層選擇器](gradient-map.resources/pickgradient.gif "漸層編輯器 - 漸層選擇器")
+![漸層編輯器 - 漸層選擇器](gradient-map.resources/gradient_eyedropper.gif "漸層編輯器 - 漸層選擇器")
 
 <b>精準</b>滑桿會幫助你調整新建立的漸層，透過增加或減少按鍵數量：鍵數越低，漸層越能精確匹配你選擇的數值。
 

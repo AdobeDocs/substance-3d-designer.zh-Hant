@@ -1,43 +1,41 @@
 ---
-title: 變形
-description: Designer > Substance 合成圖 > Node 參考 Node 函式庫 > SDF 函式 > Operator > Morph 的 Substance 合成>圖
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+title: Morph
+description: Designer > Substance compositing graphs > Nodes 參考 Substance compositing graphs >Node library > SDF 函式 > Operator > Morph
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 0%
+source-wordcount: '104'
+ht-degree: 2%
 ---
 
-# 變形
+# Morph
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
-![變形圖示](./3d-sdf-op-morph.png "變形")
+![Morph 圖示](./3d-sdf-op-morph.png "Morph")
 
-<b>收錄於：</b> SDF 函數>運算元
+**分類：** SDF 函數>運算元
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 說明
 
-回傳根據可調整混合因子，基底 SDF 形狀與目標 SDF 形狀之間的線性插值值。
+根據可調整的混合因子，回傳基底 SDF 形狀與目標 SDF 形狀之間的線性插值值。
 
 </td>
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](../../working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 輸入
 
-|  |  |
+| 名稱 | 說明 |
 | :--- | :--- |
-| <b>基地自衛隊</b> *浮標* | 基本的自衛隊形狀。 |
-| <b>目標自衛隊</b> *浮標* | 目標自衛隊形狀。 |
-| <b>混合因子</b> *浮標* | 混合因子用於變形輸入形狀，0 是基礎形狀，1 是目標形狀。 |
+| **基礎SDF***浮動* | 基礎 SDF 形狀。 |
+| **目標SDF***浮動* | 目標SDF形狀。 |
+| **混合因子***浮點* | 用於變形輸入形狀的混合因子，其中 0 為基礎形狀，1 為目標形狀。 |

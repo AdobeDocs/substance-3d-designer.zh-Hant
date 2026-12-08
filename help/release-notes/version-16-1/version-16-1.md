@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 版本 16.1
 description: 請檢視 Substance 3D Designer 16.1 版本的發行說明，了解新功能、改進與錯誤修正。
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 這個 16.1 版本帶來了全新的圖表設計以提升可讀性，並支援原生 MaterialX 匯出，讓你的材質能在任何相容的管道中使用，並且匯入 Illustrator 檔案，可直接在圖表中重複使用向量圖稿。 它也新增了點陣圖的調整大小選項。
 
-*發行日期：11月20日*
+*發行日期：2026 年 12 月 8 日*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer 16.1 版橫幅" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ ht-degree: 0%
 
 ### 16.1.0
 
-*（11月20日發行）*
+*（2026年12月8日發布）*
 
 ### 新增
 
@@ -194,6 +193,7 @@ ht-degree: 0%
 * [3D 檢視]將「GPU Pathtracer」重新命名為「GPU 路徑追蹤器」
 * [位圖]為點陣圖節點新增調整大小選項（調整大小模式、對齊方式、內距顏色）
 * [點陣圖]更新點陣圖節點參數說明
+* [引擎]更新至版本 9.7.0
 * [匯出]將物質圖表匯出為 MaterialX
 * [匯出]隱藏色彩空間組合框
 * [匯出]將「批次」標籤重新命名為「批次紋理」
@@ -223,7 +223,7 @@ ht-degree: 0%
 * [屬性]使用全新的 3D View 渲染器產生圖表圖示
 * [屬性]將「NormalXYZ」色彩空間屬性重新命名為「DirectX/OpenGL」
 * [搜尋]讓搜尋工具在圖表中始終顯示
-* [SVG]新增外觀構圖筆詞彙，並重構形狀與路徑修改器
+* [SVG]變形裝置的游標回饋
 * [SVG]強化路徑產生器
 * [SVG]強化形狀產生器
 * [SVG]完全支援鎖定形狀的寬高比
@@ -252,6 +252,7 @@ ht-degree: 0%
 * [匯入]縮圖在「選取圖片」對話框中不會居中（僅限 macOS）
 * [Library]計算圖形縮圖時的隨機當機
 * [PSD]副檔名為.PSD（大寫）的檔案不會以.psd方式匯入
+* [資源]將套件連結為資源也會連結其內容
 * [搜尋]修正模糊搜尋問題
 * [SVG]形狀與路徑繪製預覽會忽略目前的填色與描邊顏色
 * [UI]「外掛管理員」對話框沒有標題列，且無法移動（僅限 macOS）

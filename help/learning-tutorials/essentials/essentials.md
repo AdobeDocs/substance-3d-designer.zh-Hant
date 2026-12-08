@@ -1,8 +1,7 @@
 ---
 title: 基本知識
 description: 設計>學習中心>必備知識
-hold: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%

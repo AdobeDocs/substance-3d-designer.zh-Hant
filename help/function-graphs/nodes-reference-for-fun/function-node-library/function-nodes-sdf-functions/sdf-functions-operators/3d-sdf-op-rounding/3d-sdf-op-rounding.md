@@ -1,42 +1,40 @@
 ---
 title: 四捨五入
-description: Designer > Substance 合成圖 > Nodes 參考 Substance 合成圖 > Node 函式庫 > SDF 函式 > 運算子>四捨五入
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+description: Designer > Substance 合成圖>節點參考 >Node 函式庫 > SDF 函數>運算子>四捨五入
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '85'
-ht-degree: 1%
+source-wordcount: '87'
+ht-degree: 3%
 ---
 
 # 四捨五入
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![四捨五入圖示](./3d-sdf-op-rounding.png "四捨五入")
 
-<b>收錄於：</b> SDF 函數>運算元
+**分類：** SDF 函數>運算元
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 說明
 
-擴大SDF形狀，使其充氣並磨平硬邊。
+擴充 SDF 形狀，使其膨脹並平滑其硬邊。
 
 </td>
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](../../working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 輸入
 
-|  |  |
+| 名稱 | 說明 |
 | :--- | :--- |
-| <b>SDF</b> *浮標* | 輸入的 SDF 形狀。 |
-| <b>半徑</b> *浮標* | 加在形狀邊緣上的圓弧半徑。<br><br><i>注意：</i> 硬邊可能會出現在圓弧半徑交點處。<br><br><i>預設值：0.05</i> |
+| **SDF** *浮動* | 輸入的 SDF 形狀。 |
+| **半徑***浮點* | 套用在形狀邊緣上的圓弧半徑。<br><br><i>注意：</i> 在圓角半徑交會處可能會出現硬邊。<br><br><i>預設值：0.05</i> |

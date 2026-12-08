@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Substance 3D Designer 使用者指南
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 88a2bf21e97b81476a7a241c085cce21d88bd33d
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 3%
@@ -25,7 +24,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td width="10%" style="border: 0;" valign="top">
 
-![Substance 3D Designer 圖示](../assets/icons/ds-icon.png)
+![Substance 3D Designer 圖示](../assets/icons/ds-icon.png){width="64"}
 
 </td>
 <td width="90%" style="border: 0;" valign="top">

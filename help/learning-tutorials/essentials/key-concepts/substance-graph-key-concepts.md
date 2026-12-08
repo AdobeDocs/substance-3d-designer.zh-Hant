@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/substance-compositing-graph-key-concepts.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/substance-compositing-graph-key-concepts.html"
 breadcrumb-title: ""
 description: 學習 Substance 合成圖的核心概念，包括節點、連線與工作流程基礎。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Substance Graph 關鍵概念
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '861'
 ht-degree: 0%

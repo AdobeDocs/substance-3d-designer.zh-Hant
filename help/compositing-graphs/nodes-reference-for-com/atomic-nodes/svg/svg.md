@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>色彩模式</b> *布林* | 決定節點的輸出類型，要以彩色或灰階回傳。 |
-| <b>背景顏色</b> *色彩/灰階* | 設定輸出影像的背景顏色，或用於未被向量形狀覆蓋的區域。   *當「背景[&#128279;](#inputs)」輸入連接時，會被覆寫。* |
+| <b>背景顏色</b> *色彩/灰階* | 設定輸出影像的背景顏色，或用於未被向量形狀覆蓋的區域。   *當「背景[&#128279;](#input-connectors)」輸入連接時，會被覆寫。* |
 | <b>PKG 資源路徑</b> *String* | 節點所參考的 SVG 資源[&#128279;](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)路徑[。建議不要手動輸入，而是從資源總管複製資源貼到參數文字欄位，或直接從總管](../../../../interface/the-explorer-window/the-explorer-window.md)拖放點陣圖資源到圖表中的 SVG 節點。 |
 
 ## 向量編輯工具

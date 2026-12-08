@@ -1,72 +1,90 @@
 ---
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/resources/importing-linking-and-new-resources.html"
-breadcrumb-title: ''
-description: 學習如何在 Substance 3D Designer 中匯入、連結並建立新資源，用於你的材料專案。
+breadcrumb-title: ""
+description: 了解如何在 Substance 3D Designer 中匯入、連結並建立新資源，以支援你的材料專案。
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Importing, linking and new resources
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 匯入、連結與新資源
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 69c74526c4f4c672e998f67d950ec2a63ada08ae
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '643'
 ht-degree: 0%
-
 ---
-
 
 # 匯入、連結與新資源
 
-[Substance 3D Designer](https://www.adobe.com/tw/products/substance3d-designer.html) 支援三種模式，讓你能引入或創建新資源，用於你的圖表。 這些資源類型多樣，包括但不限於 [點陣](../../resources/bitmap-resource/bitmap-resource.md)圖、 [向量圖形](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)、 [3D 場景](../3d-scene-resource/3d-scene-resource.md) 和 [字型](../../resources/font-resource/font-resource.md)。 本頁說明了不同的方法以及每種方法的最佳使用時機。
+Designer 支援三種模式來導入或建立用於專案的資源。
 
-所有方法皆可透過在檔案總管中點擊套件上的右鍵鍵存取。
+所有方法皆可從檔案管理器中套件或資料夾項目的情境選單存取。
 
-下表簡要概述了兩種方法在功能上的差異。
+[支援的資源](../resources.md#resource-types) 也可以放入套件中，以觸發匯入程序。
+如果資源可以匯入，系統會提示您選擇匯入模式。 如果沒有，該資源將會被連結。
 
-|                                                                                                                                                                         | 新增 | 匯入 | 連結 |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| 圖（[實體圖](../../compositing-graphs/substance-compositing-graphs.md)、 [物質函數圖](../../function-graphs/function-graphs.md) | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（錯誤）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="（錯誤）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| [點陣圖](../../resources/bitmap-resource/bitmap-resource.md)、[向量圖形（SVG）](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| 3D 場景、 [字型](../../resources/font-resource/font-resource.md) | <div><img alt="（錯誤）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="（錯誤）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="（滴答聲）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| 建立在 SBS 檔案旁邊 | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（錯誤）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| 可在 Designer 中編輯 | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（錯誤）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| 外部剪輯會自動同步 | <div><img alt="（錯誤）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="（錯誤）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="（滴答聲）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| 嵌入已發表的SBSAR中 | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="（滴答聲）&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
+不支援或不支援[解壓](#extracted-resources)的檔案會作為通用資源[&#128279;](../resources.md#resource-types)連結。
+
 
 ## 新資源
 
-建立新資源意味著你的套件中的資源將從零開始建立。 所有僅由設計者開發的資源，例如實體圖和實體函數圖，只能以此方式建立。
+建立新資源意味著套件中的資源將從零開始建立。
 
-一個特殊情況是當你建立新的 [點陣圖](../../resources/bitmap-resource/bitmap-resource.md)或 [SVG](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) 時：這些檔案會顯示在你的檔案總管中，並像匯入的資源一樣運作，但不需要外部檔案。 它們可以在 Designer 中進行修改。 如果你不需要依賴外部編輯器，這種方式產生新的點陣圖和 SVG 很適合，例如你只想要快速簡單的向量圖形，或是簡單的繪製 2D 點陣遮罩。
+這些包括點陣圖、向量圖形以及 3D 場景資源。 新資源會在你的套件中建立，並可在 Designer 中編輯。
+
+已建立的點陣圖與向量圖形與匯入的資源運作方式完全相同。 對於點陣圖，Designer 會在套件旁邊建立一個檔案 `<package_name>.resources` 。
+
+可以使用動作 `Scene > Create 3D resource from current scene` 從 3D 檢視建立 3D 場景資源。\
+該資源僅存在於套件資料中，作為場景描述，可能參考外部檔案，如 3D 場景與材質。
+
 
 ## 進口資源
 
-匯入資源意味著資源檔案會在你的 SBS 檔案旁（ *Graphname.resources* 資料夾）建立一個重複的資源檔案， [SVG 檔案](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)除外。 有時也被稱為「嵌入」資源。
+匯入資源是指來源檔案會被複製到資料夾裡的 SBS 檔案 `<package_name>.resources` 旁（位圖），或直接序列化到套件資料中（向量圖形）。
+該複本接著會被用作你套件中的資源。
 
-匯入資源後，可在 Designer [中使用點陣繪製工具](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)或 [2D 視圖](../../interface/2d-view/2d-view.md)中的向量編輯[&#128279;](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)工具，並置入圖表中。匯入的資源不再連結到其原始來源檔案：也就是說，如果你更改、移除或更新原本匯入的檔案，這對 Designer 中的資源沒有影響。
+匯入的點陣圖可以在 Designer 中使用 [2D 檢視中的點陣圖繪製工具](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) 進行編輯。 用 [向量編輯工具](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)匯入的 SVG 檔案也是一樣。
 
-對於 [AxF 檔案](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md) ，流程會稍微複雜一些;Substance 圖和點陣圖資源是從 AxF 套件中建立的。 不過這些都仍可在各自的編輯器中編輯：圖表檢視或 2D 檢視。
+匯入的資源 **不再與其原始來源檔案連結** ：對來源檔案的變更不會帶到匯入的複本上。
+
+以 AxF 檔案[&#128279;](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)為例，流程會稍微複雜一些;Substance 圖與點陣圖資源是從 AxF 套件建立的。不過這些都仍可在各自的編輯器中編輯：圖表檢視或 2D 檢視。
 
 >[!WARNING]
 >
-> 對於新套件，匯入和新資源在儲存套件之前不會儲存到磁碟。
+> 對於新套件，匯入與新資源不會儲存到磁碟，直到您儲存套件。 在那之前，所有東西都暫時存放在一個地方，當 Designer 關閉時就會遺失。
+
 
 ## 連結資源
 
-連結資源意味著 Designer 會從原始位置參考原始檔案，但在檔案總管中仍會以套件的一部分呈現。 你無法直接在 Designer 裡編輯實際的資源，只能把它當作圖表的元件或作為烘焙地圖的來源使用。
+連結資源意味著 Designer 會參考原始檔案在磁碟上的原始位置。 該來源檔案為 **唯讀**，資源上會以掛鎖圖示標示表示。
 
-如果你知道需要在同時使用 Designer 工作時使用外部編輯器更新資源，連結是理想的選擇。 烘焙貼圖就是一個很好的例子：你可以讓 Designer 參考點陣圖組成外部烘焙應用程式，當這些檔案被更改時，它會自動重新載入並更新你的圖表。 同樣地，3D 場景只能連結，所以每次從 3D 應用程式匯出新的 FBX 檔案時，Designer 會自動更新 3D 視圖中使用的網格。 如果你是從這個網格烘焙地圖，就必須手動重新開始烘焙過程，理想狀況是點 RMB 並選擇「重新整理所有烘焙地圖」。
+連結的資源會 **與其來源檔案保持同步** ：如果來源檔案被修改，Designer 會自動重新載入並更新套件中的資源。
+
+因此，Photoshop 中編輯的點陣圖、在 Illustrator 中編輯的向量圖形，或在 3D 應用程式中編輯的 3D 場景，都可以連結到您的套件，並在儲存原始檔案時自動在 Designer 中更新。
+
+
+## 開採資源
+
+部分檔案可以匯入 Designer，並將其內容擷取成可用於套件的資源。
+
+這些包括：
+
+* [Photoshop 檔案（PSD）：](../../resources/psd-resource/psd-resource.md)圖層中的點陣圖資源。
+* [Illustrator 檔案（AI）：](../../resources/ai-artboard-resource/ai-artboard-resource.md)來自畫板的點陣圖資源。
+* [AxF 檔案](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)：來自材質資料與材質貼圖的實體圖與點陣圖資源。
+
 
 ## 刪除資源
 
-從套件刪除資源時， <b>會顯示確認項目移除</b> 對話框。 若移除過程中的任何項目被其他資源&#x200B;*（如 [Substance 圖](../../compositing-graphs/substance-compositing-graphs.md)中使用[的圖形實例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)與[點陣資源](../../resources/bitmap-resource/bitmap-resource.md)）所參考，對話框將包含*&#x200B;警告及這些項目清單&#x200B;*。*
+從套件中刪除資源時， **會顯示「確認項目移除** 」對話框。 如果正在移除過程中的任何項目被其他資源&#x200B;*（例如[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)用於 [Substance 圖形](../../compositing-graphs/substance-compositing-graphs.md)的圖形實例與[點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)）所引用，對話框中會包含*&#x200B;警告及這些項目的清單&#x200B;*。*
 
->[!NOTE]
+>[!WARNING]
 >
-> 我們建議對這些項目保持謹慎，並採取必要措施，預期 *刪除套件中項目可能導致的依賴性* 失效。\
-> 這些行動可能包括 *在刪除前移除所有這些資源的使用* 。
+> 設計者無法追蹤目前未載入&#x200B;*的其他套件*&#x200B;中資源的參考。
+>
+> 因此，我們建議在刪除資源時要特別謹慎，並採取行動防止其他套件中斷依賴性。
+> 這些行動包括 *在刪除前移除所有對這些資源的使用* 。
 
-![「資源被刪除」警告](importing-linking-and-new-resources.resources/confirm-item-removal.png "「資源被刪除」警告"){width="512px"}
+![「正在使用已刪除的資源」警告](importing-linking-and-new-resources.resources/confirm-item-removal.png "「正在使用已刪除的資源」警告"){width="512px" align="center" zoomable="yes"}

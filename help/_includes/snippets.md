@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>華麗的織物</h3>
-        <p>這個在我們 <a href="../getting-started/getting-started.md">「入門」教學系列</a> 中使用的專案，示範如何運用各種技巧製作帶有華麗圖案的布料材料。<br>這個模式是在一個 <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">子圖</a>中建立的。</p>
+        <p>這個在我們 <a href="/help/learning-tutorials/getting-started/getting-started.md">「入門」教學系列</a> 中使用的專案，示範如何運用各種技巧製作帶有華麗圖案的布料材料。<br>這個模式是在一個 <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">子圖</a>中建立的。</p>
         <p><i>最低版本：13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

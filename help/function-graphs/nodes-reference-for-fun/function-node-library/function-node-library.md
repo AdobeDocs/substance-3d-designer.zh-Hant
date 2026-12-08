@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
-description: 以實例節點形式存取現成的 Substance 功能圖，以加快工作流程並提升功能。
+description: 以執行個體節點存取預先製作的 Substance 函數圖表，以加快工作流程並強化功能。
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 函式節點函式庫
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 2%
@@ -18,21 +18,19 @@ ht-degree: 2%
 
 # 函式節點函式庫
 
-除了 [原子](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md)節點外，Designer 也提供預先製作的 Substance 函數圖作為實例節點。 他們提供許多工具來加快工作流程，並提供更多向量或顏色處理、重新映射數值、執行更進階代數等功能。
+除了 [原子](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md)節點之外，Designer 也提供預先製作好的 Substance 函數圖作為實例節點。 它們提供多種工具以加快工作流程，並提供更多處理向量或色彩、重新映射數值、執行更進階代數等功能。
 
-這些工具分為幾類：
+這些工具分為幾個類別：
 
-<a name="sdf-functions"></a>
+## SDF 職能
 
-## SDF 功能
-
-這些節點讓你可以撰寫 SDF 函數，並用它們專用&#x200B;**的 SDF 函**&#x200B;數參數，在 [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 和 [3D 檢視器](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md)節點中產生 3D 形狀。
+這些節點讓您能撰寫 SDF 函數，並利用其專用&#x200B;**的 SDF 函數**&#x200B;參數，在 [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 與 [3D 檢視器](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md)節點中生成 3D 形狀。
 
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](function-nodes-sdf-functions/working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -42,7 +40,7 @@ ht-degree: 2%
 
 [有帽錐（2分）](././function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
 
-[有頂環面](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-torus/3d-sdf-capped-torus.md)
+[有帽環](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-torus/3d-sdf-capped-torus.md)
 
 [膠囊](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capsule/3d-sdf-capsule.md)
 
@@ -56,11 +54,11 @@ ht-degree: 2%
 
 [橢球體](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-ellipsoid/3d-sdf-ellipsoid.md)
 
-[細長圓柱體](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-elongated-cylinder/3d-sdf-elongated-cylinder.md)
+[長柱體](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-elongated-cylinder/3d-sdf-elongated-cylinder.md)
 
 [地平面](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-ground-plane/3d-sdf-ground-plane.md)
 
-[螺旋](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-helix/3d-sdf-helix.md)
+[Helix](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-helix/3d-sdf-helix.md)
 
 [六角柱](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-hexagonal-prism/3d-sdf-hexagonal-prism.md)
 
@@ -70,7 +68,7 @@ ht-degree: 2%
 
 [金字塔](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-pyramid/3d-sdf-pyramid.md)
 
-[金字塔方陣](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-pyramid-square/3d-sdf-pyramid-square.md)
+[金字塔正方形](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-pyramid-square/3d-sdf-pyramid-square.md)
 
 [搖滾](./function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-rock/3d-sdf-rock.md)
 
@@ -85,17 +83,17 @@ ht-degree: 2%
 
 [交集](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection/3d-sdf-op-intersection.md)
 
-[交集平滑](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection-smooth/3d-sdf-op-intersection-smooth.md)
+[交點平滑](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection-smooth/3d-sdf-op-intersection-smooth.md)
 
-[交集曲面](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection-surface/3d-sdf-op-intersection-surface.md)
+[交點曲面](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-intersection-surface/3d-sdf-op-intersection-surface.md)
 
-[變形](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-morph/3d-sdf-op-morph.md)
+[Morph](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-morph/3d-sdf-op-morph.md)
 
-[重複鏡](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-repeat-mirror/3d-sdf-op-repeat-mirror.md)
+[重複鏡像](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-repeat-mirror/3d-sdf-op-repeat-mirror.md)
 
 [四捨五入](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-rounding/3d-sdf-op-rounding.md)
 
-[殼牌](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-shell/3d-sdf-op-shell.md)
+[貝殼](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-shell/3d-sdf-op-shell.md)
 
 [減法](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-subtraction/3d-sdf-op-subtraction.md)
 
@@ -107,26 +105,26 @@ ht-degree: 2%
 
 [聯合倒角](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-union-chamfer/3d-sdf-op-union-chamfer.md)
 
-[聯合平滑](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-union-smooth/3d-sdf-op-union-smooth.md)
+[聯合光滑](function-nodes-sdf-functions/sdf-functions-operators/3d-sdf-op-union-smooth/3d-sdf-op-union-smooth.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-### 轉換
+### 變換
 
-[彎道](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-bend/3d-sdf-transform-bend.md)
+[彎曲](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-bend/3d-sdf-transform-bend.md)
 
-[拉長型](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-elongate/3d-sdf-transform-elongate.md)
+[拉長](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-elongate/3d-sdf-transform-elongate.md)
 
 [翻轉](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-flip/3d-sdf-transform-flip.md)
 
 [偏移](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-offset/3d-sdf-transform-offset.md)
 
-[偏移P](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-offset-p/3d-sdf-transform-offset-p.md)
+[偏移 P](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-offset-p/3d-sdf-transform-offset-p.md)
 
 [旋轉](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-rotate/3d-sdf-transform-rotate.md)
 
-[旋轉P](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-rotate-p/3d-sdf-transform-rotate-p.md)
+[旋轉 P](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-rotate-p/3d-sdf-transform-rotate-p.md)
 
 [縮放](function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-scale/3d-sdf-transform-scale.md)
 
@@ -137,52 +135,50 @@ ht-degree: 2%
 
 ### 材質
 
-[場景顏色](function-nodes-sdf-functions/sdf-functions-material/set-color/set-color.md)
+[設定顏色](function-nodes-sdf-functions/sdf-functions-material/set-color/set-color.md)
 
-[集合材質識別碼](function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
+[設定材料 ID](function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
 
-[舞台布景材料](function-nodes-sdf-functions/sdf-functions-material/set-material/set-material.md)
+[舞台佈景材料](function-nodes-sdf-functions/sdf-functions-material/set-material/set-material.md)
 
-[集合金屬性](function-nodes-sdf-functions/sdf-functions-material/set-metalness/set-metalness.md)
+[設定金屬性](function-nodes-sdf-functions/sdf-functions-material/set-metalness/set-metalness.md)
 
 [設定粗糙度](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<a name="comparison"></a>
-
 ## 比較
 
-等式布林
+等式布林運算
 
-等式 float2
+等值浮點數2
 
-等式 float3
+等值浮數3
 
 等式 float4
 
-不是等於布林
+不等於布林
 
-不等於float2
+非等於 float2
 
 不等於 float3
 
-不等於float4
+不等於 float4
 
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="conversion"></a>
-
 ## 轉換
 
-[-1， 1] 到 [0， 1]
+[-1， 1] 至 [0， 1]
 
 [0， 1] 到 [0， 1， 0]
 
@@ -190,110 +186,106 @@ ht-degree: 2%
 
 [0， 1] 到 [1， 0]
 
-[a， b] 到 [0， 1]
+[a， b] 至 [0， 1]
 
-布林到 float1
+布林轉浮點數
 
 度數到弧度
 
-轉彎角度
+角度到轉彎
 
 高度平衡
 
-鋸齒波浪
+鋸齒波
 
 三角波
 
-轉折到度數
+轉折度數
 
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
+## 常數
 
-## 恆定
-
-2 π
+2 Pi
 
 Pi
 
-<a name="parity"></a>
+## 奇偶性
 
-## 宇稱校驗
+偶數
 
-數數一致
+奇數
 
-奇數計數
+宇稱檢驗
 
-奇偶校驗
-
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## 數學
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
 ACOS
 
-阿辛
+asin
 
-平均浮動
+平均浮點
 
-平均浮點2
+平均浮點數2
 
-平均float3
+平均浮動3
 
 平均浮點4
 
-夾子
+夾具
 
-叉積
+交叉積
 
-交叉積 vec²
+叉積 vec2
 
-距離 float2
+距離浮點數2
 
-距離 float3
+距離浮點數3
 
 </td>
 <td style="border: 0;" valign="top">
 
 純量除法 float2
 
-純量除法 float3
+純量除法浮點數
 
-純量除法float4
+純量除法浮點數4
 
-FMOD
+Fmod
 
 壓裂
 
-長度 float2
+長度浮點數2
 
-長度 float3
+長度浮點數3
 
 合併 float3
 
-合併float4
+合併 float4
 
-正規化 vec2
+標準化 vec2
 
-正規化 vec3
+標準化 vec3
 
-正規化 vec4
+標準化 vec4
 
 </td>
 <td style="border: 0;" valign="top">
 
-減一
+一減
 
-正交 vec2
+正交 vec²
 
 反思
 
@@ -301,31 +293,31 @@ FMOD
 
 飽和
 
-飽和浮點2
+飽和浮筒2
 
 標誌
 
-滑步
+Smoothstep
 
-步進
+步驟
 
-截斷浮點
+截斷浮點數
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## 顏色
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
 ACEScg 轉為線性 sRGB
 
-轉向正常
+向正常方向
 
 HCL 轉 RGB
 
@@ -339,13 +331,13 @@ HSV 轉 RGB
 
 線性 sRGB 轉 ACEScg
 
-線性轉為 sRGB（亮度）
+線性轉 sRGB（亮度）
 
-線性轉為 sRGB
+線性轉 sRGB
 
 隨機顏色
 
-隨機光度
+隨機亮度
 
 </td>
 <td style="border: 0;" valign="top">
@@ -354,25 +346,25 @@ RGB 色度 2 極座標
 
 RGB 色度六角形
 
-RGB Hue 2 極座標
+RGB Hue 2 極光
 
 RGB 色相六角形
 
-RGB 亮度平均值
+RGB 亮度平均
 
-RGB 明度雙六體
+RGB 輕度雙六極
 
-RGB 輕度六體
+RGB 淺度六角
 
 RGB 亮度亮度 Rec.601
 
 RGB 亮度亮度 Rec.709
 
-RGB 飽和 HSI
+RGB 飽和度 HSI
 
-RGB 飽和 HSL
+RGB 飽和度 HSL
 
-RGB 飽和 HSV
+RGB 飽和度 HSV
 
 </td>
 <td style="border: 0;" valign="top">
@@ -389,23 +381,23 @@ sRGB 轉線性（亮度）
 
 sRGB 轉線性
 
-溫度與 RGB 的轉換
+溫度對 RGB
 
-ACES 音色映射器
+ACES tonemapper
 
-Agx 音色映射器（約）
+Agx tonemapper（約）
 
 Hejl tonemapper
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## 轉型
 
@@ -413,7 +405,7 @@ Hejl tonemapper
 
 方向偏移
 
-矩陣反演
+矩陣反轉
 
 矩陣乘法
 
@@ -425,18 +417,16 @@ Hejl tonemapper
 
 旋轉矩陣
 
-比例矩陣
+尺度矩陣
 
-磁磚矩陣
+瓦片矩陣
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## 隨機
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -444,19 +434,19 @@ Hejl tonemapper
 
 全域隨機
 
-[雜湊 11](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 11](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 14](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 14](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 21](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 21](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 22](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 22](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 24](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 24](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 31](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 31](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
-[雜湊 32](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
+[Hash 32](../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 
 </td>
 <td style="border: 0;" valign="top">
@@ -467,110 +457,108 @@ Hejl tonemapper
 
 隨機均勻 &lbrack;a， b&lbrack;
 
-隨機均勻浮點2 &lbrack;a， b&lbrack;
+隨機均勻浮點數2 &lbrack;a， b&lbrack;
 
-隨機均勻浮點3 &lbrack;a， b&lbrack;
+隨機均勻浮點數3 &lbrack;a， b&lbrack;
 
-隨機均勻浮點4 &lbrack;a， b&lbrack;
-
-</td>
-</tr>
-</table>
+隨機均勻浮點數4 &lbrack;a， b&lbrack;
 
 </td>
 </tr>
 </table>
 
-<table>
+</td>
+<td style="border: 0;" valign="top">
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-<a name="easings"></a>
+## 易斯
 
-## 開場
+輕鬆進入循環
 
-循環的便利性
+立方小徑中的易度
 
-立方易度
-
-展覽的便利性
+展覽輕鬆
 
 慢慢進出循環
 
-慢慢進出立方
+慢慢進出立方體
 
-Ease in out 博覽會
+Easy-in out 博覽會
 
-慢慢進出四周
+慢慢進出四輪椅
 
-慢慢放入一夸脫
+慢慢進去一夸脫
 
-慢慢進出五字
+慢慢進去，Quint
 
-緩入正弦
+緩緩收出正弦
 
-四輪椅的鬆動
+四輪椅的輕鬆度
 
-夸脫易度
+輕鬆度（夸脫）
 
-五度易度
+易度 quint
 
-正弦中的易度
+正弦緩進
 
-慢慢放下循環
+慢慢放開循環
 
-緩緩排出立方曲線
+緩緩去除立方體
 
-緩離博覽會
+Ease out expo
 
-緩緩拉出四輪車
+放鬆四輪車
 
-慢慢減少一夸脫
+慢慢抽出夸脫
 
-緩離五點
+慢慢放出五度
 
-緩出正弦
+緩釋正弦
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-<a name="various"></a>
+## 多種
 
-## 各種
-
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
 曲線
 
-非平方展開的UV尺度
+非方形展開 UV 尺度
 
 非平方輸出尺寸
 
 粗糙度
 
-切換浮點2輸入
+開關浮點 2 個輸入
 
-切換float2 2個輸入
+開關浮點2 2個輸入
 
-切換float2 4輸入
+開關浮點2 4個輸入
 
-切換 float2 8 輸入
+開關浮點2 8個輸入
 
-切換float3 2輸入
+開關浮點3 2個輸入
 
-切換 float3 4 輸入
+開關浮點3 4個輸入
 
-切換 float3 8 輸入
+開關浮點3 8個輸入
 
-切換 float3 8 輸入
+開關浮點3 8個輸入
 
-切換浮點4 2輸入
+開關浮點4 2個輸入
 
-切換 float4 4 輸入
+開關浮點4 4輸入
 
-切換 float4 8 輸入
+開關浮點4 8個輸入
 
 </td>
 <td style="border: 0;" valign="top">
@@ -579,30 +567,32 @@ Ease in out 博覽會
 
 切換整數 4 輸入
 
-切換整數 8 輸入
+切換整數 8 個輸入
 
-切換整數2 2輸入
+開關整數2 2 輸入
 
-切換整數2 4個輸入
+開關整數2 4個輸入
 
-整數2 8個輸入開關
+開關整數 2 8 輸入
 
-切換整數3 2個輸入
+開關整數3 2個輸入
 
-整數3 4輸入開關
+開關整數3 4個輸入
 
 開關整數3 8個輸入
 
-開關整數4 2輸入
+開關整數4 2個輸入
 
-切換整數4 4輸入
+開關整數4 4輸入
 
-整數4 開關 8 個輸入
+開關整數 4 個 8 輸入
 
 </td>
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

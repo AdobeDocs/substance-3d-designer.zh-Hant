@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 使用 SDF 函數
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '2573'
 ht-degree: 0%

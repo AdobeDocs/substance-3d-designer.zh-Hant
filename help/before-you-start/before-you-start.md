@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/getting-started.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started.html"
 breadcrumb-title: ""
 description: 學習 Substance 3D Designer 的基礎，並透過逐步指南開始製作程序化材質。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 開始之前
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '131'
 ht-degree: 0%

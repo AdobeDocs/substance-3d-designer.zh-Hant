@@ -1,36 +1,36 @@
 ---
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/3d-view/camera/post-effects.html"
 breadcrumb-title: ""
-description: 對 3D 視角相機套用後製效果，以增強材質預覽與視覺化效果。
+description: 將後製效果套用到 3D 檢視攝影機，以提升材質預覽與視覺化效果。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > Camera > Post effects
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: 後續影響
+title: 後續效果
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '726'
+source-wordcount: '727'
 ht-degree: 1%
 ---
 
-# 後續影響
+# 後續效果
 
-![後期效果](post-effects.resources/postEffects.png "後期效果"){zoomable="yes"}
+![後期效果後期效果](post-effects.resources/postEffects.png ""){zoomable="yes"}
 
-在相機屬性中，你可以啟用後期特效來強化渲染效果或檢查特定材質屬性。
+在相機屬性中，你可以啟用後製效果以強化渲染效果或檢查特定材質屬性。
 
-這些效果是內部開發的，僅提供給 Rasterizer 和 GPU Pathtracer [渲染器](../../../../interface/3d-view/3d-renderers/3d-renderers.md)使用。
+這些效果由內部開發，僅適用於光柵化器與 GPU 路徑追蹤 [渲染器](../../../../interface/3d-view/3d-renderers/3d-renderers.md)。
 
-在儲存 [3D 場景資源](../../../../resources/3d-scene-resource/3d-scene-resource.md) 或 [場景狀態檔案](../../../../working-with-3d-scenes/working-with-3d-scenes.md) 時啟用的任何後製效果，都會被保存為場景狀態的一部分。
+儲存 3D 場景資源[&#128279;](../../../../resources/3d-scene-resource/3d-scene-resource.md)或[場景狀態檔案](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)時啟用的任何後製效果，都會作為場景狀態的一部分被儲存。
 
 ## 色調對應
 
 根據特定演算法和/或查找表（LUT）重新映射渲染的顏色。
 
-這樣可以改善不同塗裝間的顏色一致性。 例如，Blender 中也有 AgX 色調映射器。
+這讓您能改善應用程式間的色彩一致性。 例如，AgX 色調映射器也可在 Blender 中使用。
 
 +++Reinhard
 
@@ -38,11 +38,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXReinhard.jpg" alt="FXReinhard 之後">
+      <img src="post-effects.resources/PostFXReinhard.jpg" alt="PostFXReinhard">
       <br><i>之後</i>
     </td>
   </tr>
@@ -50,9 +50,9 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXReinhard](post-effects.resources/PostFXReinhard.jpg "後特效Reinhard")
+![PostFXReinhard](post-effects.resources/PostFXReinhard.jpg "PostFXReinhard")
 
 +++
 
@@ -62,7 +62,7 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
@@ -74,9 +74,9 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXAtan](post-effects.resources/PostFXAtan.jpg "後FXAtan")
+![PostFXAtan](post-effects.resources/PostFXAtan.jpg "PostFXAtan")
 
 +++
 
@@ -86,11 +86,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXExp.jpg" alt="FXExp 後期">
+      <img src="post-effects.resources/PostFXExp.jpg" alt="後期FXExp">
       <br><i>之後</i>
     </td>
   </tr>
@@ -98,9 +98,9 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後特效衍生](post-effects.resources/PostFXExp.jpg "後")
+![PostFXExp](post-effects.resources/PostFXExp.jpg "PostFXExp")
 
 +++
 
@@ -110,11 +110,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXLog.jpg" alt="離開FXLog後">
+      <img src="post-effects.resources/PostFXLog.jpg" alt="PostFXLog">
       <br><i>之後</i>
     </td>
   </tr>
@@ -122,23 +122,23 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXLog](post-effects.resources/PostFXLog.jpg "後FXLog")
+![PostFXLog](post-effects.resources/PostFXLog.jpg "PostFXLog")
 
 +++
 
-+++A牌
++++As
 
 
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXAces.jpg" alt="FXAces 後期">
+      <img src="post-effects.resources/PostFXAces.jpg" alt="FXAces 之後">
       <br><i>之後</i>
     </td>
   </tr>
@@ -146,23 +146,23 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![FX後 FX](post-effects.resources/PostFXAces.jpg "後")
+![後 FXAce](post-effects.resources/PostFXAces.jpg "後 FXAces")
 
 +++
 
-+++海爾
++++Hejl
 
 
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXHejl.jpg" alt="FXHejl 之後">
+      <img src="post-effects.resources/PostFXHejl.jpg" alt="PostFXHejl">
       <br><i>之後</i>
     </td>
   </tr>
@@ -170,9 +170,9 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXHejl](post-effects.resources/PostFXHejl.jpg "後期 FX後")
+![PostFXHejl](post-effects.resources/PostFXHejl.jpg "PostFXHejl")
 
 +++
 
@@ -182,11 +182,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXNeutral.jpg" alt="FX之後 紐特拉爾">
+      <img src="post-effects.resources/PostFXNeutral.jpg" alt="PostFXNeutral">
       <br><i>之後</i>
     </td>
   </tr>
@@ -194,19 +194,19 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXNeutral](post-effects.resources/PostFXNeutral.jpg "後期")
+![PostFXNeutral](post-effects.resources/PostFXNeutral.jpg "PostFXNeutral")
 
 +++
 
-+++AGX
++++Agx
 
 
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
@@ -218,9 +218,9 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![FXAgx](post-effects.resources/PostFXAgx.jpg "之後")
+![PostFXAgx](post-effects.resources/PostFXAgx.jpg "之後FXAgx")
 
 +++
 
@@ -230,11 +230,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/PostFXDisabled.jpg" alt="後FXDisabled（特製化）">
+      <img src="post-effects.resources/PostFXDisabled.jpg" alt="FXDisabled 後期">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/PostFXPbrNeutral.jpg" alt="之後FXPbrNeutral">
+      <img src="post-effects.resources/PostFXPbrNeutral.jpg" alt="PostFXPbrNeutral">
       <br><i>之後</i>
     </td>
   </tr>
@@ -242,20 +242,20 @@ ht-degree: 1%
 
 
 
-![後特效可化後特](post-effects.resources/PostFXDisabled.jpg "效可變")
+![後特效後](post-effects.resources/PostFXDisabled.jpg "可視後特效（PostFXDisable）")
 
-![後FXPbr中立後FXPbr中立](post-effects.resources/PostFXPbrNeutral.jpg "後")
+![PostFXPbrNeutral](post-effects.resources/PostFXPbrNeutral.jpg "PostFXPbrNeutral")
 
 +++
 
 ## 光暈
 
-模擬鏡頭內光線邊緣從非常明亮區域向外散射到光線較少區域的效果。
+模擬鏡頭內光線從非常亮區域向外擴散至光線較弱區域的效果。
 
-此效果受場景光線、相機曝光及發光材料影響。
+這種效果會受到場景光線、相機曝光以及發射材質的影響。
 
 +++臨界值
-亮度值，光暈應該能看到。
+亮度值，超過該亮度時光暈應該可見。
 
 *左：1.0 / 右：4.0*
 
@@ -283,7 +283,7 @@ ht-degree: 1%
 +++
 
 +++衰減
-蓬鬆衰減斜坡，值越低，布隆半徑越短。
+暈眩衰減漸進，值越低會產生較短的暈收半徑。
 
 *左：1.0 / 右：0.6*
 
@@ -310,8 +310,8 @@ ht-degree: 1%
 
 +++
 
-+++關卡
-那綻放的強烈程度。 較高的光度會帶來更明亮、更明顯的光線條紋。
++++等級
+花朵的強烈程度。 較高的數值會帶來更明亮、更明顯的光條紋。
 
 *左：8.0 / 右：2.0*
 
@@ -339,7 +339,7 @@ ht-degree: 1%
 +++
 
 +++顏色偏移
-將受花影響區域的色調偏向較暖色調。
+將受花朵影響區域的色調偏向較暖色調。
 
 *左：0.0 / 右：0.8*
 
@@ -368,13 +368,13 @@ ht-degree: 1%
 
 ## 景深
 
-模擬相機鏡頭引起的光學現象，使得距離遠近的物體變得模糊。
+模擬相機鏡頭所造成的光學現象，即比對焦距離更近或更遠的物體會變得模糊。
 
-此效果會受到相機的「光圈」與「對焦距離」參數影響。
+這個效果會受到相機的「光圈」與「對焦距離」參數的影響。
 
 >[!TIP]
 >
-> 要快速調整相機對焦，將游標放在你想對焦的場景位置，按下 Ctrl+LMB（Windows）或 Cmd+LMB（macOS），即可自動將對焦距離設定到該位置。
+> 若要快速調整相機焦點，請將游標放在您想要聚焦的場景位置，然後按 Ctrl+LMB（Windows）或 Cmd+LMB（macOS）自動設定對焦距離至該位置。
 
 +++最大半徑
 模糊效果的最大半徑。
@@ -407,7 +407,7 @@ ht-degree: 1%
 +++複合強度
 從對焦距離向外擴散的模糊效果大小。
 
-*左邊：0.2 / 右邊：0.05*
+*左：0.2 / 右：0.05*
 
 
 
@@ -428,14 +428,14 @@ ht-degree: 1%
 
 ![景深複合強度0-2](post-effects.resources/depthOfFieldCompositeStrength0-2.jpg "景深複合強度0-2")
 
-![景深複合強度0-05](post-effects.resources/depthOfFieldCompositeStrength0-05.jpg "景深複合強度0-05")
+![景深複合強度0-05](post-effects.resources/depthOfFieldCompositeStrength0-05.jpg "景深複合強度0-05 景深複合強度0-05")
 
 +++
 
 +++縱向像差
-在遠離焦距時，像差的強度。
+在對焦距離以外發生的像差強度。
 
-像差模擬不同波長光的焦距略有差異，導致顏色看起來偏移，且焦距有細微差異。
+像差模擬不同波長光的焦距略有差異，導致顏色看起來偏移，且焦點呈現微妙差異。
 
 *左：0.0 / 右：1.0*
 
@@ -456,16 +456,16 @@ ht-degree: 1%
 
 
 
-![景深縱向像差0](post-effects.resources/depthOfFieldLongitudinalAberration0.jpg "景深縱向像差0")
+![景深縱向像差0景深縱向像差](post-effects.resources/depthOfFieldLongitudinalAberration0.jpg "0 景深縱向像差0")
 
-![景深縱向像差1](post-effects.resources/depthOfFieldLongitudinalAberration1.jpg "景深縱向像差1")
+![景深縱向像差1](post-effects.resources/depthOfFieldLongitudinalAberration1.jpg "景深縱向像差1 景深縱向像差1")
 
 +++
 
-+++消色差像差
-規定該像差是否應為消色差，意即部分或所有顏色具有相同的焦距。
++++消差差
+指定色差是否應為無色差，意即部分或全部顏色具有相同的焦距。
 
-這使得模糊效果看起來更均勻分布。
+這讓模糊效果看起來更均勻分布。
 
 *左：真 / 右：假*
 
@@ -474,11 +474,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/depthOfFieldAchromaticAberrationYes.jpg" alt="景深消色變差 是的">
+      <img src="post-effects.resources/depthOfFieldAchromaticAberrationYes.jpg" alt="景深無色差 是">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/depthOfFieldAchromaticAberrationNo.jpg" alt="景深無色差 無色差 無">
+      <img src="post-effects.resources/depthOfFieldAchromaticAberrationNo.jpg" alt="景深色差像差">
       <br><i>之後</i>
     </td>
   </tr>
@@ -486,16 +486,16 @@ ht-degree: 1%
 
 
 
-![景深消色差 是](post-effects.resources/depthOfFieldAchromaticAberrationYes.jpg "的 景深消色差 是的")
+![景深消差差是](post-effects.resources/depthOfFieldAchromaticAberrationYes.jpg "景深 場深 消差差 是")
 
-![景深消色差 景](post-effects.resources/depthOfFieldAchromaticAberrationNo.jpg "深 消色差 像差 無")
+![景深色差像差無](post-effects.resources/depthOfFieldAchromaticAberrationNo.jpg "景深色差像差無")
 
 +++
 
 +++貓眼
-在場景中啟用貓眼效果，模擬斜角進入的光線並非進入圓盤，而是進入不均勻的橢圓，造成失真。
+啟用場景中的貓眼效果，模擬斜角入射的光線不會進入圓盤，而是進入不均勻的橢圓形，造成失真。
 
-這種效應在較大光圈時更明顯——也就是光圈值較低。
+這種效果在較大光圈時更為明顯——也就是較低的光圈值。
 
 *左：真 / 右：假*
 
@@ -504,11 +504,11 @@ ht-degree: 1%
 <table>
   <tr>
     <td>
-      <img src="post-effects.resources/depthOfFieldAchromaticCatsEyeYes.jpg" alt="景深無色貓眼是的">
+      <img src="post-effects.resources/depthOfFieldAchromaticCatsEyeYes.jpg" alt="景深變色貓眼是">
       <br><i>之前</i>
     </td>
     <td>
-      <img src="post-effects.resources/depthOfFieldAchromaticCatsEyeNo.jpg" alt="景深消色貓眼不">
+      <img src="post-effects.resources/depthOfFieldAchromaticCatsEyeNo.jpg" alt="景深無色貓眼 無">
       <br><i>之後</i>
     </td>
   </tr>
@@ -516,7 +516,7 @@ ht-degree: 1%
 
 
 
-![景深無色貓眼是](post-effects.resources/depthOfFieldAchromaticCatsEyeYes.jpg "的景深無色貓眼是的")
+![景深變色貓眼是](post-effects.resources/depthOfFieldAchromaticCatsEyeYes.jpg "景深全色差貓眼是")
 
 ![景深消色貓眼無](post-effects.resources/depthOfFieldAchromaticCatsEyeNo.jpg "景深消色貓眼無景深")
 

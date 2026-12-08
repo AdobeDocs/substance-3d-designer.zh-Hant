@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 了解如何使用路徑與樣條工具，在您的圖表中創造程序性圖案與有機形狀。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 使用路徑樣條工具
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 節點輸出
 
@@ -43,7 +42,7 @@ ht-degree: 0%
 例如，右邊的圖片代表由 [路徑多邊形](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 節點輸出的影像。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![路徑多邊形輸出](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "路徑多邊形輸出")
 
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D 視圖互動
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 例如，樣 [條曲線生成節點如樣條（立方曲線）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) 或 [樣條曲線（多方二次曲線）可讓您](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) 移動樣條曲線的控制點。 對於路徑， [選取路徑時「路徑上的](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) 四邊形變形」也有類似的控制。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![2D 視圖](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "中的樣條曲線三方曲線 2D 視圖中的樣條曲線")
 
@@ -108,7 +107,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### 路徑預覽節點
 
@@ -118,7 +117,7 @@ ht-degree: 0%
 獨立路徑在預覽中會有獨特的顏色，方便辨識每條路徑。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![路徑預覽節點](working-with-path-and-spline-tools.resources/paths_preview_node.png "路徑預覽節點")
 

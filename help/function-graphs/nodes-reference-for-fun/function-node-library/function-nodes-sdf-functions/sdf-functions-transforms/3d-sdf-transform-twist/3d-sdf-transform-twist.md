@@ -1,45 +1,43 @@
 ---
-title: 扭轉（不精確）
-description: Designer > Substance 合成圖 > Nodes 參考 Substance 合成圖 > Node 函式庫 > SDF 函式 > Transform > Twist（不精確）
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+title: 扭曲（不確定）
+description: Designer > Substance 合成圖>節點參考 >Node 函式庫> SDF 函式> Transform > Twist（不精確）
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 0%
+source-wordcount: '175'
+ht-degree: 1%
 ---
 
-# 扭轉（不精確）
+# 扭曲（不確定）
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
-![扭曲（不精確）圖示](./3d-sdf-transform-twist.png "扭曲（不精確）")
+![扭曲（不確定）圖示](./3d-sdf-transform-twist.png "扭曲（不確定）")
 
-<b>收錄於：</b> SDF 函數> 變換
+**收錄於：** SDF 函數> 轉換
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 說明
 
-將一個 SDF 形狀繞其 Z 軸，在起點與終點之間旋轉，角度可調整。<br><br><i>注意：</i>由於此變換函數不精確，渲染時可能會出現失真。
+將 SDF 形狀繞其局部 Z 軸扭轉，介於起點與終點之間，並以可調整角度旋轉。<br><br><i>注意：</i>由於此變換函數不精確，渲染時可能會出現瑕疵。
 
 </td>
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](../../working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 輸入
 
-|  |  |
+| 名稱 | 說明 |
 | :--- | :--- |
-| <b>SDF</b> *浮標* | 輸入的 SDF 形狀。 |
-| <b>角度</b> *浮標* | 旋轉的角度，依序是扭轉結束時施加的角度。 |
-| <b>開始</b> *浮標* | 扭轉開始的Z軸世界位置。 下面所有的體積都沒有扭曲。 |
-| <b>結束</b> *浮標* | 扭轉結束處的 Z 軸世界位置。 上方所有體積均以指定角度均勻旋轉。 |
-| <b>P</b> *Float3* | 轉型後的世界空間位置。 利用此輸入，透過 <b>Offset P</b> 和 <b>Rotate P</b> 節點套用額外的變換。<br><br><i>預設：未變換的世界空間位置。</i> |
+| **SDF** *浮動* | 輸入的 SDF 形狀。 |
+| **角度***浮球* | 旋轉結束時所施加的旋轉角度依次計算。 |
+| **啟動***浮動* | 扭轉開始的 Z 軸世界位置。 底下的體積並非全部扭曲。 |
+| **終點***浮點* | 扭轉結束的 Z 軸世界位置。 上述所有體積均以指定角度均勻旋轉。 |
+| **P** *Float3* | 轉換後的世界空間位置。 使用此輸入可使用偏 <b>移 P</b> 與 <b>旋轉 P</b> 節點套用額外變換。<br><br><i>預設值：未轉換的世界空間位置。</i> |

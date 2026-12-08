@@ -3,16 +3,16 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: fe331e1b99159b82d9a0acfb1690e63576a54960
 workflow-type: tm+mt
-source-wordcount: '1993'
+source-wordcount: '1926'
 ht-degree: 3%
 ---
 
 # Substance 3D Designer {#using}
 
 + [使用者指南](/help/home/home.md)
-+ {hide-from-toc}學習與教學{#learning-tutorials}
++ 學習與教學{#learning-tutorials}
   + [學習中心](/help/learning-tutorials/learning-hub.md)
   + [開始](/help/learning-tutorials/getting-started/getting-started.md)
   + 基本資料{#essentials}
@@ -35,8 +35,7 @@ ht-degree: 3%
       + [匯出場景](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
     + [使用樣條曲線](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [使用 SDF 函數](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
-+ [詞彙表](/help/glossary/glossary.md)
-+ {hide-from-toc}開始之前{#before-you-start}
++ 開始之前{#before-you-start}
   + [開始之前](/help/before-you-start/before-you-start.md)
   + [啟用與授權](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
   + [系統需求](/help/before-you-start/system-requirements/system-requirements.md)
@@ -44,16 +43,6 @@ ht-degree: 3%
     + [概觀](/help/before-you-start/overview/overview.md)
     + [什麼是套裝？ （.sbs 檔案）](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
   + [工作流程概覽](/help/before-you-start/workflow-overview/workflow-overview.md)
-+ 開始{#getting-started}
-  + [開始](/help/getting-started/getting-started.md)
-  + [啟用與授權](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
-  + [系統需求](/help/getting-started/system-requirements/system-requirements.md)
-  + 概觀{#overview}
-    + [概觀](/help/getting-started/overview/overview.md)
-    + [什麼是 Substance 3D 檔案？](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
-  + [工作流程概覽](/help/getting-started/workflow-overview/workflow-overview.md)
-  + [捷徑](/help/getting-started/shortcuts/shortcuts.md)
-  + [教學學習](/help/getting-started/tutorials-learning/tutorials-learning.md)
 + 工作空間{#workspace}
   + [工作空間](/help/interface/interface.md)
   + [自訂您的工作空間](/help/interface/customizing-your-wor/customizing-your-workspace.md)
@@ -77,7 +66,6 @@ ht-degree: 3%
       + [邊框](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [留言](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [別針](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-  + {hide-from-toc}[鍵盤快速鍵](/help/interface/shortcuts/shortcuts.md)
   + 圖書館{#library}
     + [圖書館](/help/interface/the-library/the-library.md)
     + [管理自訂內容與篩選條件](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -97,6 +85,7 @@ ht-degree: 3%
       + [OpenGL - GLSLFX 著色器](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL - 將著色器切換到 OpenGL 核心設定檔](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
   + [依賴管理器](/help/interface/dependency-manager/dependency-manager.md)
+  + [鍵盤快速鍵](/help/interface/shortcuts/shortcuts.md)
 + 資源{#resources}
   + [資源](/help/resources/resources.md)
   + [匯入、連結與新資源](/help/resources/importing-linking-and-new/importing-linking-and-new-resources.md)
@@ -107,8 +96,8 @@ ht-degree: 3%
     + [向量圖形 - SVG 資源](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [向量編輯工具](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D 場景資源](/help/resources/3d-scene-resource/3d-scene-resource.md)
-  + {hide-from-toc}[匯入 Photoshop 檔案](/help/resources/psd-resource/psd-resource.md)
-  + {hide-from-toc}[匯入 Illustrator 檔案](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
+  + [匯入 Photoshop 檔案](/help/resources/psd-resource/psd-resource.md)
+  + [匯入 Illustrator 檔案](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - 外觀交換格式](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [字型資源](/help/resources/font-resource/font-resource.md)
   + [來自相依關係的警告](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -130,8 +119,8 @@ ht-degree: 3%
   + [實體圖中的數值](/help/compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
   + [發佈 Substance 3D 資產檔案 - SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [匯出點陣圖](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+  + [匯出至 MaterialX](/help/compositing-graphs/export-materialx/export-materialx.md)
   + [匯出 PSD 檔案](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-  + [物質圖表範例](/help/compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
   + [Substance 圖表中的警告](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Substance 圖的節點參考{#nodes-reference-for-substance-graphs}
     + [Substance 圖的節點參考](/help/compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
@@ -575,7 +564,6 @@ ht-degree: 3%
           + [三平面](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + 樣條路徑工具{#spline-path-tools}
         + [樣條路徑工具](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
-        + [使用路徑樣條工具](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [樣條路徑](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + 路徑工具{#path-tools}
           + [路徑工具](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -583,7 +571,7 @@ ht-degree: 3%
           + [路徑二維轉換](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)
           + [遮罩到路徑](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)
           + [路徑多邊形](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
-          + [預覽路徑](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+          + [路徑預覽](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
           + [路徑扭曲](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
           + [路徑上的四邊形轉換](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
           + [路徑選擇](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md)
@@ -661,7 +649,6 @@ ht-degree: 3%
       + [使用取樣器節點](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-sampler-nodes/using-the-sampler-nodes.md)
       + [使用 Set/Sequence 節點](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Substance 函數圖表中的警告](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
-  + [物質函數圖表範例](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
   + Substance 函數圖的節點參考{#nodes-reference-for-substance-function-graphs}
     + [Substance 函數圖的節點參考](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [功能節點概覽](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
@@ -680,7 +667,6 @@ ht-degree: 3%
     + 函式節點函式庫{#function-node-library}
       + [函式節點函式庫](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + SDF 職能{#sdf-functions}
-        + [使用 SDF 函數](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + 基本體{#sdf-functions-primitives}
           + [有帽錐體](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [有帽錐（2分）](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -736,19 +722,9 @@ ht-degree: 3%
       + 隨機{#random}
         + [隨機](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [雜湊函數](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
-+ 處理 3D 場景{#working-with-3d-scenes}
-  + [處理 3D 場景](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [覆寫場景材質](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
-  + [擷取材料的明值與紋理](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
-  + [匯出場景](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + 烘焙師{#bakers}
   + [烘焙師](/help/bakers/bakers.md)
   + [Bakers 舊有介面](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
-+ 最佳實務{#best-practices}
-  + [最佳實務](/help/best-practices/best-practices.md)
-  + [檔案大小減少指引](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-  + [圖建立禮儀](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
-  + [效能優化指引](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + 流程與專案配置{#pipeline-and-project-configuration}
   + [流程與專案配置](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
   + [專案設定檔 - SBSPRJ](/help/pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
@@ -798,7 +774,7 @@ ht-degree: 3%
 + 發行說明{#release-notes}
   + [發行說明](/help/release-notes/release-notes.md)
   + [所有變更](/help/release-notes/all-changes/all-changes.md)
-  + {hide-from-toc}[版本 16.1](/help/release-notes/version-16-1/version-16-1.md)
+  + [版本 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [版本 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [版本 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [版本 15.0](/help/release-notes/version-15-0/version-15-0.md)

@@ -1,6 +1,5 @@
 ---
-hold: true
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/getting-started/shortcuts.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/shortcuts.html"
 breadcrumb-title: ""
 description: 學習 Substance 3D Designer 中的鍵盤快速鍵，加快工作流程並提升生產力。
 helpx_creative_field: ""
@@ -11,7 +10,7 @@ helpx_tags: ""
 title: 捷徑
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 9969efb60b59d6816f3bb0f9e614d99cfda8a057
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '607'
 ht-degree: 8%
