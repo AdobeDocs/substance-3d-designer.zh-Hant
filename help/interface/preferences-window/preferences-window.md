@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: 在 Substance 3D Designer 中進入偏好設定視窗，自訂應用程式設定與行為。
 helpx_creative_field: ""
@@ -190,7 +190,7 @@ ht-degree: 0%
 
 |  |  |
 | --- | --- |
-| <b>GPU 光線追蹤</b><br>預設值：勾選 | 若勾選，則會在 GPU 上執行光線追蹤，以支援 [相容的烘焙軟體](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing)。   根據 NVIDIA GPU 架構，下列 GPU 光線追蹤後端將成為預設：<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>：圖靈及更新版本</li> <li data-preserve-html="true"><i>Optix</i>：Pascal 和 Maxwell</li> </ul>  **注意：**&#x200B;關於 GPU 驅動烘焙器的更多資訊，請參閱 [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home) 文件中的 [GPU 光線追蹤](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing)章節。**提示：**&#x200B;啟動應用程式時，您可以使用以下&#x200B;*命令列參數*&#x200B;強制&#x200B;**&#x200B;使用不同的 GPU 光線追蹤後端：<ul data-preserve-html="true"> <li data-preserve-html="true"><code>--force-optix</code> ：強制在 Nvidia Turing 或更新的 GPU 上使用 Optix</li> <li data-preserve-html="true"><code>--force-DXR</code> ：強制在 Nvidia Pascal GPU 上使用 DXR</li> </ul> |
+| <b>GPU 光線追蹤</b><br>預設值：勾選 | 若勾選，則會在 GPU 上執行光線追蹤，以支援 [相容的烘焙軟體](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/features/gpu-raytracing)。   根據 NVIDIA GPU 架構，下列 GPU 光線追蹤後端將成為預設：<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>：圖靈及更新版本</li> <li data-preserve-html="true"><i>Optix</i>：Pascal 和 Maxwell</li> </ul>  **注意：**&#x200B;關於 GPU 驅動烘焙器的更多資訊，請參閱 [Substance Bakers](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/home) 文件中的 [GPU 光線追蹤](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/features/gpu-raytracing)章節。**提示：**&#x200B;啟動應用程式時，您可以使用以下&#x200B;*命令列參數*&#x200B;強制&#x200B;**&#x200B;使用不同的 GPU 光線追蹤後端：<ul data-preserve-html="true"> <li data-preserve-html="true"><code>--force-optix</code> ：強制在 Nvidia Turing 或更新的 GPU 上使用 Optix</li> <li data-preserve-html="true"><code>--force-DXR</code> ：強制在 Nvidia Pascal GPU 上使用 DXR</li> </ul> |
 
 ## 圖書館
 
