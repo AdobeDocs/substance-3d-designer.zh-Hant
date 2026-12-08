@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designer 支援將 Adobe Photoshop 檔案（`.psd`）的畫布與圖層解壓成 [點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)。
 
-[圖層](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) 是 Photoshop 檔案中藝術作品的個別組件。 每個圖層都被擷取到獨立的點陣圖資源中。
+[圖層](https://helpx.adobe.com/tw/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) 是 Photoshop 檔案中藝術作品的個別組件。 每個圖層都被擷取到獨立的點陣圖資源中。
 
 </td>
 </tr>

@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designer 支援將 Adobe Illustrator 檔案（`.ai`）的畫板擷取成 [點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)。
 
-[畫板](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) 是 Illustrator 檔案中的各個畫布。 每個畫板都被擷取成獨立的點陣圖資源。
+[畫板](https://helpx.adobe.com/tw/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) 是 Illustrator 檔案中的各個畫布。 每個畫板都被擷取成獨立的點陣圖資源。
 
 </td>
 </tr>
