@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
 breadcrumb-title: ""
 description: 使用 HSL 節點調整紋理的色相、飽和度與明度，以進行色彩操作與校正。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 1%
@@ -34,7 +33,7 @@ ht-degree: 1%
 
 這是一個基本且易於使用的節點，在處理色彩資料時非常有用。
 
-如果你想用其他方式編輯影像的色調，可以參考曲線、色階[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md)和[對比度/亮度](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/contrast-luminosity/contrast-luminosity.md)。 [&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md)
+如果你想用其他方式編輯影像的色調，可以參考曲線、色階](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md)和[對比度/亮度](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/contrast-luminosity/contrast-luminosity.md)。 [](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md)[
 
 </td>
 </tr>

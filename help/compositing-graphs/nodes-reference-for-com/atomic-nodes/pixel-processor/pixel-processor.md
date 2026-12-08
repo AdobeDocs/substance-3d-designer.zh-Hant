@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: 使用像素處理器節點，利用自訂表達式處理單一像素，進行進階紋理操作。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 像素處理器
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '359'
 ht-degree: 0%
@@ -48,9 +47,9 @@ ht-degree: 0%
 </tr>
 </table>
 
-跟 FX-Map[&#128279;](../../../../function-graphs/fxmaps/fxmaps.md) 類似，它需要設定內部功能才能執行任何操作。Pixel 處理器與 FX-Map 的不同之處在於，它不專注於放置圖案，而是有多項功能控制圖案形狀與位置。 取而代之的是，每個像素都同時執行一個函數，且每個像素都不知道鄰近像素的計算結果。
+跟 FX-Map](../../../../function-graphs/fxmaps/fxmaps.md) 類似[，它需要設定內部功能才能執行任何操作。Pixel 處理器與 FX-Map 的不同之處在於，它不專注於放置圖案，而是有多項功能控制圖案形狀與位置。 取而代之的是，每個像素都同時執行一個函數，且每個像素都不知道鄰近像素的計算結果。
 
-Pixel 處理器與 Value 處理器[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)類似，後者僅支援單一值，且相較於 Pixel 處理器，能提供良好的最佳化。
+Pixel 處理器與 Value 處理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)類似[，後者僅支援單一值，且相較於 Pixel 處理器，能提供良好的最佳化。
 
 對於習慣在節點式編輯器中建立 [著色器](../../../../learning-tutorials/essentials/glossary/glossary.md#s) 函數的人來說，Pixel 處理器應該能提供一個熟悉的環境。
 
@@ -61,7 +60,7 @@ Pixel 處理器與 Value 處理器[&#128279;](../../../../compositing-graphs/nod
 >
 > [Value 處理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)節點也是學習 的良好起點。
 > 
-> 我們也建議熟悉 UV、[&#128279;](../../../../learning-tutorials/essentials/glossary/glossary.md#u) [材質取樣](../../../../learning-tutorials/essentials/glossary/glossary.md#t)與向量的概念。
+> 我們也建議熟悉 UV、](../../../../learning-tutorials/essentials/glossary/glossary.md#u)[材質取樣](../../../../learning-tutorials/essentials/glossary/glossary.md#t)與向量的概念[。
 
 
 ## 參數

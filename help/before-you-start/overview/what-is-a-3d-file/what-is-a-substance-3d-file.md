@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D 檔案格式，以及它們如何儲存程序化材質與材質，以便在不同應用程式中使用。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 什麼是 Substance 3D 檔案
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '210'
 ht-degree: 0%
@@ -25,7 +24,7 @@ Substance 圖之所以是動態的，是因為與傳統點陣圖檔案不同，S
 
 例如，可以即時更改物體上的灰塵量、足球隊球衣的顏色，或切割石地板的圖案。 你的想像力幾乎是唯一的限制。
 
-套件可以&#x200B;*發佈*&#x200B;到一個已編譯的、自包含&#x200B;**的 Substance 3D 壓縮檔（`*.sbsar`**），這樣所包含的圖形就能在具備 [Substance 整合](https://www.adobe.com/tw/products/substance3d/plugins.html)的外部應用程式中使用。
+套件可以&#x200B;*發佈*&#x200B;到一個已編譯的、自包含&#x200B;**的 Substance 3D 壓縮檔（`*.sbsar`**），這樣所包含的圖形就能在具備 [Substance 整合](https://www.adobe.com/products/substance3d/plugins.html)的外部應用程式中使用。
 
 Substance 圖可以產生 100% 程序化&#x200B;**的貼圖**，因此套件檔案大小非常輕。
 

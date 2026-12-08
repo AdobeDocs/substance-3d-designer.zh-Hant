@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: 使用曲線節點調整材質值，使用可自訂曲線以精確控制色彩與亮度。
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 曲線
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 0%
 ---
 
@@ -79,31 +78,29 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png)  將點模式重設為預設值。
+![](curve.resources/reset.png){width="20px"}  將點模式重設為預設值。
 
-![](curve.resources/image2017-2-17-14-12-6.png)  鎖定/解鎖兩個貝茲處理器，讓使用者可以同時或獨立移動它們。
+![](curve.resources/lock.png){width="20px"}  鎖定/解鎖兩個貝茲處理器，讓使用者可以同時或獨立移動它們。
 
-![](curve.resources/image2017-2-17-14-14-0.png)  兩側的點數由貝茲處理員控制。
+![](curve.resources/bezier_both.png){width="20px"} 兩側的點數由貝茲處理員控制。
 
-![](curve.resources/image2017-2-17-14-16-22.png)  點的右側由貝茲處理器控制，左側則保持平坦。
+![](curve.resources/bezier_r.png){width="20px"} 點的右側由貝茲處理器控制，左側則保持平坦。
 
-![](curve.resources/image2017-2-17-14-18-25.png)  點的左側由貝茲處理器控制，右側則保持平坦。
+![](curve.resources/bezier_l.png){width="20px"} 點的左側由貝茲處理器控制，右側則保持平坦。
 
-![](curve.resources/image2017-2-17-14-19-32.png)  兩側保持平坦
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} 兩側保持平坦
 
 ### 顯示輸入直方圖
 
-你只要點擊輸入的直方圖，就能顯示或隱藏輸入的直方圖 ![](curve.resources/image2017-2-17-14-50-13.png)
+您可以透過點擊 ![](curve.resources/histogram.png){width="20px"}來顯示或隱藏輸入的直方圖。
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### 分別控制每個通道（色彩輸入）
 
@@ -118,44 +115,26 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-在 RGB 曲線模式下，您可以按/按住以下鍵 ![](curve.resources/image2017-2-17-14-55-0.png)隱藏或顯示個別通道曲線：
+在 RGB 曲線模式下，您可以點擊 ![](curve.resources/channels.png){width="20px"}來切換各個通道曲線。
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### 對齊、鏡像與翻轉
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 如果你在曲線視圖上按右鍵，會看到更多選項。
 
-<b>對齊上方：</b> 將所選點與最高點水平對齊。
-
-<b>對齊中間：</b> 將所選點水平對齊至選取範圍的平均高度。
-
-<b>對齊底部：</b> 將選取的點與最低點水平對齊。
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>水平/垂直分布：</b> 將選取軸上的點分布
-
-<b>水平/垂直翻轉：</b> 根據所選軸將所選點翻轉。
-
-<b>水平/垂直鏡像：</b> 依照所選軸對整條曲線進行鏡像
+* **對齊上方：** 將所選點與最高點水平對齊。
+* **對齊中間：** 將所選點水平對齊至選取範圍的平均高度。
+* **對齊底部：** 將選取的點與最低點水平對齊。
+* **水平/垂直分布：** 將選取軸上的點分布
+* **水平/垂直翻轉：** 根據所選軸將所選點翻轉。
+* **水平/垂直鏡像：** 依照所選軸對整條曲線進行鏡像
 
 ### 鍵盤快速鍵
 
@@ -170,7 +149,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### 調整曲線的框架
 
 在調整處理器時，你可能會遇到某個處理器在曲線視圖上切換的情況。
 
-在這種情況下，你可以使用按鈕 ![](curve.resources/image2017-2-20-19-11-53.png) 來調整大小以符合內容。
+在這種情況下，你可以使用按鈕 ![](curve.resources/fit.png){width="20px"} 來調整大小以符合內容。
 
-按鈕會 ![](curve.resources/image2017-2-20-19-12-45.png) 將縮放等級重設為 1
+按鈕 ![](curve.resources/frame.png){width="20px"} 會將縮放等級重設為 1。
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## 輸入連接器
 

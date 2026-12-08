@@ -1,22 +1,20 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-graph-view/graph-items.html"
-breadcrumb-title: ''
-description: 學習 Substance 3D Designer 中的圖形項目，包括框架、註解、釘腳和用於組織圖表的入口節點。
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items.html"
+breadcrumb-title: ""
+description: 了解 Substance 3D Designer 中的圖表項目，包括框架、註解、釘腳，以及用於組織圖表的入口節點。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 圖表項目
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4b938349fed501f5f6b3e3a70a1006519749e4e1
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 54704b58a126e5b53310be9b53de96a832f2f39d
 workflow-type: tm+mt
-source-wordcount: '96'
-ht-degree: 1%
-
+source-wordcount: '101'
+ht-degree: 0%
 ---
-
 
 # 圖表項目
 
@@ -26,65 +24,40 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![點節點圖示](graph-items.resources/graphatomic-dot.png){width="128px"}](../../../interface/the-graph-view/graph-items/dot-node/dot-node.md)
+[![圖表項目：點節點（亦為 Portal）](graph-items.resources/graphatomic_dot.png)](dot-node/dot-node.md "Graph item: Dot node (also Portal)"){width="200"}
 
-## 點節點（亦稱 Portal）
+**點節點（亦為入口網站）**
 
-</td>
-<td style="border: 0;" valign="top">
-
-[![框架圖示](graph-items.resources/graphatomic-frame.png){width="128px"}](../../../interface/the-graph-view/graph-items/frame/frame.md)
-
-## 邊框
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-重新導向並合併連線，或傳送到另一個接收端節點。
+重新導向並合併連線，或將其傳送至另一個接收端 Dot 節點。
 
 </td>
 <td style="border: 0;" valign="top">
 
-將節點分組並標示為標籤和顏色，然後輕鬆移動。
+[![圖表項目：框架](graph-items.resources/graphatomic_frame.png)](frame/frame.md "Graph item: Frame"){width="200"}
+
+**框架**
+
+將節點分組並用標籤和顏色編碼，然後輕鬆移動它們。
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![留言圖示](graph-items.resources/graphatomic-comment.png){width="128px"}](../../../interface/the-graph-view/graph-items/comment/comment.md)
+[![圖表項目：評論](graph-items.resources/graphatomic_comment.png)](comment/comment.md "Graph item: Comment"){width="200"}
 
-## 留言
+**留言**
 
-</td>
-<td style="border: 0;" valign="top">
-
-[![導航圖示](graph-items.resources/graphatomic-pin.png){width="128px"}](../../../interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-
-## 釘住
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-標註你的圖表。
+為你的圖表做註解。
 
 </td>
 <td style="border: 0;" valign="top">
 
-在圖表中標記感興趣的點，然後快速跳到它們。
+[![圖表項目：釘選](graph-items.resources/graphatomic_pin.png)](navigation-pin/navigation-pin.md "Graph item: Pin"){width="200"}
+
+**別針**
+
+在圖表中標記感興趣的點，然後快速跳到它們上去。
 
 </td>
 </tr>

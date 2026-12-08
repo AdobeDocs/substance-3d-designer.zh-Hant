@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: 使用色階節點調整材質的亮度、對比與色調範圍，以進行色彩校正與強化。
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 關卡
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 0%
 ---
 
@@ -58,14 +57,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-高亮的黃色按鈕可切換直方圖（上方）數值滑桿（下方）之間的介面
+框框按鈕用來切換直方圖（上方）值滑桿（下方）之間的介面。
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ ht-degree: 0%
 
 在「特定參數」標頭列中，您可以找到按鈕，方便存取直方圖的各種功能：
 
-![等級節點快速動作](levels.resources/levels-2.png "等級節點快速動作")
+![等級節點快速動作](levels.resources/specific_params.png "等級節點快速動作")
 
 <b>1 - 反轉：</b> 交換「Level out low」與「Level out high」參數的值。
 
@@ -100,7 +99,7 @@ ht-degree: 0%
 
 直方圖編輯器是為了視覺化、快速調整而設計，當不需要精確數值，且參數暴露也不是重點時。 這通常是使用等級系統最快速且最簡單的方法。
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 根據輸入類型（色彩或灰階），你可以使用直方圖上方的下拉選單選擇要修改的通道。
 

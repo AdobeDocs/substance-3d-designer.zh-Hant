@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/preferences-window/project-settings.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window/project-settings.html"
+breadcrumb-title: ""
 description: 在 Substance 3D Designer 偏好設定中設定專案，以自訂預設專案行為。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences window > Project settings
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 專案設定
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d4c661f684d4f1b5e6a62a3efc712310b6943785
 workflow-type: tm+mt
-source-wordcount: '2687'
+source-wordcount: '2670'
 ht-degree: 0%
-
 ---
-
 
 # 專案設定
 
-本頁呈現 <b>Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 中的專案設定</b>，以及其中包含的設定。
+本頁介紹 <b>Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 中的[專案設定</b>，以及其中包含的設定。
 
-Substance 3D Designer 允許你為每個專案&#x200B;*建立偏好設定*，並在工作站間分享。這些偏好設定可在偏好設定[&#128279;](../../../interface/preferences-window/preferences-window.md)視窗的專案</b>標籤中找到<b>。
+Substance 3D Designer 允許您為每個專案&#x200B;*建立偏好設定*，並在多個工作站間共享。這些偏好設定可在偏好設定](../../../interface/preferences-window/preferences-window.md)視窗的[專案</b>標籤中找到<b>。
 
-如果你想為同一專案團隊建立共用的工作環境，並在所有&#x200B;*系統使用*&#x200B;相同的&#x200B;*專案檔案，*&#x200B;這非常有幫助。
+如果你想為同一專案團隊建立共用的工作環境，*並在所有*&#x200B;系統使用&#x200B;*相同的*&#x200B;專案檔案，這非常有幫助。
 
 >[!NOTE]
 >
-> 如需更多關於如何在生產流程&#x200B;**中建立及整合 Substance 3D Designer**&#x200B;的資訊，我們&#x200B;*強烈建議*&#x200B;參考[文件中的管線與專案設定](../../../pipeline-and-project-con/pipeline-and-project-configuration.md)章節。
+> 如需更多關於在生產流程&#x200B;**中設定及整合 Substance 3D Designer 的**&#x200B;資訊，我們&#x200B;*強烈建議*&#x200B;參考[文件中的「管線與專案設定](../../../pipeline-and-project-con/pipeline-and-project-configuration.md)」章節。
 
 ![專案設定](project-settings.resources/2019-3-0-prefs-proj-01.png "專案設定"){zoomable="yes"}
 
@@ -36,69 +34,69 @@ Substance 3D Designer 允許你為每個專案&#x200B;*建立偏好設定*，並
 
 ### 設定檔
 
-這讓你能設定 Substance 3D Designer 的設定檔</b>路徑<b>。設定檔使用 <b>\*.sbscfg</b> 副檔名，包含專案檔案清單及一套相容性顯示設定。
+這可讓您設定 Substance 3D Designer 設定設定檔</b>的路徑<b>。設定檔會使用 <b>\*.sbscfg</b> 副檔名，並包含專案檔案清單以及一組相容性顯示設定。
 
 *預設：default\_configuration.sbscfg*
 
 >[!NOTE]
 >
-> 你可以使用 **--config-file** 命令列選項，啟動 Designer 並設定特定的設定檔。\
-> 如需更多關於組態檔案的資訊，可參考 [文件中的組態清單 - SBSCFG](../../../pipeline-and-project-con/configuration-list-sbscfg/configuration-list-sbscfg.md) 頁面。
+> 您可以使用 **--config-file** 命令列選項，以特定設定檔啟動 Designer。\
+> 如需更多關於設定檔的資訊，您可以參考 [文件中的「設定清單 - SBSCFG](../../../pipeline-and-project-con/configuration-list-sbscfg/configuration-list-sbscfg.md) 」頁面。
 
 ### 專案檔案
 
-專案檔案包含多個設定，定義 Designer 工作環境的關鍵面向，並排列成分頁。 這些設定列於本頁的專案章節。 專案檔案使用 <b>\*.sbsprj</b> 副檔名。
+專案檔案包含多項設定，定義 Designer 工作環境的關鍵面向，並排列成多個分頁。 這些設定列於本頁的專案章節中。 專案檔案使用 <b>副檔名 \*.sbsprj</b> 。
 
-你可以匯入多個專案檔案，讓 Designer 的工作環境使用。 當存在多個專案檔案時，設定為清單（例如函式庫監控路徑、別名等） 被&#x200B;*合併*，且由列表中&#x200B;*最後一個專案檔案定義*&#x200B;為唯一集合值的設定。
+您可以匯入多個專案檔案，以便在 Designer 中用於您的工作環境。 當存在多個專案檔案時，設定如清單（例如資料庫監控路徑、別名等） 會 *被合併*，而唯一為集合值的設定則由 *清單*&#x200B;中的最後一個專案檔案定義。
 
-*預設：default\_project.sbsprj（唯讀），user\_project.sbsprj*
+*預設：default\_project.sbsprj（唯讀）、user\_project.sbsprj*
 
 >[!NOTE]
 >
-> 欲了解更多關於在生產管線中使用專案檔案的資訊，可參考 [文件中的專案組態檔案 - SBSPRJ](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md) 頁面。
+> 如需更多關於在生產管線中使用專案檔案的資訊，請參閱 [文件中的專案設定檔 - SBSPRJ](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md) 頁面。
 
 ### 相容性顯示
 
-使用最新版本 Designer 建立的一些節點與舊版 Substance Engine 不相容。
+使用較新版本 Designer 建立的部分節點與舊版 Substance Engine 不相容。
 
-<b>相容模式</b>會以黃色邊框標示與所選物質引擎不&#x200B;*相容的節點*。
+<b>相容模式</b>會以黃色輪廓標示與所選 Substance 引擎不&#x200B;*相容的節點*。
 
-*預設值：Substance Engine v7*
+*預設：Substance Engine v7*
 
 ### 3D 檢視
 
 |                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>預設渲染器</b> | 此設定允許你選擇[預設使用的 3D 渲染器](../../../interface/3d-view/3d-renderers/3d-renderers.md)，啟動新&#x200B;*[3D 視圖](../../../interface/3d-view/3d-view.md)時應使用*&#x200B;該工具。<br><br>*預設：預設（預設渲染器）* |
-| <b>預設著色器</b> | 這個設定讓你可以選擇預設應該在新 ** [3D 視圖&#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*時使用的著色器。預設值：open_pbr.glslfx* |
-| <b>預設環境地圖</b> | 這個設定讓你在啟動 *新* [3D 視圖&#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*時，選擇預設應該套用到環境的貼圖。預設：panorama\_map.hdr* |
-| <b>預設狀態檔案</b> | [3D 視圖](../../../interface/3d-view/3d-view.md)**場景狀態檔案**&#x200B;包含多項 3D 視圖設定，例如攝影機位置、環境曝光與網格。它用來儲存 3D 視圖的狀態，讓你能快速載入符合需求的場景。 場景狀態檔案使用 **\*.sbsscn** 副檔名。這個設定讓你可以選擇 3D View 場景狀態檔案，啟動新 3D 視圖時應該使用它。  **提醒：** 有些軟體更新可能會改變場景狀態的儲存/載入方式。 如果場景 *沒有正確*&#x200B;還原，建議手動設定場景的想要狀態，然後 *重新匯出* 你預設使用的場景狀態檔案。 <br><br>*預設：空（此處使用預設場景狀態）* |
-| <b>預設光照狀態</b> | 這個設定允許你在啟動新 [3D 視圖&#x200B;*](../../../interface/3d-view/3d-view.md)時，選擇在預設狀態檔案&#x200B;**欄位<br><br>*中未設定&#x200B;***檔案時啟用哪些預設可用燈光，預設：僅環境光* |
+| <b>預設渲染器</b> | 此設定允許您選擇[預設在啟動&#x200B;*新* [3D 檢視](../../../interface/3d-view/3d-view.md)時應使用的 3D 渲染器](../../../interface/3d-view/3d-renderers/3d-renderers.md)。<br><br>*預設：預設（預先定義的渲染器）* |
+| <b>預設著色器</b> | 此設定允許您選擇啟動 *新* [3D 檢視&#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*時預設應使用的著色器 預設：open_pbr.glslfx* |
+| <b>預設環境地圖</b> | 此設定允許您選擇在啟動 *新* [3D 檢視&#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*時預設套用到環境中的貼圖，預設為 panorama\_map.hdr* |
+| <b>預設狀態檔案</b> | [3D 視圖](../../../interface/3d-view/3d-view.md)**場景狀態檔案**&#x200B;包含多項 3D 視圖設定，例如攝影機位置、環境曝光與網格。它用來儲存 3D 視圖的狀態，讓你能快速載入符合需求的場景。 場景狀態檔案使用 **\*.sbsscn** 副檔名。此設定允許您選擇啟動新 3D 視圖時應使用的 3D 視圖場景狀態檔案。  **提醒：** 部分軟體更新可能會改變場景狀態的儲存/載入方式。 如果場景無法 *正確*&#x200B;還原，建議手動設定場景的所需狀態，並將 *您使用的場景狀態檔案重新匯出* 為預設。 <br><br>*預設值：空（此處使用預設場景狀態）* |
+| <b>預設燈光狀態</b> | 此設定允許您選擇在啟動新 [3D 檢視&#x200B;*](../../../interface/3d-view/3d-view.md)時啟用哪些預設可用燈光，且「預設狀態檔案&#x200B;**」欄位<br><br>*未設定&#x200B;***檔案。預設：僅環境光* |
 
 ### 別名
 
-別名用於 *縮短* 系統路徑，並讓團隊更有效 *率地共享* 資產。 別名在軟體&#x200B;**&#x200B;中以及 SBS 檔案&#x200B;*中都會使用*。
+別名用於 *縮短* 系統路徑，並讓團隊能 *更有效率地共享* 資產。 別名在整個軟體&#x200B;**&#x200B;中以及 SBS 檔案&#x200B;*中都會使用*。
 
-這些設定允許你 *新增* 和 *編輯* 別名。 當套用別名時，*會用以下語法<b>替換*&#x200B;映射路徑：：//</b>。
+這些設定允許您 *新增* 和 *編輯* 別名。 當套用別名時，會 *以以下語法替換* 已映射的路徑： <b>：//</b>。
 
-舉例來說：如果 myFolder *資料夾中的*&#x200B;資源 *myResource* 被放在 C：/Users/user/Documents *位置*，那麼將該位置映射到 *myalias* 時，*應用程式會使用**該資源所屬的 SBS 套件中的 myalias://myFolder/myResource* 路徑。
+範例：如果資料夾 myFolder 中的資源 myResource *放置在 C：/Users/user/Documents* 位置&#x200B;*，則將此位置對應至* myalias *會使應用程式*&#x200B;中使用 myalias://myFolder/myResource *路徑，並*&#x200B;設定&#x200B;*該資源所屬的 SBS 套件。***
 
-*預設值：sbs;sd-3dview-shapes;sd-3dview-maps;sd-3dview-shaders（預設專案）*
+*預設：sbs;sd-3dview-shapes;sd-3dview-maps;sd-3dview-shaders（預設專案）*
 
 >[!WARNING]
 >
-> 別名是 *全域於應用程式*&#x200B;的。 這表示它們會套用到&#x200B;*應用程式中使用的所有路徑*，以及載入的 SBSPRJ 專案設定檔&#x200B;*中*&#x200B;的所有路徑。在設置專案環境時，請記得這點！\
-> 此外，我們建議 *不要巢* 狀別名——也就是說，不要對同時包含在另一個別名中的路徑做別名。
+> 別名對應用程式&#x200B;*而言是*&#x200B;全域的。這表示它們會套用到&#x200B;*應用程式中使用的所有路徑*，以及載入的 SBSPRJ 專案設定檔&#x200B;*中*&#x200B;的所有路徑。在設定專案環境時，請牢記這一點！\
+> 此外，我們建議 *不要巢* 狀別名——也就是說，不要將同時包含在另一個別名中的路徑加別名。
 
 ### 烘焙師
 
 |                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>預設資源名稱</b> | 這個設定讓你可以設定預設 **的命名範本，該範本** 會用於輸出影像檔案。 烘焙視窗中可用的[別名也可以在這裡使用（例如 *$（mesh）、**$（bakername）、**$（udim）、**$（custom）*）。<br><br>*預設：$（mesh）\_$（bakername）](../../../bakers/bakers.md)* |
-| <b>預設預設</b> | 打開[烘焙視窗](../../../bakers/bakers.md)時，你可以用這個選項指向預設&#x200B;*的 JSON* 檔案，讓它&#x200B;**已經設定**&#x200B;好特定的烘焙器和設定。這個檔案設定好後，可以依照你的需求&#x200B;<br><br>*從烘焙視窗匯出 預設：無* |
-| <b>名稱過濾模式</b> | 場景物件名稱應該用來匹配低多邊形與高多邊形場景物件：<ul data-preserve-html="true"> <li data-preserve-html="true">幾何名稱：使用網格幾何物件名稱</li> <li data-preserve-html="true">父名稱（Legacy）：使用網格幾何物件的父名稱（與 Designer 14.1 及以下版本相同）</li> </ul>*預設：幾何名稱* |
-| <b>資源名稱巨集</b> | 你可以用&#x200B;*自己的字串來替代 [$（bakername）* 別名，為每個烘焙師](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/bakers-settings)設定。當  ***$（custom）*** 別名被用於輸出圖片名稱時，該別名會被與該烘焙者列表相符的字串取代。 如果列表中對應烘焙者的儲存格留空，*則該烘焙師的 $（custom）* 別名不會&#x200B;**&#x200B;被替換。範例：指派給「Curvature Map From Mesh」烘焙器的「c-mesh」值會自動將 t\_mymesh\_**$（custom）***重新命名*為 *t\_mymesh\_**&#x200B;c-mesh***，用於 Curvature From Mesh *的輸出。預設&#x200B;*<br><br>*：無* |
-| <b>子網格名稱濾波器</b> | 在烘焙者中使用&#x200B;**「按名稱**&#x200B;匹配」選項[時，若低畫質和高解析度網格的部分&#x200B;**&#x200B;**&#x200B;**&#x200B;名稱相同，則會被&#x200B;*匹配。*](../../../bakers/bakers.md)這個設定讓你可以自訂後綴，以符合你的工作流程。 網格部分匹配可以讓光線在烘焙操作中忽略不想要的幾何形狀。舉例來說：body.fbx *網格中的* body-torso &#x200B;**\_low ***物件會與* body\_high.fbx 中的 *body-torso &#x200B;**\\_high&#x200B;*** 物件相匹配，**&#x200B;前提是這些物件&#x200B;*存在於這些網格中。**預設：\_low（低多邊形網格）/ \_high（高多邊形網格）*&#x200B;同樣地，**&#x200B;**&#x200B;對於網格中包含定義&#x200B;**&#x200B;後綴&#x200B;**&#x200B;的部分，背面也可以&#x200B;*選擇性忽略*，對特定烘焙**&#x200B;者[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/bakers-settings)則包含忽略 Ignore Backface ***選項<br><br>*&#x200B;預設：\_ignorebf *<br><br>*&#x200B;注意：*忽略背面和低/高多邊形網格後綴可*任意順序*組合（例如 *body-torso\_low\_ignorebf*） |
+| <b>預設資源名稱</b> | 此設定允許您設定將用於輸出影像檔案的預設 **命名範本** 。 烘焙視窗中可用的[別名也可以在此使用（例如 *$（mesh）、**$（bakername）、**$（udim）、**$（custom）*）預設&#x200B;<br><br>*：$（mesh）\_$（bakername）](../../../bakers/bakers.md)* |
+| <b>預設預設</b> | 開啟[烘焙視窗](../../../bakers/bakers.md)時，你可以先設定&#x200B;****&#x200B;好特定的烘焙工具和設定，透過此選項指向預設&#x200B;*的 JSON* 檔案。此檔案可依照您的需求&#x200B;<br><br>*設定完成後，從烘焙視窗匯出 預設：無* |
+| <b>名稱篩選模式</b> | 場景物件名稱應用於匹配低多邊形與高多邊形場景物件：<ul data-preserve-html="true"> <li data-preserve-html="true">幾何名稱：使用網格幾何物件的名稱</li> <li data-preserve-html="true">父名稱（舊有）：使用網格幾何物件的父名稱（與 Designer 14.1 及以下版本相同）</li> </ul>*預設：幾何名稱* |
+| <b>資源名稱巨集</b> | 你可以為每個烘焙師](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)使用自己的字串[，而不是使用 *$（bakername）* 別名。當  ***$（custom）*** 別名被用於輸出影像名稱時，該別名會被列表中該 baker 的字串取代。 如果清單中對應烘焙師的儲存格留空，*則該烘焙器不會*&#x200B;替換 $（custom）*別名*。範例：指派給「Curvature Map From Mesh」烘焙工具的「c-mesh」值會自動將 t\_mymesh\_**$（custom）***重新命名*為 *t\_mymesh\_**c-mesh***，以供僅&#x200B;*<br><br>*&#x200B;從網格曲率烘焙器&#x200B;*輸出時使用預設：無* |
+| <b>子網格名稱篩選器</b> | 在烘焙工具](../../../bakers/bakers.md)中使用&#x200B;**[「依名稱**&#x200B;匹配」選項時，若網格的低畫質與高解析度版本中定義後綴&#x200B;***前**的部分名稱相同*，則該部分會&#x200B;*被*&#x200B;匹配。此設定允許您設定符合特定工作流程的自訂後綴。 網格中的部分相匹配，可以讓光線在烘焙作業中忽略不需要的幾何形狀。範例：body.fbx 網格中的 *body-torso**\\_low*** 物件，若這些物件存在&#x200B;*於這些網格中，則會與 body\_high.fbx* *中的* body-torso **\\_high***物件相匹配*。**預設：\_low（低多邊形網格）/ \_high（高多邊形網格）*同樣地，****對於網格中名稱包含該定義**後綴**的部分，也可以*選擇性忽略背面;對於包含**忽略背面的烘焙工具](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)，[也可以選擇性忽略*背面* *選項 預設：\_ignorebf *<br><br>*注意：*忽略背面與低/高多邊形網格後綴可*任意組合*（例如*身體軀幹\_low\_ignorebf*）<br><br>*** |
 
 ### 色彩管理
 
@@ -106,69 +104,67 @@ Substance 3D Designer 允許你為每個專案&#x200B;*建立偏好設定*，並
 
 >[!WARNING]
 >
-> 這些設定的變更會在重新啟動 Designer 後生效。
+> 這些設定的變更將在重新啟動 Designer 後生效。
 
 ### 一般
 
 |                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>物質範本</b> | 建立新圖時，會提示你開始使用&#x200B;**&#x200B;**&#x200B;一個模板，模板中可以預先設定&#x200B;*多種設定和內容*，例如輸出（例如 *PBR（金屬/粗糙度）*）。這個設定讓你能將 Designer 指向目錄，儲存自己的 SBS 檔案作為範本使用。當你建立新圖&#x200B;<br><br>*時，你的自訂範本會*&#x200B;被加入清單&#x200B;*。預設：無&#x200B;*<br><br>*注意：*&#x200B;我們建議以目前的範本作為配置和格式化範本 SBS 檔案的參考。範本可在 Substance 3D Designer 安裝目錄中的資源>範本資料夾&#x200B;**中找到**。 |
-| <b>3D 場景</b> | 預設情況下，Designer 在 3D 視圖中使用 **MikkT 切線空間** 。 MikkT 廣泛使用，是 Unity、Unreal Engine 4、Blender 和 xNormal 等軟體的預設配置。你可以使用&#x200B;**自己的切線空間**&#x200B;作為 3D 視圖，並在此設定中以 DLL 檔案&#x200B;*輸入的形式提供給 Designer*。標籤會自動從 DLL 檔案中偵測到，你可以編輯外掛&#x200B;<br><br>*的描述 預設：mikktspace.dll*&#x200B;必須重新計算切線影格&#x200B;<br><br>*預設：未勾選*&#x200B;法線與切線平滑角度&#x200B;<br><br>*預設值：180.0°* |
-| <b>其他</b> | 法線貼圖可透過 <b>DirectX</b> 或 <b>OpenGL</b> 格式產生或處理。 此設定會在多個地方設定此格式的值，例如[3D檢視](../../../interface/3d-view/3d-view.md)的[材質屬性](../../../interface/3d-view/material-properties/material-properties.md)和[法線](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/normal/normal.md)濾波器節點參數。<br><br>*預設：DirectX*<br><br>&#x200B;關於[法線](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/normal/normal.md)濾波器節點，你可以設定Alpha通道內容</b>參數的預設值<b>。你可以選擇在所有情況下強制 alpha 為 1，或是用輸入資訊填滿它。<br><br>*預設：強制 alpha 為 1* |
-| <b>影像格式</b> | 這讓你可以指定匯出&#x200B;*影像<br><br>*&#x200B;的&#x200B;*預設格式設定 預設：預設（BMP）/ Piz 基礎小波，未勾選，未勾選（EXR）/ 未勾選，未勾選，75（JPG）/ 最佳速度，未勾選（PNG）/ 預設（TGA）/ LZW（TIF）/ 未勾選，75（WEBP）* |
-| <b>相依路徑</b> | <p>SBS 套件通常具有 <b>依賴</b>性，即依賴 <i>外部資源</i> ，如其他 SBS 套件、位圖或向量檔案。<br>這些相依性會在相依性管理器中列出[，並以路徑</b>指向這些資源儲存與<i>參考 SBS 套件</i><b>。](../../../interface/dependency-manager/dependency-manager.md)</p><p>對於包含<i>與 SBS 套件相同路徑</i>的相依關係（即它們位於該位置的相同位置或子資料夾），參考路徑會相對於</b> SBS 套件的位置來寫<b>入。</p><p>範例：SBS 套件 <code>myproject/mypackage.sbs</code>，一張圖片 <code>myproject/myfolder/myimage.png</code> 會被參考到 <code>MyFolder/myimage.png</code> mypackage.sbs 中的 <code>路徑</code>).</p><p>對於不</i>包含與 SBS 套件相同路徑的相依<i>（即它們位於與 SBS 套件完全不同的位置），你可以選擇路徑的寫入方式。</p><p>若設定為 <b>相對路徑</b>，資源的引用方式將如上所述。</p><p>範例：針對 SBS 套件 <code>myparentfolder/myproject/mypackage.sbs</code>，一張圖片 <code>myparentfolder/myotherfolder/myimage.png</code> 會被引用到  <code>../myotherfolder/myimage.png</code> mypackage.sbs 中的 <code>路徑</code>.</p><p>若設定為 <b>絕對路徑</b>，則資源將由其完整系統路徑來參考。</p><p>範例：針對 SBS 套件 <code>myparentfolder/myproject/mypackage.sbs</code>，一張圖片 <code>myparentfolder/myotherfolder/myimage.png</code>在 mypackage.sbs 中會被引用到同一條完整路徑<code></code></p><p><i>預設：...相對路徑。</i></p><p><i>注意：</i> 在所有情況下，移動資源都會破壞 <i>依賴關係</i> ，導致 <b>圖中出現幽靈實例</b> 節點。  要<i></i>將所有相依整合到同一個專案資料夾，搭配 SBS 套件，你可以在總管[&#128279;](../../the-explorer-window/the-explorer-window.md)面板中使用<b>「帶相依的匯出功能</b>」。這實際上建立了<i></i>一個獨立的專案資料夾，且可自由移動。 |
+| <b>Substance 範本</b> | 建立新圖表時，系統會提示您開始使用&#x200B;**一個範本，該範本**&#x200B;可預先設定&#x200B;*多項設定與內容*，例如輸出（例如 *PBR（金屬/粗糙度）*）。此設定允許您將 Designer 指向可儲存自有 SBS 檔案作為範本的目錄。建立新圖表&#x200B;<br><br>*時，您的自訂範本將被*&#x200B;加入清單&#x200B;*。預設：無&#x200B;*<br><br>*注意：*&#x200B;我們建議使用目前範本作為設定與格式化範本 SBS 檔案的參考。這些範本可在 Substance 3D Designer 安裝目錄中的 resources > templates **資料夾中找到**。 |
+| <b>3D 場景</b> | 預設情況下，Designer 會在 3D 檢視中使用 **MikkT 切線空間** 。 MikkT 廣泛使用，且是 Unity、Unreal Engine 4、Blender 和 xNormal 等程式的預設配置。你可以使用&#x200B;**自己的切線空間**&#x200B;來顯示 3D 視圖，並以此設定中以 DLL 檔案&#x200B;*輸入的形式提供給設計師*。標籤會自動從 DLL 檔案中偵測，您可以編輯外掛&#x200B;<br><br>*的說明 預設：mikktspace.dll*&#x200B;永遠重新計算切線影格&#x200B;<br><br>*預設：未勾選*&#x200B;法線與切線平滑角度&#x200B;<br><br>*預設值：180.0°* |
+| <b>雜項</b> | 法線貼圖可使用 <b>DirectX</b> 或 <b>OpenGL</b> 格式來產生或處理。 此設定會在多個地方設定此格式的值，例如 [3D 檢視](../../../interface/3d-view/3d-view.md)中的[材質屬性](../../../interface/3d-view/material-properties/material-properties.md)以及 [Normal](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/normal/normal.md) filter 節點參數。<br><br>*預設值：DirectX*<br><br>&#x200B;關於 [Normal](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/normal/normal.md) 濾鏡節點，您可以設定 Alpha Channel Content</b> 參數的<b>預設值。你可以選擇在所有情況下強制將 alpha 設為 1，或是用其輸入的資訊填滿它。<br><br>*預設：強制 Alpha 為 1* |
+| <b>影像格式</b> | 這可讓您為匯&#x200B;*出影像<br><br>*&#x200B;指定預設格式設定&#x200B;*：預設（BMP）/基於 Piz 的小波，未勾選，未勾選（EXR）/未勾選，未勾選，75（JPG）/最佳速度，未勾選（PNG）/預設（TGA）/LZW（TIF）/未勾選，75（WEBP）* |
+| <b>相依路徑</b> | <p>SBS 套件通常具有 <b>依賴性</b>，也就是依賴 <i>外部資源</i> ，例如其他 SBS 套件、點陣圖或向量檔案。<br>這些相依關係列在[相依賴管理器](../../../interface/dependency-manager/dependency-manager.md)中，並以指向這些資源的路徑</b>儲存並<i>參照於 SBS 套件</i><b>中。</p><p>對於包含與 SBS 套件相同<i>路徑</i>的相依關係（即它們位於該位置相同的位置或子資料夾），參考路徑會相對於</b> SBS 套件的位置來寫<b>入。</p><p>範例：針對 SBS 套件 <code>myproject/mypackage.sbs</code>，一個 image <code>：myproject/myfolder/myimage.png</code> 將被參考至 <code>myfolder/myimage.png</code> mypackage.sbs 中的 <code>路徑</code>).</p><p>對於不</i>包含與 SBS 套件相同路徑的相依關係<i>（即它們位於與 SBS 套件完全不同的位置），您可以選擇路徑的寫入方式。</p><p>如果設定為 <b>相對路徑</b>，資源將以上述方式被引用。</p><p>範例：針對 SBS 套件 <code>myparentfolder/myproject/mypackage.sbs</code>，一張圖片 <code>myparentfolder/myotherfolder/myimage.png</code> 將被參考至  <code>../myotherfolder/myimage.png</code> mypackage.sbs 中的 <code>路徑</code>.</p><p>若設定為 <b>絕對路徑</b>，該資源將由其完整系統路徑所參考。</p><p>範例：針對 SBS 套件 <code>myparentfolder/myproject/mypackage.sbs</code>，一張圖片 <code>myparentfolder/myotherfolder/myimage.png</code>在 mypackage.sbs 中，將被參考到相同的完整路徑<code></code></p><p><i>預設值：...相對路徑。</i></p><p><i>注意：</i> 在所有情況下，移動資源都會 <i>破壞依賴關係</i> ，導致圖形中出現 <b>幽靈實例</b> 節點。  若要<i>將所有相依關係與</i> SBS 套件整合到單一專案資料夾中，您可以在總管](../../the-explorer-window/the-explorer-window.md)面板中使用<b>「以相依物件匯出...</b>」功能[。這實際上建立了一個<i></i>獨立的專案資料夾，可以自由移動。 |
 
 ### 圖書館
 
-此區塊讓您管理<b>圖書館[&#128279;](../../../interface/the-library/the-library.md)的自訂內容</b>。
+本節讓您管理&#x200B;**資料庫](../../../interface/the-library/the-library.md)的[自訂內容**。
 
-新增路徑</b>清單中列出<b>的所有資料夾內容都會包含在資料庫中。內容的任何變更都會反映在資料庫中，並會經過一段可在偏好[&#128279;](../../../interface/preferences-window/preferences-window.md)設定視窗的資料庫[&#128279;](../../../interface/preferences-window/preferences-window.md)標籤[&#128279;](../../../interface/preferences-window/preferences-window.md)中設定的刷新期。
+「新增&#x200B;**路徑」清單中列出**&#x200B;的所有資料夾內容都會包含在資料庫中。內容的任何變更都會反映在資料庫中，並會經過一段可在偏好設定](../../../interface/preferences-window/preferences-window.md)視窗的資料庫[](../../../interface/preferences-window/preferences-window.md)標籤](../../../interface/preferences-window/preferences-window.md)[中設定[的刷新期間。
 
-在清單的欄位中，你可以找到選項，讓你更細緻地控制這些資料夾內容如何加入圖書館：
+| 名稱 | 說明 |
+|:--|:--|
+| **預設**<br>*&#x200B;在資料庫中顯示圖表 預設：已勾選&#x200B;* | 將「在資料庫&#x200B;**中顯示」屬性`Yes`預設**&#x200B;為新圖形。 |
+| **預設**<br>*&#x200B;顯示文件庫中的資源 預設：已勾選&#x200B;* | **將「在資料庫**&#x200B;中的顯示」屬性預設為`Yes`新建或匯入資源。 |
+| **在 Photoshop 文件**<br>*&#x200B;中顯示圖層 預設：勾選&#x200B;* | 如果 [Photoshop 文件](../../../resources/psd-resource/psd-resource.md) 包含在資料庫中，請將其圖層列為獨立項目，除了文件本身之外。<br>這同樣適用於 [Illustrator 檔案](../../../resources/ai-artboard-resource/ai-artboard-resource.md)的畫板。 |
 
-* **啟用：** 資料夾內容會顯示在函式庫中（*預設：已*&#x200B;勾選）
-* **遞迴：** 所有子資料夾的內容也會顯示在函式庫中（*預設：已*&#x200B;勾選）
-* **排除模式：**&#x200B;名稱&#x200B;**&#x200B;與輸入正則表達式（正則表達式）相符的檔案不會&#x200B;**&#x200B;在函式庫中顯示（例如 `wip-*`）。在這裡了解更多關於正則表達式語法 [的資訊](https://doc.qt.io/qt-5/qregularexpression.html#wildcardToRegularExpression)
-* **排除副檔名：**&#x200B;包含&#x200B;**&#x200B;輸入文字字串的檔案不會&#x200B;**&#x200B;在函式庫中顯示。多條字串應該用 `;` 分號分隔。 (E.g. `jpg;png;tif;fbx`)
+在清單的各欄中，您可以找到選項，讓您更細緻地控制這些資料夾內容如何加入資料庫：
 
-若將 SBS 套件加入函式庫，**&#x200B;**&#x200B;**若其**「Visible In Library **」參數設為「是」，則可&#x200B;*將圖與資源**&#x200B;以獨立條目顯示於函式庫*&#x200B;中。\
-在建立或新增套件中的圖形或資源時，有選項可定義此參數是否預設為「是」。 **
+* **啟用：** 資料夾內容會顯示在資料庫中（*預設：已*&#x200B;勾選）
+* **遞迴：** 所有子資料夾的內容也會顯示在資料庫中（*預設：已*&#x200B;勾選）
+* **排除模式：**&#x200B;名稱與輸入正則表達式（正則表達式）相符的檔案&#x200B;**&#x200B;不會&#x200B;**&#x200B;在函式庫中顯示（例如 `wip-*`）。在此了解更多關於正則表達式語法 [的資訊](https://doc.qt.io/qt-5/qregularexpression.html#wildcardToRegularExpression)
+* **排除副檔名：**&#x200B;包含&#x200B;**&#x200B;輸入文字字串的檔案不會&#x200B;**&#x200B;在資料庫中顯示。多條字串之間應以 `;` 分號分隔。 (E.g. `jpg;png;tif;fbx`)
 
-*預設：已勾選*
-
-如果 [函式庫中包含的 Photoshop](https://www.adobe.com/tw/products/photoshop.html) 文件（\*.PSD 檔案）有多 <b>層圖層</b>，則有選項允許您在庫中將每個圖層的內容*&#x200B;作為獨立的影像條目* 顯示。
-
-*預設：已勾選*
 
 >[!NOTE]
 >
-> 雖然您的自訂資源會被加入圖書館，但由於現有圖書館分類的篩選規則，可能 *無法被看到* 。 我們建議你自行建立 *篩選器* ，並以資料夾組織，確保在專案進行時能可靠找到你的內容。\
-> 更多資訊請參閱 [文件中的「管理自訂內容與篩選器](../../the-library/managing-custom-content/managing-custom-content-and-filters.md) 」章節。
+> 雖然您的自訂資源會被加入資料庫，但由於現有資料庫類別的篩選規則，這些資源可能 *無法顯示* 。 我們建議自行建立 *篩選器* ，並整理在資料夾中，確保在專案進行時能可靠找到您的內容。\
+> 請參閱 [文件中的「管理自訂內容與篩選器](../../the-library/managing-custom-content/managing-custom-content-and-filters.md) 」章節以取得更多資訊。
 
 ### Python
 
-Substance 3D Designer 會自動載入你加入<b>網址</b>清單資料夾中的所有[插件](../../../scripting/plugin-basics/plugin-basics.md)。
+Substance 3D Designer 會自動載入你加入 URL 清單資料夾中的所有[外掛](../../../scripting/plugin-basics/plugin-basics.md)。</b> <b>
 
-*預設：無*
-
->[!WARNING]
->
-> 這些設定的變更會在重新啟動 Designer 後生效。\
-> [插件套件](../../../scripting/plugins-packages/plugins-packages.md)仍需透過[插件管理員](../../../scripting/plugin-manager/plugin-manager.md)手動&#x200B;*安裝*。
-
-### 腳本編寫
+*預設值：無*
 
 >[!WARNING]
 >
-> 此功能將在未來版本中被 *淘汰* ，取而代之的是更強大的 **Python API**。 因此，我們建議你盡快在劇本中切換。\
-> 你可以前往[我們文件腳本](../../../scripting/scripting.md)區的應用程式回[&#128279;](../../../scripting/application-callbacks/application-callbacks.md)撥頁面開始。
+> 這些設定的變更將在重新啟動 Designer 後生效。\
+> [外掛套件](../../../scripting/plugins-packages/plugins-packages.md)仍需透過[外掛管理員](../../../scripting/plugin-manager/plugin-manager.md)手動&#x200B;*安裝*。
 
-這個區塊讓你可以設定並控制 *腳本* ，當特定 *事件* 發生時會在 Designer 中執行。 當它 [與 Perforce 整合一起使用時特別有用，Perforce](https://www.perforce.com/) 可在專案設定的版本控制標籤中設定。
+### 腳本
+
+>[!WARNING]
+>
+> 此功能將在未來版本中被 *移除* ，改用更強大的 **Python API**。 因此，我們建議你盡快在腳本中完成轉換。\
+> 您可以前往[我們文件中腳本](../../../scripting/scripting.md)區段的應用程式回](../../../scripting/application-callbacks/application-callbacks.md)調頁面[開始使用。
+
+本區段允許您設定並控制&#x200B;*在 Designer 中發生特定*&#x200B;事件&#x200B;*時執行的腳本*。當與 Perforce 整合搭配使用 [時特別有用，Perforce](https://www.perforce.com/) 可在專案設定的版本控制標籤中設定。
 
 |                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>行動</b> | Designer 有預先設定&#x200B;**的回調觸發器**，會&#x200B;*用下方直譯&#x200B;**器清單中設定**&#x200B;的直譯器執行你提供的腳本*。包含的回調如下：<ul data-preserve-html="true"><li data-preserve-html="true"><strong>onBeforeFileLoaded</strong> – 在載入 SBS 套件前</em>執行腳本<em></li><li data-preserve-html="true"><strong>onAfterFileLoaded</strong> – 在載入 SBS 套件後</em>執行腳本<em></li><li data-preserve-html="true"><strong>onBeforeFileSaved</strong> – 在儲存 SBS 套件前</em>執行腳本<em></li><li data-preserve-html="true"><strong>onAfterFileSaved</strong> – 在儲存 SBS 套件後</em>執行腳本<em></li><li data-preserve-html="true"><strong>getGraphExportOptions</strong> – 當呼叫匯出輸出[&#128279;](../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)選項時執行腳本</li></ul>[安裝檔案中包含 Python](https://www.python.org/) 腳本，每個回調&#x200B;*功能都已*&#x200B;設定好並準備使用。你可以把它當作起點，根據需求添加功能。 此腳本 functions.py **&#x200B;**，位於&#x200B;**安裝檔案&#x200B;<br><br>*的 tools > scripting**資料夾中。預設：無&#x200B;*<br><br>*注意：*&#x200B;起初，為任何回調選擇腳本時，為方便起見，所有回調都會將該腳本輸入&#x200B;**。之後你可以自由設定不同的腳本來針對特定的回撥。 |
-| **解譯器** | 在此清單中，你可以提供設計者應該使用的特定&#x200B;*直譯器*&#x200B;來執行上述動作&#x200B;**清單中**&#x200B;設定的腳本。直譯器會透過&#x200B;*自訂別名*&#x200B;來識別，你可以在每個清單[&#128279;](https://www.python.org/)的文字欄位中編輯。Python 3.6 直譯器隨 Designer 的安裝檔案附贈。你可以在&#x200B;**安裝檔案&#x200B;<br><br>*的插件>pythonsdk**資料夾中找到它。預設：無* |
+| <b>行動</b> | Designer 已預先設定&#x200B;**好回呼觸發器，這些觸發器會&#x200B;*使用下方「直譯器**」清單中設定&#x200B;**的直譯器執行您提供的腳本***。包含的回訪內容如下：<ul data-preserve-html="true"><li data-preserve-html="true"><strong>onBeforeFileLoaded</strong> – 在載入 SBS 套件之前</em>執行腳本<em></li><li data-preserve-html="true"><strong>onAfterFileLoaded</strong> – 在載入 SBS 套件後</em>執行腳本<em></li><li data-preserve-html="true"><strong>onBeforeFileSaved</strong> – 在 SBS 套件儲存前</em>執行腳本<em></li><li data-preserve-html="true"><strong>onAfterFileSaved</strong> – 在儲存 SBS 套件後</em>執行腳本<em></li><li data-preserve-html="true"><strong>getGraphExportOptions</strong> – 當呼叫匯出輸出](../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)選項時[執行腳本</li></ul>安裝檔案中包含一個 [Python](https://www.python.org/) 腳本，每個回調 *觸發的函式都已* 設定好並準備好使用。 你可以把它當作起點，根據自己的需求新增功能。 此腳本 functions.py **位於安裝檔案&#x200B;<br><br>*的 tools > scripting**資料夾中。預設：無&#x200B;*<br><br>*注意：*&#x200B;起初，為任一回調選擇腳本時，為方便起見，所有回調都會輸入該腳本&#x200B;**。****&#x200B;之後你可以自由設定不同的腳本來針對特定的回呼。 |
+| **口譯員** | 在此清單中，您可以提供設計者應使用的特定&#x200B;*直譯器*，以執行上述動作清單中設定&#x200B;****&#x200B;的腳本。直譯器會透過 *自訂別名* 來識別，您可以在清單中每個項目的文字欄位中編輯。Designer 的安裝檔案中會附帶一個 [Python](https://www.python.org/) 3.6 直譯器。 你可以在&#x200B;**安裝檔案&#x200B;<br><br>*的 plugins > pythonsdk**資料夾中找到它 預設：無* |
 
 ### 版本控制
 
@@ -178,31 +174,31 @@ Substance 3D Designer 會自動載入你加入<b>網址</b>清單資料夾中的
 
 請參閱 [版本控制](../../../interface/preferences-window/version-control/version-control.md) 頁面。
 
-**你應該怎麼使用它？**
+**你應該如何使用這個？**
 
-你應該在 Designer 的專案檔案（\*.sbsprj）中設定所有專案*&#x200B;專屬* 的偏好設定。 這些偏好包括：
+您應該在 Designer 的專案檔案（\*.sbsprj）中設定所有專案*&#x200B;專屬* 偏好設定。 這些偏好包括：
 
-* 切線空間插件
+* 切線空間外掛
 * 圖書館
 * 別名
 * 3D 檢視設定
 * 烘焙設定
 * [版本控制設定](../../../interface/preferences-window/version-control/version-control.md)
 
-所有路徑相對於&#x200B;*專案檔案（.spsprj）都儲存*。所以你可以在 Perforce 裡和你的專案檔案在同一位置設置 **一個函式庫** 資料夾，並有以下子資料夾樹狀結構：
+所有路徑都是相對於&#x200B;*專案檔案（.spsprj）儲存*&#x200B;的。因此，您可以在 Perforce 中與專案檔案相同位置設置 **一個文件庫** 資料夾，並搭配以下子資料夾樹：
 
 * 地圖/
 * 網格/
 * SBS/
 * SBSAR/
-* 附註說明
+* PSD/
 * 3Dview/
 * ...
 
-在與專案檔案同一層級，你也可以儲存切線空間插件或預設著色器。
+在與專案檔案相同的層級，你也可以儲存切線空間外掛或預設著色器。
 
-設定檔（\*.sbscfg）應該放在 Perforce 工作區裡，與專案檔案並列。
+設定檔（\*.sbscfg）應放置在 Perforce 工作區中，與專案檔案並列。
 
 >[!NOTE]
 >
-> 如需更多關於如何在生產流程&#x200B;**中設置及整合 Substance 3D Designer**&#x200B;的資訊，我們&#x200B;*強烈建議*&#x200B;參考[文件中的管線與專案設定](../../../pipeline-and-project-con/pipeline-and-project-configuration.md)章節。
+> 如需更多關於如何在生產管線&#x200B;**中設定及整合 Substance 3D Designer**&#x200B;的資訊，我們&#x200B;*強烈建議*&#x200B;參考[文件中的「管線與專案設定](../../../pipeline-and-project-con/pipeline-and-project-configuration.md)」章節。

@@ -1,45 +1,43 @@
 ---
 title: 有帽錐體
-description: Designer > Substance 合成圖 > Nodes >參考 Node 函式庫 > SDF 函式 > Primitive > Capped 錐體
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+description: Designer > Substance compositing graphs > Nodes 參考 Substance compositing graphs >Node library > SDF 函式 > Primitive > Capped Cone
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 0%
+source-wordcount: '145'
+ht-degree: 2%
 ---
 
 # 有帽錐體
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
-![有帽錐圖示 有帽錐體](./3d-sdf-capped-cone.png "")
+![有帽錐圖示](./3d-sdf-capped-cone.png "有帽錐")
 
-<b>收錄於：</b> SDF 函數>原始
+**收錄於：** SDF 函數>原始
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 說明
 
-一個針對可調整底半徑與頂部半徑的封頂錐形的SDF函數。
+SDF 功能用於可調整底座與頂部半徑的封頂錐形。
 
 </td>
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](../../working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 輸入
 
-|  |  |
+| 名稱 | 說明 |
 | :--- | :--- |
-| <b>半徑底線</b> *浮標* | 蓋錐底半徑。<br><br><i>預設值：0.5</i> |
-| <b>半徑頂部</b> *浮標* | 蓋錐頂頂部的半徑。<br><br><i>預設值：0.2</i> |
-| <b>高度</b> *浮標* | 蓋錐從底部起的 Z 上高度。<br><br><i>預設值：1</i> |
-| <b>中間位置</b> *Float3* | 頂錐體樞軸的世界空間位置。<br><br><i>預設值：（0， 0， 0）</i> |
-| <b>P</b> *Float3* | 轉型後的世界空間位置。 利用此輸入，透過 <b>Offset P</b> 和 <b>Rotate P</b> 節點套用額外的變換。<br><br><i>預設：未變換的世界空間位置。</i> |
+| **半徑基底***浮點* | 被封頂錐體底面的半徑。<br><br><i>預設值：0.5</i> |
+| **半徑頂***浮點* | 被封頂錐體頂部的半徑。<br><br><i>預設值：0.2</i> |
+| **高度***浮點* | 封頂錐體從底部起的 Z-up 高度。<br><br><i>預設值：1</i> |
+| **中心位置** *Float3* | 封頂圓錐軸點的世界空間位置。<br><br><i>預設值：（0， 0， 0）</i> |
+| **P** *Float3* | 轉換後的世界空間位置。 使用此輸入可使用偏 <b>移 P</b> 與 <b>旋轉 P</b> 節點套用額外變換。<br><br><i>預設值：未轉換的世界空間位置。</i> |

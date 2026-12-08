@@ -1,30 +1,30 @@
 ---
-title: 集合金屬性
+title: 設定金屬性
 description: 設定SDF場景素材的金屬感。
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 1%
+source-wordcount: '86'
+ht-degree: 3%
 ---
 
-# 集合金屬性
+# 設定金屬性
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![設定金屬度圖示](set-metalness.png "設定金屬度")
 
-<b>收錄於：</b> 材料>三維函數
+**收錄於：** 材料> 3D 函數
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 說明
 
 設定SDF場景素材的金屬感。
 
-接著，這個值可以在 Shape splatter v2[&#128279;](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 SDF 金屬度&#x200B;*輸出中，取得所有被濺射的 SDF 形狀*。
+接著，即可對 Shape splatter v2](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 的 *SDF 金屬性*&#x200B;輸出[中所有濺出的 SDF 形狀取得此值。
 
 </td>
 </tr>
@@ -32,18 +32,11 @@ ht-degree: 1%
 
 >[!INFO]
 > 
-> 欲了解更多涉及 SDF 函數的概念與工作流程，請前往專門頁面： [使用 SDF 函數](../../working-with-sdf-functions.md)
+> 欲進一步了解與 SDF 函數相關的概念與工作流程，請前往專頁： [使用 SDF 函數](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 輸入
 
-|                          |                             |
+| 名稱 | 說明 |
 |--------------------------|-----------------------------|
-| <b>SDF場景</b> *浮標* | 輸入SDF場景。 |
-| <b>金屬性</b> *浮標* | 金屬度數值要設定。 |
-
-
-
-
-
-
-
+| **SDF 場景***漂浮* | 輸入SDF場景。 |
+| **金屬性***浮球* | 要設定的金屬度值。 |

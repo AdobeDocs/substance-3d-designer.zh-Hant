@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes.html"
 breadcrumb-title: ""
 description: 在 Substance 3D Designer 中存取原子節點，進行基本操作，包括輸入、輸出、混合與色彩調整。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 原子節點
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 1%
@@ -57,7 +56,7 @@ ht-degree: 1%
 
 [![原子節點：方向模糊](atomic-nodes.resources/comp_dirmotionblur.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
-[方向模糊](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
+[方向模糊](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)[](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
 </td>
 </tr>
@@ -279,7 +278,7 @@ ht-degree: 1%
 
 ### 圖書館
 
-函式庫[&#128279;](../../../interface/the-library/the-library.md)中的「原子節點」類別涵蓋所有原子節點。它們可以拖放到實體圖中。
+函式庫](../../../interface/the-library/the-library.md)中的[「原子節點」類別涵蓋所有原子節點。它們可以拖放到實體圖中。
 
 ### 鍵盤快速鍵
 

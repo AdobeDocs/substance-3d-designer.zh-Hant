@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: 使用「方向模糊」節點在特定方向套用模糊效果，以創造動態模糊與條紋效果。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 方向模糊
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 1%
@@ -46,7 +45,7 @@ ht-degree: 1%
 </tr>
 </table>
 
-與「模糊」類似，它同樣是較快且品質較低的操作。 Anisotropic Blur[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了一個更長且品質更高的替代方案，但需在性能上做出取捨
+與「模糊」類似，它同樣是較快且品質較低的操作。 Anisotropic Blur](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/blurs/anisotropic-blur/anisotropic-blur.md) 提供了一個[更長且品質更高的替代方案，但需在性能上做出取捨
 
 
 ## 方向性與各向異性模糊
@@ -84,7 +83,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* [&#128279;](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要處理的影像。 |
+| <b>輸入</b> *灰階/色彩 PRIMARY（原色）* [](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要處理的影像。 |
 
 
 ## 範例

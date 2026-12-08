@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 了解如何使用路徑與樣條工具，在您的圖表中創造程序性圖案與有機形狀。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 使用路徑樣條工具
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 節點輸出
 
@@ -43,7 +42,7 @@ ht-degree: 0%
 例如，右邊的圖片代表由 [路徑多邊形](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 節點輸出的影像。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![路徑多邊形輸出](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "路徑多邊形輸出")
 
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D 視圖互動
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 例如，樣 [條曲線生成節點如樣條（立方曲線）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) 或 [樣條曲線（多方二次曲線）可讓您](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) 移動樣條曲線的控制點。 對於路徑， [選取路徑時「路徑上的](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) 四邊形變形」也有類似的控制。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![2D 視圖](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "中的樣條曲線三方曲線 2D 視圖中的樣條曲線")
 
@@ -80,7 +79,7 @@ ht-degree: 0%
 
 1. 這套工具組大量運用 <b>Substance Engine</b> 的功能，在 GPU 上執行速度大幅提升。 因此，請使用系統的 GPU 版本引擎： <b>Direct3D</b> （Windows）或 <b>OpenGL</b> （macOS）。\
    你可以按 <b>F9</b> 鍵切換引擎，或是進入 <b>主選單列>切換引擎</b> 的工具。
-2. 接著，我們強烈建議在<b>偏好設定[&#128279;](../../../interface/preferences-window/preferences-window.md)的圖表</b>區段關閉<b>情境編輯</b>（請在主選單列><b>「編輯偏好設定」</b>以進入此視窗）。\
+2. 接著，我們強烈建議在<b>偏好設定](../../../interface/preferences-window/preferences-window.md)的[圖表</b>區段關閉<b>情境編輯</b>（請在主選單列><b>「編輯偏好設定」</b>以進入此視窗）。\
    情境內編輯讓你能在主機圖的情境中開啟實例節點，這固然非常方便，但副作用是工具組影像快取所需的運算量呈指數增加。
 
 當您將這兩種設定中的任何一項調整為建議狀態時，應該會注意到顯著的效能提升。
@@ -94,7 +93,7 @@ ht-degree: 0%
 [路徑多邊形](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)會產生一條形狀為指定半徑與邊數的多邊形路徑。
 
 或者，也可以使用 [「遮罩到路徑](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 」節點從灰階影像中擷取路徑。\
-這是目前唯一能產生複雜形狀的方法，並且讓你能利用整個 Substance 圖形節點[&#128279;](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)的函式庫，產生最終會轉換成路徑的形狀。
+這是目前唯一能產生複雜形狀的方法，並且讓你能利用整個 Substance 圖形節點](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)的函式庫[，產生最終會轉換成路徑的形狀。
 
 ![路徑生成節點](working-with-path-and-spline-tools.resources/paths_generation.png "路徑生成節點"){align="center" width="80%" zoomable="yes"}
 
@@ -108,17 +107,17 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### 路徑預覽節點
 
 預覽 Paths 節點的結果是透過專用 [的 Paths 預覽](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) 節點完成的。\
-此節點沒有輸出。 在節點上按兩下 LMB，即可在 2D 檢視[&#128279;](../../../interface/2d-view/2d-view.md)中顯示預覽。
+此節點沒有輸出。 在節點上按兩下 LMB，即可在 2D 檢視](../../../interface/2d-view/2d-view.md)中顯示預覽[。
 
 獨立路徑在預覽中會有獨特的顏色，方便辨識每條路徑。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![路徑預覽節點](working-with-path-and-spline-tools.resources/paths_preview_node.png "路徑預覽節點")
 
@@ -141,7 +140,7 @@ ht-degree: 0%
 ### 路徑格式規範
 
 需要 Paths 預覽節點，因為 Paths 節點會輸出以彩色影像編碼的路徑資料。\
-此編碼遵循路徑格式規範[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)頁面中所述的規範。
+此編碼遵循路徑格式規範](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)頁面中所述[的規範。
 
 您可以使用此規範製作自己的節點，並充分利用 [Paths 頂點處理器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) 節點。
 
@@ -151,7 +150,7 @@ ht-degree: 0%
 
 ### 產生樣條曲線
 
-樣條可透過 Spline Circle[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-circle/spline-circle.md)、Spline（立方[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)）或 [Spline（多方二次](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)）等節點來生成。這些節點讓你能根據節點的不同控制方式，繪製任意軌跡的樣條曲線。
+樣條可透過 Spline Circle](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-circle/spline-circle.md)、Spline（立方](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)）或 [Spline（多方二次](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)）等節點[來[生成。這些節點讓你能根據節點的不同控制方式，繪製任意軌跡的樣條曲線。
 
 或者，也可以使用 [「路徑到樣條](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) 」節點從路徑中擷取樣條曲線。\
 請記住，樣條曲線是曲線，因此無法保留路徑的銳利度。 在將路徑轉換為樣條曲線時，請預期形狀會有些平滑。
@@ -182,7 +181,7 @@ ht-degree: 0%
 
 因此，考慮你將樣條線附加在一起的順序非常重要。
 
-這會影響需要將樣條線合併的節點，例如 [&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)Spline Bridge （List）、[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)Spline Bridge Mapper 和 [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)。
+這會影響需要將樣條線合併的節點，例如 [Spline Bridge （List）、[](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) 和 [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)。
 
 ![附加連結建立模式的樣條 以連結建立模式](working-with-path-and-spline-tools.resources/splines_link_modes.gif "附加樣條"){align="center" width="80%" zoomable="yes"}
 
@@ -246,6 +245,6 @@ ht-degree: 0%
 
 使用樣條曲線產生圖形主要有三種方式：
 
-* 使用[樣條](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-render/spline-render.md) [渲染或樣條填充](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-fill/spline-fill.md)節點，使用其形狀與屬性來渲染樣條曲線;
+* 使用[樣條](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-render/spline-render.md)[渲染或樣條填充](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-fill/spline-fill.md)節點，使用其形狀與屬性來渲染樣條曲線;
 * 沿樣條曲線進行影像繪圖，搭配像樣條曲線映射器、[樣條橋映射器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)及[樣條流映射器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-flow-mapper/spline-flow-mapper.md)等映射節點[;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-mapper-grayscale/spline-mapper-grayscale.md)
 * 使用散 [佈在樣條](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md) 線上的散佈節點沿樣條線進行散佈圖案。

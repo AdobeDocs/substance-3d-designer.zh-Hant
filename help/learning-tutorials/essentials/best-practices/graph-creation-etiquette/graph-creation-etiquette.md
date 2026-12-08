@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/best-practices/graph-creation-etiquette.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/best-practices/graph-creation-etiquette.html"
 breadcrumb-title: ""
 description: 學習建立 Substance 圖表的最佳實務與禮儀，以確保工作流程乾淨、易於維護且高效。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 圖建立禮儀
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1162'
 ht-degree: 0%
@@ -27,7 +26,7 @@ ht-degree: 0%
 
 #### 圖表項目
 
-圖表項目是可放置在圖表檢視[&#128279;](../../../../interface/the-graph-view/the-graph-view.md)中節點旁及周圍的輔助物件。在這三者中，Frame 提供最快且最大的好處，而 Comment 和 Navigation Pin 則更適合特定情境。
+圖表項目是可放置在圖表檢視](../../../../interface/the-graph-view/the-graph-view.md)中節點[旁及周圍的輔助物件。在這三者中，Frame 提供最快且最大的好處，而 Comment 和 Navigation Pin 則更適合特定情境。
 
 #### 框架
 
@@ -106,7 +105,7 @@ ht-degree: 0%
 
 ### 解析度控制
 
-控制 Substance 圖[&#128279;](../../../../compositing-graphs/substance-compositing-graphs.md)的解析度可能令人困惑，因此必須謹慎處理才能正確執行。犯錯可能導致嚴重影響效能，或產生品質低劣、無法使用的結果。
+控制 Substance 圖](../../../../compositing-graphs/substance-compositing-graphs.md)的[解析度可能令人困惑，因此必須謹慎處理才能正確執行。犯錯可能導致嚴重影響效能，或產生品質低劣、無法使用的結果。
 
 [要完全理解這個主題，請務必了解絕對輸出大小與相對輸出大小。](../../../../compositing-graphs/output-size/output-size.md)
 

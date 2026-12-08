@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
 breadcrumb-title: ""
 description: ""
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 輸出
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '793'
 ht-degree: 0%
@@ -60,15 +59,15 @@ ht-degree: 0%
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <b>識別碼</b> *String* | 輸出的唯一識別碼。 此屬性不能留空，且不得包含特殊字元或空格。   識別碼用於節點標籤，且「Label」屬性留空。 它也可能用來命名 [匯出的材質](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)。 |
 | <b>描述</b> *String* | 作為輸出工具提示的可選說明是 Substance 圖表。 |
-| <b>標籤</b> *String* | 此標籤用於輸出節點，以及代表此圖的實例節點[&#128279;](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中對應的連接器。標籤可能包含空格和特殊字元。 |
-| <b>使用者資料</b> *String* | 可用於特定篩選操作的選用元資料。 [Substance 3D Painter](https://www.adobe.com/tw/products/substance3d/apps/painter.html) 利用這些資料來 [驅動部分功能](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/content/creating-custom-effects/user-data)。 |
+| <b>標籤</b> *String* | 此標籤用於輸出節點，以及代表此圖的實例節點](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中對應的連接器[。標籤可能包含空格和特殊字元。 |
+| <b>使用者資料</b> *String* | 可用於特定篩選操作的選用元資料。 [Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) 利用這些資料來 [驅動部分功能](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/user-data)。 |
 | <b>團體</b> *String* | 用於將輸出群組在一起的屬性，適用於 Designer [的連結建立模式](../../../../interface/the-graph-view/link-creation-modes/link-creation-modes.md)。   具有相同「群組」屬性的輸出在「Compact Material」連結建立模式中會以單一連線呈現。 |
 
 ## 整合屬性
 
-這些屬性是供整合/外掛使用，這些外掛會消耗已發佈的 SBSAR 檔案[&#128279;](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中的圖表。
+這些屬性是供整合/外掛使用，這些外掛會消耗已發佈的 SBSAR 檔案](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中的[圖表。
 
-因此，它們對點陣圖匯出[&#128279;](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)的格式沒有影響。此外，Designer 中僅 <b>使用 Usage</b> 屬性，詳情請見下方。
+因此，它們對點陣圖匯出](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)的格式[沒有影響。此外，Designer 中僅 <b>使用 Usage</b> 屬性，詳情請見下方。
 
 +++ 使用情況
 
@@ -84,9 +83,9 @@ ht-degree: 0%
 
 由於圖形輸出通常是特定材質通道的最終結果，因此可以自動將輸出傳送到用於 3D 視圖的著色器中對應的取樣器。
 
-事實上，若 <b>輸出的 Usage</b> 屬性 *與 3D 檢視中的取樣器使用情況* 相符，將會連接到該取樣器。 例如，具有 `basecolor` 使用量的輸出會連接到 `basecolor` 3D 檢視著色器的取樣器。 （了解更多： [&#x200B; 以 3D 視圖](../../../../interface/3d-view/3d-view.md#view-data-in-3d-view)檢視資料）
+事實上，若 <b>輸出的 Usage</b> 屬性 *與 3D 檢視中的取樣器使用情況* 相符，將會連接到該取樣器。 例如，具有 `basecolor` 使用量的輸出會連接到 `basecolor` 3D 檢視著色器的取樣器。 （了解更多： [ 以 3D 視圖](../../../../interface/3d-view/3d-view.md#view-data-in-3d-view)檢視資料）
 
-在圖表檢視[&#128279;](../../../../interface/the-graph-view/the-graph-view.md)中的空白區域點選右鍵，並在情境選單中選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以將所有輸出連接到具有&#x200B;*相同使用*&#x200B;情況的 3D 檢視取樣器。
+在圖表檢視](../../../../interface/the-graph-view/the-graph-view.md)中的[空白區域點選右鍵，並在情境選單中選擇「<b>在 3D 檢視</b>中檢視輸出」選項，以將所有輸出連接到具有&#x200B;*相同使用*&#x200B;情況的 3D 檢視取樣器。
 
 >[!IMPORTANT]
 >
@@ -98,7 +97,7 @@ ht-degree: 0%
 
 * 代表該圖形的任一個實例節點的縮圖
 * 在 2D 檢視中檢視這些實例節點
-* 該圖的縮圖在圖書館中（點此[&#128279;](../../../../interface/preferences-window/project-settings/project-settings.md)了解如何新增自己的資源）
+* 該圖的縮圖在圖書館中（點此](../../../../interface/preferences-window/project-settings/project-settings.md)了解如何新增自己的資源[）
 
 此功能允許您將圖形輸出以任意順序排列，與圖形作為節點的視覺化方式無關。
 

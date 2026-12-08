@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: 使用 FX-Map 節點將函數圖套用到貼圖上，以建立程序化的圖案與效果。
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '331'
+source-wordcount: '341'
 ht-degree: 0%
 ---
 
@@ -51,7 +50,7 @@ FX-Map 可以一再複製並細分影像或圖案的輸入，並透過參數與�
 
 >[!TIP]
 >
-> 請參考專門的指南[&#128279;](../../../../function-graphs/fxmaps/fxmaps.md)，進一步了解 FX-Map 的流程。
+> 請參考專門的指南](../../../../function-graphs/fxmaps/fxmaps.md)，[進一步了解 FX-Map 的流程。
 
 >[!IMPORTANT]
 >
@@ -84,7 +83,12 @@ FX-Map 可以一再複製並細分影像或圖案的輸入，並透過參數與�
 
 ## 範例
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
+
+## 範例專案
+
+<table style="border: 0">{{sample-fx-maps-grid}}{{sample-fx-maps-noise}}
+</table>
 
 ## 範例專案
 

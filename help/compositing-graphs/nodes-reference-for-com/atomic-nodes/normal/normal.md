@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/normal.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/normal.html"
 breadcrumb-title: ""
 description: 使用法線節點處理與操作法線貼圖貼圖，以控制表面細節與光照。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 正常
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '220'
 ht-degree: 1%
@@ -46,7 +45,7 @@ ht-degree: 1%
 </tr>
 </table>
 
-這是一個非常有用的節點，經常用於將高度貼圖輸入轉換為即時準備材料的法線貼圖。 在正常索貝[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-sobel/normal-sobel.md)爾單位和身高到正常世界單位中，還有其他替代方案。
+這是一個非常有用的節點，經常用於將高度貼圖輸入轉換為即時準備材料的法線貼圖。 在正常索貝](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-sobel/normal-sobel.md)爾單位和身高到正常世界單位中，還有其他替代方案[。
 
 
 

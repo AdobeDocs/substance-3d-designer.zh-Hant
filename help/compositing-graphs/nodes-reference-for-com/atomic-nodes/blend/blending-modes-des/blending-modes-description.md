@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D Designer 中可用的混合模式，用來將材質與不同合成效果結合。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 混合模式
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 0%
@@ -99,7 +98,7 @@ ht-degree: 0%
 
 *疊加*&#x200B;混合模式結合了「Multiply」與「Screen Blending」兩種模式：
 
-* &#x200B;
+* 
   * 如果下層像素的值低於 0.5，則 *會套用 Multiply* 類型的混合
   * 如果下層圖層像素的值高於 0.5，則 *會套用螢幕* 類型混合
 

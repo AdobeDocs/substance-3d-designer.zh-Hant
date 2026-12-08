@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/working-with-3d-scenes/extracting-materials-values-and-textures.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes/extracting-materials-values-and-textures.html"
 breadcrumb-title: ""
 description: 從 3D 場景擷取材質屬性，用於 Substance 圖表中的材質建立工作流程。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 擷取材質、數值與紋理
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '853'
 ht-degree: 0%
@@ -30,7 +29,7 @@ ht-degree: 0%
 * 在所選位置建立以材料命名的物質圖。
 * 每個材質使用的材質都會建立一個 [點陣圖資源](../../../../resources/bitmap-resource/bitmap-resource.md) ，並放置在以材質命名的資料夾中，位於「資源」資料夾下方。
 * 在圖表中， [為每個位圖資源建立點陣](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 圖節點，並自動連接到 [材料屬性後使用貼圖設定的輸出](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 節點。
-* 如果同一材質的每個通道都用來驅動不同的材質屬性（稱為[通道封裝](../../../essentials/glossary/glossary.md#c) [），系統會自動加入灰階轉換](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)節點以選擇適當的通道。
+* 如果同一材質的每個通道都用來驅動不同的材質屬性（稱為[通道封裝](../../../essentials/glossary/glossary.md#c)[），系統會自動加入灰階轉換](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)節點以選擇適當的通道。
 * 圖表會自動與材質連結，其外觀在你對圖表進行編輯之前不會改變。
 
 <table>

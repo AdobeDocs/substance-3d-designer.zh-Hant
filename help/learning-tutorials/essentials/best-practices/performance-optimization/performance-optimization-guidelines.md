@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/best-practices/performance-optimization-guidelines.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/best-practices/performance-optimization-guidelines.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D Designer 的效能優化指南，以提升圖形效能並縮短處理時間。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 效能優化指引
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1055'
 ht-degree: 0%
@@ -59,7 +58,7 @@ ht-degree: 0%
 
 過高的數值會嚴重影響效能，因此請考慮材料可能如何使用，以及是否能減少所需資料量。
 
-我們建議您進一步[了解 Substance 圖表](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中的節點解析度（輸出大小）[&#128279;](../../../../compositing-graphs/output-size/output-size.md)與繼承。
+我們建議您進一步[了解 Substance 圖表](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中的節點解析度（輸出大小）](../../../../compositing-graphs/output-size/output-size.md)與[繼承。
 
 +++ 
 
@@ -113,7 +112,7 @@ Substance 引擎的 CPU 版本（SSE2） *實際上並不* 支援 16 位元色�
 
 +++ 在某些情況下，使用大量影像取樣功能時要特別小心
 
-功能皆在 CPU 引擎上執行，像素處理器[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)除外[。如果你在 Value Processors](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) 或 [FX-Maps](../../../../function-graphs/fxmaps/fxmaps.md) 裡做大量影像取樣（改變$pos座標），就會在 VRAM 和 CPU 記憶體之間頻繁切換，導致效能延遲。
+功能皆在 CPU 引擎上執行，像素處理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)除外[。如果你在 Value Processors](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) 或 [FX-Maps](../../../../function-graphs/fxmaps/fxmaps.md) 裡做大量影像取樣（改變$pos座標），[就會在 VRAM 和 CPU 記憶體之間頻繁切換，導致效能延遲。
 
 +++ 
 
@@ -145,15 +144,15 @@ Substance 引擎的 CPU 版本（SSE2） *實際上並不* 支援 16 位元色�
 
 ### 嵌入點陣圖的尺寸優化
 
-[位圖](../../../../resources/bitmap-resource/bitmap-resource.md) [的輸出大小](../../../../compositing-graphs/output-size/output-size.md) [預設設為「絕對」。](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)這表示如果點陣圖透過節點鏈連接到輸出，最終輸出就會被強制為嵌入位圖的大小。\
-你在位圖後面插入的節點，其輸出大小會設定為[「相對於輸入」。](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)這表示節點也會固有位圖大小，並將這個大小沿節點鏈傳遞至輸出端。 要修正這個問題，你需要把位圖後面的節點設定為「相對於父[&#128279;](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)大小」。
+[位圖](../../../../resources/bitmap-resource/bitmap-resource.md)[的輸出大小](../../../../compositing-graphs/output-size/output-size.md)[預設設為「絕對」。](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)這表示如果點陣圖透過節點鏈連接到輸出，最終輸出就會被強制為嵌入位圖的大小。\
+你在位圖後面插入的節點，其輸出大小會設定為[「相對於輸入」。](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)這表示節點也會固有位圖大小，並將這個大小沿節點鏈傳遞至輸出端。 要修正這個問題，你需要把位圖後面的節點設定為「相對於父](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)大小[」。
 
 如果圖表設定為動態解析度，您可以將嵌入點陣圖的輸出大小改為相對於父尺寸。\
 這樣位圖大小會根據父圖改變，避免圖形處理比所需解析度更高的位圖。
 
 >[!WARNING]
 >
-> 將點陣[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)圖節點設[&#128279;](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)為「相對於父節點」並將[圖表發佈](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)到Substance 3D資產（SBSAR），將儲存點陣圖的解析度&#x200B;**為256x256**，而非原始大小。建議改為將位圖節點[輸出大小](../../../../compositing-graphs/output-size/output-size.md)的繼承方法維持為「絕對」，並在位圖節點後方使用[設定為「相對於父」的轉換二維](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)節點......
+> 將點陣](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)圖節點設[為「相對於父節點」並將[圖表發佈](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)到Substance 3D資產（SBSAR），將儲存點陣圖的解析度&#x200B;**為256x256**，而非原始大小。建議改為將位圖節點[輸出大小](../../../../compositing-graphs/output-size/output-size.md)的繼承方法](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)維持[為「絕對」，並在位圖節點後方使用[設定為「相對於父」的轉換二維](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)節點......
 
 ![嵌入式點陣圖優化 1](performance-optimization-guidelines.resources/input-1.jpg "嵌入式點陣圖優化 1")
 

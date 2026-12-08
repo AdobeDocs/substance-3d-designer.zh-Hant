@@ -1,8 +1,7 @@
 ---
 title: 所有取樣
 description: 尋找 Substance 3D Designer 團隊製作的所有範例專案與圖表，包括教學中使用的範例檔案。
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 0%

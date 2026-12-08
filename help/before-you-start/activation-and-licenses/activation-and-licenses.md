@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/getting-started/activation-and-licenses.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/activation-and-licenses.html"
 breadcrumb-title: ""
 description: 了解如何啟用 Substance 3D Designer 並管理授權，以便存取所有功能與能力。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 啟用與授權
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 0%
@@ -23,7 +22,7 @@ ht-degree: 0%
 
 | 版本 | 啟動流程 |
 |:-----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Creative Cloud 桌面版（CCD） | 從 CCD 應用程式安裝產品，然後啟動它。 如果您遇到授權問題，請前往以下頁面： [應用程式因訂閱錯誤](https://helpx.adobe.com/tw/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) 無法啟動/ [帳戶、方案與帳單說明](https://helpx.adobe.com/tw/account/individual.html) |
+| Creative Cloud 桌面版（CCD） | 從 CCD 應用程式安裝產品，然後啟動它。 如果您遇到授權問題，請前往以下頁面： [應用程式因訂閱錯誤](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) 無法啟動/ [帳戶、方案與帳單說明](https://helpx.adobe.com/account/individual.html) |
 | 蒸汽 | 直接從您的 Steam 資料庫啟動產品。 |
 | Substance（獨立作品） | 請參閱下方說明的啟用流程。 |
 
@@ -35,8 +34,8 @@ ht-degree: 0%
 
 共有三種選擇：
 
-* <b>評估此產品</b>：舊版試用版已不再提供。 相反地，你可以在這裡或透過 Creative Cloud 桌面版，為每款 Substance 3D 應用程式[&#128279;](https://www.adobe.com/creativecloud/3d-augmented-reality.html)開始 30 天試用。每個試用都獨立於其他 Substance 3D 應用程式，因此你可以一次試一個，也可以同時全部試。
-* <b>使用授權檔案</b>啟用：使用2022年9月30日前從Substance 3D網站[&#128279;](https://store.substance3d.com/user)帳戶頁面下載的授權檔案（<b>\*.key</b>）啟用產品。
+* <b>評估此產品</b>：舊版試用版已不再提供。 相反地，你可以在這裡或透過 Creative Cloud 桌面版，為每款 Substance 3D 應用程式[](https://www.adobe.com/creativecloud/3d-augmented-reality.html)開始 30 天試用。每個試用都獨立於其他 Substance 3D 應用程式，因此你可以一次試一個，也可以同時全部試。
+* <b>使用授權檔案</b>啟用：使用2022年9月30日前從Substance 3D網站](https://store.substance3d.com/user)帳戶頁面[下載的授權檔案（<b>\*.key</b>）啟用產品。
 * <b>使用您的帳戶</b>啟用：舊有物質帳戶將不再可用於啟用。
 
 >[!IMPORTANT]
@@ -106,4 +105,4 @@ ht-degree: 0%
 
 ### 環境變數
 
-您可以使用環境變數[&#128279;](../../pipeline-and-project-con/environment-variables/environment-variables.md)覆寫 Designer 對檔案`license.key`所檢查的位置。
+您可以使用環境變數](../../pipeline-and-project-con/environment-variables/environment-variables.md)覆寫 Designer 對檔案`license.key`[所檢查的位置。

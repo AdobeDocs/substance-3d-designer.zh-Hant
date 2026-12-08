@@ -1,8 +1,7 @@
 ---
 title: 基本知識
 description: 設計>學習中心>必備知識
-hold: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -42,7 +41,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/tw/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 指南](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 深入了解物理基礎渲染（PBR）及其原理在撰寫素材時的應用。
 

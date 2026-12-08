@@ -1,8 +1,7 @@
 ---
 title: 開始
 description: 透過我們專屬的一系列教學，了解如何開始使用 Substance 3D Designer，並建立你的第一個 Substance 圖表。
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '66'
 ht-degree: 0%
