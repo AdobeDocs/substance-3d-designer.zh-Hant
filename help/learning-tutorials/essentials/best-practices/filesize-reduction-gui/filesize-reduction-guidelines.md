@@ -20,7 +20,7 @@ ht-degree: 0%
 
 在某些情況下，Substance 3D 資產（SBSAR）[&#128279;](../../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)的總檔案大小可能是一個重要因素。本頁涵蓋幾個在嘗試減小檔案大小時需注意的重要領域與設定。
 
-檔案大小主要由 [嵌入的點陣圖決定。](../../../../resources/bitmap-resource/bitmap-resource.md) 這些檔案會連結、嵌入或烘焙，並作為資源加入  [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) 檔案（SBS）。 只有在圖形中使用，也就是直接或透過節點鏈連接到輸出的點陣圖，才會發佈在 Substance 3D 資產中。 在 Substance 3D 檔案中，點陣圖對檔案大小沒有影響，因為所有點陣圖資源仍儲存在檔案外部。
+檔案大小主要由 [嵌入的點陣圖決定。](../../../../resources/bitmap-resource/bitmap-resource.md) 這些檔案會連結、嵌入或烘焙，並作為資源加入  [Substance 3D Designer](https://www.adobe.com/tw/products/substance3d-designer.html) 檔案（SBS）。 只有在圖形中使用，也就是直接或透過節點鏈連接到輸出的點陣圖，才會發佈在 Substance 3D 資產中。 在 Substance 3D 檔案中，點陣圖對檔案大小沒有影響，因為所有點陣圖資源仍儲存在檔案外部。
 
 >[!IMPORTANT]
 >

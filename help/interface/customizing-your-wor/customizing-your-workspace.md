@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/customizing-your-workspace.html"
 breadcrumb-title: ""
 description: 了解如何在 Substance 3D Designer 中自訂您的工作區，以優化您的工作流程與版面配置偏好。
 helpx_creative_field: ""
@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 自訂您的工作空間
 
-本頁介紹在 Adobe Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 使用者介面中排列面板的方法，並利用這些功能來強化您的工作流程。
+本頁介紹在 Adobe Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 使用者介面中排列面板的方法，並利用這些功能來強化您的工作流程。
 
 ## Windows 選單
 

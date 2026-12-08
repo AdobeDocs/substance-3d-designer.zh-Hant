@@ -22,7 +22,7 @@ ht-degree: 0%
 
 | 版本 | 啟動流程 |
 |:-----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Creative Cloud 桌面版（CCD） | 從 CCD 應用程式安裝產品，然後啟動它。 如果您遇到授權問題，請前往以下頁面： [應用程式因訂閱錯誤](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) 無法啟動/ [帳戶、方案與帳單說明](https://helpx.adobe.com/account/individual.html) |
+| Creative Cloud 桌面版（CCD） | 從 CCD 應用程式安裝產品，然後啟動它。 如果您遇到授權問題，請前往以下頁面： [應用程式因訂閱錯誤](https://helpx.adobe.com/tw/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) 無法啟動/ [帳戶、方案與帳單說明](https://helpx.adobe.com/tw/account/individual.html) |
 | 蒸汽 | 直接從您的 Steam 資料庫啟動產品。 |
 | Substance（獨立作品） | 請參閱下方說明的啟用流程。 |
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D Designer 的主要工具列，以存取工作流程中的常用工具與指令。
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ ht-degree: 1%
 | **登入/登出** \* | 允許您登入或登出您的 Adobe 帳戶。 |
 | **主畫面** | 顯示 [「主畫面](../../interface/home-screen/home-screen.md) 」對話方塊。 |
 | **有什麼新意** | 顯示一個畫面，突出顯示 Designer 最新版本新增的功能 |
-| **歡迎畫面** \* | 顯示一個畫面，引導新使用者了解 Designer 的用途及其在 Substance 3D 生態系統中 [的位置](https://helpx.adobe.com/substance-3d.html) |
+| **歡迎畫面** \* | 顯示一個畫面，引導新使用者了解 Designer 的用途及其在 Substance 3D 生態系統中 [的位置](https://helpx.adobe.com/tw/substance-3d.html) |
 | **合作夥伴** | 讓您在 Designer 中存取來自合作夥伴的第三方整合免責聲明與通知。 |
 | **關於 Substance 3D Designer** | 顯示關於應用程式及其元件的資訊，例如版本號。 |
 
-\*：這些選項僅在透過 [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) 安裝的 Designer 版本中提供，該版本需要訂閱 [&#128279;](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)Substance 3D。
+\*：這些選項僅在透過 [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) 安裝的 Designer 版本中提供，該版本需要訂閱 [&#128279;](https://www.adobe.com/tw/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)Substance 3D。

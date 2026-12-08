@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-graph-view/graph-items.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D Designer 中的圖表項目，包括框架、註解、釘腳，以及用於組織圖表的入口節點。
 helpx_creative_field: ""

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource/vector-editing-tools.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/resources/vector-graphics-svg-resource/vector-editing-tools.html"
 breadcrumb-title: ""
 description: 使用向量編輯工具在 Substance 3D Designer 中建立並修改 SVG 圖形，以製作程序化材質。
 helpx_creative_field: ""
@@ -27,7 +27,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[2D 檢視](https://docs.substance3d.com/display/SDDOC/2D+view)面板提供基本的向量編輯工具，讓您能直接在 Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 中手動&#x200B;*建立或編輯向量圖形*。這些工具特別有用，例如快速建立 *遮罩* 或 *圖案*。
+[2D 檢視](https://docs.substance3d.com/display/SDDOC/2D+view)面板提供基本的向量編輯工具，讓您能直接在 Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 中手動&#x200B;*建立或編輯向量圖形*。這些工具特別有用，例如快速建立 *遮罩* 或 *圖案*。
 
 這些工具支援筆輸入。 為了善用手繪顯示器，你可以[先把 2D 檢視](https://docs.substance3d.com/display/SDDOC/2D+view)面板拆下來[&#128279;](https://docs.substance3d.com/display/SDDOC/Customizing+your+workspace)，然後把它放到任何看起來更方便上色的配置中調整大小。
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
 breadcrumb-title: ""
 description: 使用節點對齊工具組織並對齊圖表檢視中的節點，使圖表更乾淨、易讀。
 helpx_creative_field: ""

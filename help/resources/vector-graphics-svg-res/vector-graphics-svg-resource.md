@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/resources/vector-graphics-svg-resource.html"
 breadcrumb-title: ""
 description: 在 Substance 3D Designer 中匯入並使用 SVG 向量圖形作為資源，進行程序化材質的建立。
 helpx_creative_field: ""
@@ -74,7 +74,7 @@ Substance 3D Designer 支援有限類型與功能集的向量圖形，透過 SVG
 
 ### Adobe Illustrator
 
-[只要注意以下選項，Adobe Illustrator](https://www.adobe.com/products/illustrator.html) 能讓你對 SVG 匯出有最大程度的控制。
+[只要注意以下選項，Adobe Illustrator](https://www.adobe.com/tw/products/illustrator.html) 能讓你對 SVG 匯出有最大程度的控制。
 
 * **另存新檔**， *而不是* 「匯出為新檔」！
 * **筆劃** 支援不佳，請用 `Object > Path > Outline Stroke` 以可靠顯示它們。

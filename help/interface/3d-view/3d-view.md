@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/3d-view.html"
 breadcrumb-title: ""
 description: 使用 Substance 3D Designer 中的 3D 檢視來預覽 3D 物件上的材質並測試光照條件。
 helpx_creative_field: ""
@@ -220,7 +220,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 >
 > **TDR（僅限 Windows）**
 > 
-> 此功能要求逾時偵測與恢復（TDR</b>）<b>必須符合我們文件本頁[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)所列建議值，並符合 Designer [技術需求](../../before-you-start/system-requirements/system-requirements.md)中所述。
+> 此功能要求逾時偵測與恢復（TDR</b>）<b>必須符合我們文件本頁[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)所列建議值，並符合 Designer [技術需求](../../before-you-start/system-requirements/system-requirements.md)中所述。
 
 ## 選單列
 
@@ -304,7 +304,7 @@ Designer 預設有幾種不同的 [著色器](../../learning-tutorials/essential
 
 <b>載入定義...： </b>（僅限 OpenGL 渲染器）讓你載入自訂 [的 GLSLFX 著色器。](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) 著色器已加入上述清單中。
 
-<b>重設共用參數：</b> 重設所有在著色器間通用的參數。 例如，在 Rasterizer/GPU 路徑追蹤器與 OpenGL 渲染器之間切換時，Adobe 標準材質[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中的多個參數值會被帶入。
+<b>重設共用參數：</b> 重設所有在著色器間通用的參數。 例如，在 Rasterizer/GPU 路徑追蹤器與 OpenGL 渲染器之間切換時，Adobe 標準材質[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中的多個參數值會被帶入。
 
 <b>重新命名：</b> 變更此素材的標籤。
 

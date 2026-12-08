@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/link-creation-modes.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-graph-view/link-creation-modes.html"
 breadcrumb-title: ""
 description: 了解 Substance 3D Designer 圖形檢視中的連結建立模式，以有效連接節點。
 helpx_creative_field: ""

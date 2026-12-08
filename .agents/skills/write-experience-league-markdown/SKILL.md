@@ -1,7 +1,7 @@
 ---
 name: write-experience-league-markdown
 description: |
-  撰寫 Adobe Experience League 上發佈的 Markdown 內容時，相關語法規則、自訂擴充功能與陷阱。 在此儲存庫（或其他 Experience League 內容庫）中建立或編輯任何說明/頁面時，請使用此技能——包括標題、連結、圖片、表格、備註/警示區塊、UICONTROL/DNL 標籤、影片嵌入、錨點，以及已知的渲染陷阱。 資料來源：https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+  撰寫 Adobe Experience League 上發佈的 Markdown 內容時，相關語法規則、自訂擴充功能與陷阱。 在此儲存庫（或其他 Experience League 內容庫）中建立或編輯任何說明/頁面時，請使用此技能——包括標題、連結、圖片、表格、備註/警示區塊、UICONTROL/DNL 標籤、影片嵌入、錨點，以及已知的渲染陷阱。 資料來源：https://experienceleague.adobe.com/zh-hant/docs/contributor/contributor-guide/writing-essentials/markdown
 source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
 source-wordcount: '1265'

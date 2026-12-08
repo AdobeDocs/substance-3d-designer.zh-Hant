@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/manage-parameters.html"
 breadcrumb-title: ""
 description: 了解如何在 Substance 合成圖表中管理與組織參數，以更好地組織工作流程。
 helpx_creative_field: ""

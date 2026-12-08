@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/home-screen.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/home-screen.html"
 breadcrumb-title: ""
 description: 使用 Substance 3D Designer 的主畫面來存取最近的專案、範本與學習資源。
 helpx_creative_field: ""
@@ -90,7 +90,7 @@ ht-degree: 0%
 
 * **關於 Designer：** 顯示關於 Designer 畫面（見上文）
 * **線上文件：** 開啟此文件的 [網頁](../../home/home.md)
-* **網站：** 開啟 Substance 3D Designer [產品頁面的網頁](https://www.adobe.com/products/substance3d-designer.html)
+* **網站：** 開啟 Substance 3D Designer [產品頁面的網頁](https://www.adobe.com/tw/products/substance3d-designer.html)
 * **論壇：** 開啟 Substance 3D Designer [支援社群的網頁](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions)
 * **社群資產：** 開啟 Substance 3D [社群資產的網頁](https://substance3d.adobe.com/community-assets/)
 

@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] 了解我們如何在不公開或納入目錄的情況下，進行頁面即時測試：
   - 頁面：新增至 `hold: true` 前言
   - 目錄：在目錄項目上新增 `{hide-from-toc}` 標籤
-- [X] 探索樣本清單的篩選選項：Microsite？ （[範例](https://experienceleague.adobe.com/en/tools/campaign-error-codes)）
+- [X] 探索樣本清單的篩選選項：Microsite？ （[範例](https://experienceleague.adobe.com/zh-hant/tools/campaign-error-codes)）
   - 評估是否擁有應用程式內的資料庫
 - [ ] 自動化建立範例項目
   - [ ] 從檔案（JSON、YAML 等）導入元資料 --> 使用 SBS 資訊（如有圖形屬性 + 元資料則使用）

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
 breadcrumb-title: ""
 description: 使用混合節點，利用各種混合模式將兩個材質混合在一起，以創造合成效果。
 helpx_creative_field: ""
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 使用指定的混合模式及可選遮色片將兩張影像合併。
 
-它是所有 Atomic 節點中最有用的節點，幾乎你在 Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 裡建立的任何圖形都會利用這個節點。
+它是所有 Atomic 節點中最有用的節點，幾乎你在 Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 裡建立的任何圖形都會利用這個節點。
 
 </td>
 </tr>
@@ -45,7 +45,7 @@ ht-degree: 0%
 </tr>
 </table>
 
-它的功能類似於在 Substance 3D Painter[&#128279;](https://www.adobe.com/products/substance3d-painter.html) 或 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html) 中，兩個層層彼此相疊，並依照你在頂層設定的混合模式混合。
+它的功能類似於在 Substance 3D Painter[&#128279;](https://www.adobe.com/tw/products/substance3d-painter.html) 或 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html) 中，兩個層層彼此相疊，並依照你在頂層設定的混合模式混合。
 
 >[!TIP]
 >

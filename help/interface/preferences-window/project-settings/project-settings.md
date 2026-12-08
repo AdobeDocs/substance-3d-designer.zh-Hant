@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window/project-settings.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/preferences-window/project-settings.html"
 breadcrumb-title: ""
 description: 在 Substance 3D Designer 偏好設定中設定專案，以自訂預設專案行為。
 helpx_creative_field: ""
@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # 專案設定
 
-本頁介紹 <b>Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 中的專案設定</b>，以及其中包含的設定。
+本頁介紹 <b>Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 中的專案設定</b>，以及其中包含的設定。
 
 Substance 3D Designer 允許您為每個專案&#x200B;*建立偏好設定*，並在多個工作站間共享。這些偏好設定可在偏好設定[&#128279;](../../../interface/preferences-window/preferences-window.md)視窗的專案</b>標籤中找到<b>。
 
@@ -95,8 +95,8 @@ Substance 3D Designer 允許您為每個專案&#x200B;*建立偏好設定*，並
 | <b>預設資源名稱</b> | 此設定允許您設定將用於輸出影像檔案的預設 **命名範本** 。 烘焙視窗中可用的[別名也可以在此使用（例如 *$（mesh）、**$（bakername）、**$（udim）、**$（custom）*）預設&#x200B;<br><br>*：$（mesh）\_$（bakername）](../../../bakers/bakers.md)* |
 | <b>預設預設</b> | 開啟[烘焙視窗](../../../bakers/bakers.md)時，你可以先設定&#x200B;**&#x200B;**&#x200B;好特定的烘焙工具和設定，透過此選項指向預設&#x200B;*的 JSON* 檔案。此檔案可依照您的需求&#x200B;<br><br>*設定完成後，從烘焙視窗匯出 預設：無* |
 | <b>名稱篩選模式</b> | 場景物件名稱應用於匹配低多邊形與高多邊形場景物件：<ul data-preserve-html="true"> <li data-preserve-html="true">幾何名稱：使用網格幾何物件的名稱</li> <li data-preserve-html="true">父名稱（舊有）：使用網格幾何物件的父名稱（與 Designer 14.1 及以下版本相同）</li> </ul>*預設：幾何名稱* |
-| <b>資源名稱巨集</b> | 你可以為每個烘焙師[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)使用自己的字串，而不是使用 *$（bakername）* 別名。當  ***$（custom）*** 別名被用於輸出影像名稱時，該別名會被列表中該 baker 的字串取代。 如果清單中對應烘焙師的儲存格留空，*則該烘焙器不會*&#x200B;替換 $（custom）*別名*。範例：指派給「Curvature Map From Mesh」烘焙工具的「c-mesh」值會自動將 t\_mymesh\_&#x200B;**$（custom）***重新命名*為 *t\_mymesh\_&#x200B;**c-mesh***，以供僅&#x200B;*<br><br>*&#x200B;從網格曲率烘焙器&#x200B;*輸出時使用預設：無* |
-| <b>子網格名稱篩選器</b> | 在烘焙工具[&#128279;](../../../bakers/bakers.md)中使用&#x200B;**[「依名稱**&#x200B;匹配」選項時，若網格的低畫質與高解析度版本中定義後綴&#x200B;***前**&#x200B;的部分名稱相同*，則該部分會&#x200B;*被*&#x200B;匹配。此設定允許您設定符合特定工作流程的自訂後綴。 網格中的部分相匹配，可以讓光線在烘焙作業中忽略不需要的幾何形狀。範例：body.fbx 網格中的 *body-torso&#x200B;**\\_low*** 物件，若這些物件存在&#x200B;*於這些網格中，則會與 body\_high.fbx* *中的* body-torso **\\_high***物件相匹配*。**預設：\_low（低多邊形網格）/ \_high（高多邊形網格）*同樣地，**&#x200B;**對於網格中名稱包含該定義**&#x200B;後綴&#x200B;**的部分，也可以*選擇性忽略背面;對於包含**&#x200B;忽略背面的烘焙工具](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)，也可以選擇性忽略*背面* *選項 預設：\_ignorebf *<br><br>*注意：*忽略背面與低/高多邊形網格後綴可*任意組合*（例如*身體軀幹\_low\_ignorebf*）<br><br>*** |
+| <b>資源名稱巨集</b> | 你可以為每個烘焙師[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/bakers-settings)使用自己的字串，而不是使用 *$（bakername）* 別名。當  ***$（custom）*** 別名被用於輸出影像名稱時，該別名會被列表中該 baker 的字串取代。 如果清單中對應烘焙師的儲存格留空，*則該烘焙器不會*&#x200B;替換 $（custom）*別名*。範例：指派給「Curvature Map From Mesh」烘焙工具的「c-mesh」值會自動將 t\_mymesh\_&#x200B;**$（custom）***重新命名*為 *t\_mymesh\_&#x200B;**c-mesh***，以供僅&#x200B;*<br><br>*&#x200B;從網格曲率烘焙器&#x200B;*輸出時使用預設：無* |
+| <b>子網格名稱篩選器</b> | 在烘焙工具[&#128279;](../../../bakers/bakers.md)中使用&#x200B;**[「依名稱**&#x200B;匹配」選項時，若網格的低畫質與高解析度版本中定義後綴&#x200B;***前**&#x200B;的部分名稱相同*，則該部分會&#x200B;*被*&#x200B;匹配。此設定允許您設定符合特定工作流程的自訂後綴。 網格中的部分相匹配，可以讓光線在烘焙作業中忽略不需要的幾何形狀。範例：body.fbx 網格中的 *body-torso&#x200B;**\\_low*** 物件，若這些物件存在&#x200B;*於這些網格中，則會與 body\_high.fbx* *中的* body-torso **\\_high***物件相匹配*。**預設：\_low（低多邊形網格）/ \_high（高多邊形網格）*同樣地，**&#x200B;**對於網格中名稱包含該定義**&#x200B;後綴&#x200B;**的部分，也可以*選擇性忽略背面;對於包含**&#x200B;忽略背面的烘焙工具](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/bakers-settings)，也可以選擇性忽略*背面* *選項 預設：\_ignorebf *<br><br>*注意：*忽略背面與低/高多邊形網格後綴可*任意組合*（例如*身體軀幹\_low\_ignorebf*）<br><br>*** |
 
 ### 色彩管理
 

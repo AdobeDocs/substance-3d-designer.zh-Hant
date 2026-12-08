@@ -66,7 +66,7 @@ user-guide-title: ""
 
 * 英語是真實的來源;其他所有語言都是從英語翻譯而來。
 * 所有指向其他文件頁面的連結必須為 **相對** 連結;所有指向外部資源的連結必須為 **絕對** 連結。
-* 內容以 GitHub 風格的 Markdown 撰寫，並搭配 Experience League 自訂擴充功能/陷阱，詳見 [此](https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown)處。 在編輯頁面`help/`前先閱讀`.agents/skills/write-experience-league-markdown/SKILL.md`;同時也閱讀`.agents/skills/generate-node-documentation/SKILL.md`節點參考變更。
+* 內容以 GitHub 風格的 Markdown 撰寫，並搭配 Experience League 自訂擴充功能/陷阱，詳見 [此](https://experienceleague.adobe.com/zh-hant/docs/contributor/contributor-guide/writing-essentials/markdown)處。 在編輯頁面`help/`前先閱讀`.agents/skills/write-experience-league-markdown/SKILL.md`;同時也閱讀`.agents/skills/generate-node-documentation/SKILL.md`節點參考變更。
 * 每一次提交的變更都會經過自動化的 lint 檢查和 CI 中的連結驗證（見下文）——在判斷規則適用或連結需要修正之前，先檢查`markdownlint_custom.json`&#x200B;`linkcheckexclude.json`並確認。
 
 ## 驗證/配置範圍

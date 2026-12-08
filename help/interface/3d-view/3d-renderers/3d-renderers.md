@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/3d-renderers.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/3d-view/3d-renderers.html"
 breadcrumb-title: ""
 description: 在 3D 檢視中選擇點陣化渲染器與路徑追蹤渲染器，以獲得不同的預覽品質與效能。
 helpx_creative_field: ""
@@ -176,7 +176,7 @@ Adobe 標準化的著色器。 確保所有 Adobe Substance 3D 應用程式之�
 
 <b>Tesselation + Displacement</b> - 將幾何體細分，並沿其法線排列頂點。
 
-Adobe 標準教材在本節[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)文件中有詳細說明。
+Adobe 標準教材在本節[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/general-knowledge/asm/adobe-standard-material)文件中有詳細說明。
 
 +++
 

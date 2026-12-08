@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ![處理 3D 場景](working-with-3d-scenes.resources/workingWith3DScenes.png "處理 3D 場景"){zoomable="yes"}
 
-Designer 讓你載入 [3D 場景](../../essentials/glossary/glossary.md#0-9) ，在情境中處理材質。 您可以在此[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到支援的 3D 場景檔案格式清單。
+Designer 讓你載入 [3D 場景](../../essentials/glossary/glossary.md#0-9) ，在情境中處理材質。 您可以在此[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到支援的 3D 場景檔案格式清單。
 
 在情境中工作涉及 [覆](overriding-scene-materials/overriding-scene-materials.md) 寫場景中的 [某個材質](../../essentials/glossary/glossary.md#m) ，以 Designer 撰寫的材質取代它。\
 你可以從頭開始，使用 Designer 中可用的任何 Substance 圖表範本，或 [從 3D 場景的材質中擷取數值與紋理](extracting-materials/extracting-materials.md) 作為起點。

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/bakers.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/bakers.html"
 breadcrumb-title: ""
 description: 了解如何使用 Substance 3D Designer 的烘焙工具，將基於網格的資訊計算到貼圖檔案中。
 helpx_creative_field: ""
@@ -22,7 +22,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 想了解更多烘焙資訊，請參考 [烘焙說明](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home)。
+> 想了解更多烘焙資訊，請參考 [烘焙說明](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/home)。
 
 <table>
 <tr style="border: 0;">
@@ -91,13 +91,13 @@ ht-degree: 0%
 
 ### 高解析度網格
 
-此面板控制高多邊形網格清單及相關設定。 請參閱 [常見參數](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/common-parameters) 以取得更多資訊。
+此面板控制高多邊形網格清單及相關設定。 請參閱 [常見參數](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/common-parameters) 以取得更多資訊。
 
 ![高解析度網格](bakers.resources/sd-high.png "高解析度網格")
 
 ### 預設值
 
-請參閱 [常見參數](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/common-parameters) 以取得更多資訊。
+請參閱 [常見參數](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/common-parameters) 以取得更多資訊。
 
 ![預設值](bakers.resources/sd-default-values.png "預設值")
 
@@ -114,6 +114,6 @@ Bakers **渲染清單** 是你可以選擇要產生哪種烘焙材質的地方�
 
 點擊清單中的烘焙器時，烘焙者參數檢視會更新其特定參數。
 
-欲了解更多具體參數，請參閱： [Bakers 設定](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)。
+欲了解更多具體參數，請參閱： [Bakers 設定](https://experienceleague.adobe.com/zh-hant/docs/substance-3d/bakers/bakers-settings/bakers-settings)。
 
 ![Bakers 渲染清單](bakers.resources/sd-baker-list.png "Bakers 渲染清單")

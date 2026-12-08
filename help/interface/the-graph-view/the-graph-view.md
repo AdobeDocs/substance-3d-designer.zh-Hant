@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/interface/the-graph-view.html"
 breadcrumb-title: ""
 description: 了解如何使用 Substance 3D Designer 中的圖表檢視來建立與編輯基於節點的材質圖表。
 helpx_creative_field: ""
@@ -20,7 +20,7 @@ ht-degree: 0%
 
 本頁呈現 Substance 3D Designer 的圖形檢視底座。
 
-圖表檢視是 Substance 3D Designer[&#128279;](https://www.adobe.com/products/substance3d-designer.html) 的主要視窗，您可以在此編輯與編輯圖表。圖表檢視有兩個主要區域：頂部的工具列，方便快速存取特定功能;以及實際放置節點的圖形區域。
+圖表檢視是 Substance 3D Designer[&#128279;](https://www.adobe.com/tw/products/substance3d-designer.html) 的主要視窗，您可以在此編輯與編輯圖表。圖表檢視有兩個主要區域：頂部的工具列，方便快速存取特定功能;以及實際放置節點的圖形區域。
 
 圖形檢視適用於所有圖形類型，但在 Substance 圖表[&#128279;](../../compositing-graphs/substance-compositing-graphs.md)、[函數圖表](../../function-graphs/function-graphs.md)與 [FX-Map 圖表](../../function-graphs/fxmaps/fxmaps.md)之間略有差異，主要出現在工具列區域。
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/axf-appearance-exchange-format.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-designer/resources/axf-appearance-exchange-format.html"
 breadcrumb-title: ""
 description: 了解如何在 Substance 3D Designer 中匯入並使用 AxF 外觀交換格式資源來匯入材質。
 helpx_creative_field: ""
@@ -142,7 +142,7 @@ AxF 檔案匯入工作流程可從以下兩種方法之一啟動：
 目前有兩種類型的 Substance 圖表範本可供選擇：
 
 <b>AxF 到 Metallic Roughness</b> 和 <b>AxF to Specular Glossiness</b> 是 *轉換* 模板，讓你能將 AxF 材質映射到標準 PBR 模型。\
-這些素材可以搭配預設的 3D View 著色器使用，並與 Designer、 [Sampler](https://www.adobe.com/products/substance3d-sampler.html) 中產生的其他 PBR 材質，或從我們的 [3D 資產](https://substance3d.adobe.com/assets/) 庫取得的素材結合使用。
+這些素材可以搭配預設的 3D View 著色器使用，並與 Designer、 [Sampler](https://www.adobe.com/tw/products/substance3d-sampler.html) 中產生的其他 PBR 材質，或從我們的 [3D 資產](https://substance3d.adobe.com/assets/) 庫取得的素材結合使用。
 
 <b>AxF to AxF</b> 是一個 *直通* 範本，讓你能在原地編輯 AxF 材質，並將這些變更匯出為現有 AxF 檔案中的新圖層。 請參閱下方「匯出 AxF 檔案」以了解更多。
 
