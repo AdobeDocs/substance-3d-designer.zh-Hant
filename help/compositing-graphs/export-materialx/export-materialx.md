@@ -19,7 +19,7 @@ Designer 可以將 Substance 圖表的輸出匯出成 MaterialX 檔案。
 MaterialX 是一個標準，用來描述表面或體積的外觀，以可攜式、可交換的格式呈現，供 3D 渲染器用於著色。\
 外觀由一個具有標準節點庫的圖形定義，該庫可展開。
 
-它採用 XML](../../learning-tutorials/essentials/glossary/glossary.md#x) 格式，[並支援多種應用程式與渲染器，包括 Autodesk Maya、Pixar RenderMan 和 NVIDIA Omniverse。
+它採用 XML[&#128279;](../../learning-tutorials/essentials/glossary/glossary.md#x) 格式，並支援多種應用程式與渲染器，包括 Autodesk Maya、Pixar RenderMan 和 NVIDIA Omniverse。
 
 了解更多： [官方網站](https://materialx.org/)
 
@@ -130,7 +130,7 @@ MaterialX 是一個標準，用來描述表面或體積的外觀，以可攜式�
 如果輸出 *沒有* 支援的使用方式，該輸出將完全不存在於匯出的 MaterialX 檔案中。
 
 如果多個輸出使用 *相同* ，只有 *第一個* 輸出會連接到匯出的 MaterialX 檔案中對應的屬性。\
-輸出的順序在圖屬性](../graph-parameters/graph-parameters.md#outputs)中定義[。
+輸出的順序在圖屬性[&#128279;](../graph-parameters/graph-parameters.md#outputs)中定義。
 
 ### 價值類型
 
