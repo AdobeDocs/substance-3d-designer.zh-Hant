@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 匯入 Illustrator 檔案
 description: 設計師>資源>匯入 Illustrator 檔案
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator 檔案圖示">
+![Illustrator 檔案圖示](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer 支援將 Adobe Illustrator 檔案（`.ai`）的畫板擷取成 [點陣圖資源](../../resources/bitmap-resource/bitmap-resource.md)。
 
-[畫板](https://helpx.adobe.com/tw/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) 是 Illustrator 檔案中的各個畫布。 每個畫板都被擷取成獨立的點陣圖資源。
+[畫板](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) 是 Illustrator 檔案中的各個畫布。 每個畫板都被擷取成獨立的點陣圖資源。
 
 </td>
 </tr>
