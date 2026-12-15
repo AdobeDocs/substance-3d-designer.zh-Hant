@@ -1,9 +1,9 @@
 ---
 title: 匯出至 MaterialX
 description: Designer > Substance 合成圖>匯出至 MaterialX
-source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
+source-git-commit: 6f3e9950e0e1c167d959d40cd07d9994c03c0f8a
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1372'
 ht-degree: 0%
 ---
 
@@ -19,7 +19,7 @@ Designer 可以將 Substance 圖表的輸出匯出成 MaterialX 檔案。
 MaterialX 是一個標準，用來描述表面或體積的外觀，以可攜式、可交換的格式呈現，供 3D 渲染器用於著色。\
 外觀由一個具有標準節點庫的圖形定義，該庫可展開。
 
-它採用 XML[&#128279;](../../learning-tutorials/essentials/glossary/glossary.md#x) 格式，並支援多種應用程式與渲染器，包括 Autodesk Maya、Pixar RenderMan 和 NVIDIA Omniverse。
+它採用 XML](../../learning-tutorials/essentials/glossary/glossary.md#x) 格式，[並支援多種應用程式與渲染器，包括 Autodesk Maya、Pixar RenderMan 和 NVIDIA Omniverse。
 
 了解更多： [官方網站](https://materialx.org/)
 
@@ -130,7 +130,7 @@ MaterialX 是一個標準，用來描述表面或體積的外觀，以可攜式�
 如果輸出 *沒有* 支援的使用方式，該輸出將完全不存在於匯出的 MaterialX 檔案中。
 
 如果多個輸出使用 *相同* ，只有 *第一個* 輸出會連接到匯出的 MaterialX 檔案中對應的屬性。\
-輸出的順序在圖屬性[&#128279;](../graph-parameters/graph-parameters.md#outputs)中定義。
+輸出的順序在圖屬性](../graph-parameters/graph-parameters.md#outputs)中定義[。
 
 ### 價值類型
 
@@ -164,30 +164,39 @@ MaterialX 是一個標準，用來描述表面或體積的外觀，以可攜式�
 
 Designer 使用 MaterialX **版本 1.38**。
 
-材料是以一個「材質」 `surfacematerial` 定義，並以「表面」 `surfaceshader` 作為輸入。\
-那個著色器有一個專用 `SurfaceGraph` 的輸入，裡面包含匯出的輸出。
+材料定義在 `surfaceshader` 根元素的 `surfacematerial` 分支中。
+
+該分支使用 `SurfaceShader_ND_open_pbr_surface_surfaceshader` 節點來描述 OpenPBR 素材。\
+位移定義在同一根元素的專用`displacementshader`分支中，詳[見下文](#displacement)。`surfacematerial`
+
++++ 表面材料根範例
+
+```
+<surfacematerial name="Material" type="material">
+  <input name="surfaceshader" type="surfaceshader" nodename="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+  <input name="displacementshader" type="displacementshader" nodename="geometry_height_displacement" />
+</surfacematerial>
+```
+
++++
 
 ### 紋理與明暗
 
-對於每個圖形輸出，會加入 `surfaceshader` an`input`，並依據材料特性進行型別。
+圖的輸出會依據其 [使用](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md#attributes)方式與該節點的輸入相連。 （請參閱 [此頁面](../../interface/3d-view/material-properties/material-properties.md#openpbr) 以了解使用與 OpenPBR 材料屬性之間的對應列表。）
 
 如果圖形輸出附有&#x200B;*紋理*，該輸入會連接到子圖中的`SurfaceShader_ND_open_pbr_surface_surfaceshader`一個`UsdUVTexture`節點，該子圖會參考該紋理。
 
 +++ 材質輸入範例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_color" type="color3" output="base_color_rgb" nodegraph="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_color" type="color3" output="rgb" nodename="base_color_ImageTexture" />
+  <input name="base_metalness" type="float" output="r" nodename="base_metalness_ImageTexture" />
+  <input name="geometry_coat_tangent" type="vector3" nodename="geometry_coat_tangent_tangentmap" />
+  <input name="geometry_normal" type="vector3" nodename="geometry_normal_normalmap" />
+  <input name="geometry_tangent" type="vector3" nodename="geometry_tangent_tangentmap" />
+  <input name="specular_roughness" type="float" output="r" nodename="specular_roughness_ImageTexture" />
 </open_pbr_surface>
-<nodegraph name="SurfaceShader_ND_open_pbr_surface_surfaceshader">
-<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-    <input name="file" type="filename" value="openpbr_coat/baseColor.png" />
-    <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
-</UsdUVTexture>
-<geompropvalue name="base_color_PrimvarReader" type="vector2" nodedef="ND_geompropvalue_vector2">
-    <input name="geomprop" type="string" value="st" />
-</geompropvalue>
-<output name="base_color_rgb" type="color3" output="rgb" nodename="base_color_ImageTexture" />
 ```
 
 +++
@@ -197,8 +206,9 @@ Designer 使用 MaterialX **版本 1.38**。
 +++ 值輸入範例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_metalness" type="float" value="0.65" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_metalness" type="float" value="0.65" />
+  <input name="geometry_coat_normal" type="vector3" value="0.5, 0.5, 1" />
 </open_pbr_surface>
 ```
 
@@ -206,41 +216,50 @@ Designer 使用 MaterialX **版本 1.38**。
 
 ### 置換
 
-如果一個圖形有輸出，其 `height` 值是 *紋理*，則「材質」 `surfacematerial` 會有額外的「幾何」 `displacementshader` 輸入。\
-那個著色器有一個專用 `DisplacementGraph` 的輸入，裡面包含匯出的輸出和使用情況 `height` 。
+如果一個圖形有輸出，且 `height` 其值為 *紋理*，「材質」 `surfacematerial` 會用其 `displacementshader` 輸入來描述位移。
 
-+++ DisplacementGraph 範例
+該輸入連接至 `geometry_height_displacement` 一個節點（定義： `ND_displacement_float`），該節點提供圖形的 **高度** （usage：`height`）與 **高度刻度** （usage： `heightScale`）輸出。
+這些輸出分別連接到節點 `displacement` 的 `scale` 輸入端。
+
++++ 位移輸入範例
 
 ```
-  <displacement name="Geometry" type="displacementshader" nodedef="ND_displacement_float">
-    <input name="displacement" type="float" output="displacement_out" nodegraph="DisplacementGraph" />
-  </displacement>
-  <nodegraph name="DisplacementGraph">
-    <subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
-      <input name="in2" type="float" value="0.5" />
-      <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
-    </subtract>
-    <UsdUVTexture name="geometry_height_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-      <input name="file" type="filename" value="openpbr_coat/height.png" />
-      <input name="st" type="vector2" nodename="geometry_height_Place2d" />
-    </UsdUVTexture>
-    <place2d name="geometry_height_Place2d" type="vector2" nodedef="ND_place2d_vector2">
-      <input name="offset" type="vector2" value="0, 0" />
-      <input name="pivot" type="vector2" value="0, 0" />
-      <input name="rotate" type="float" value="0" />
-      <input name="scale" type="vector2" value="1, 1" />
-      <input name="texcoord" type="vector2" nodename="geometry_height_PrimvarReader" />
-    </place2d>
-    <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
-    <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
-  </nodegraph>
+<displacement name="geometry_height_displacement" type="displacementshader" nodedef="ND_displacement_float">
+  <input name="displacement" type="float" nodename="geometry_height_subtract" />
+  <input name="scale" type="float" value="2.5" />
+</displacement>
 ```
 
 +++
 
->[!NOTE]
+`displacement`輸入（高度紋理）連接到一個`geometry_height_subtract`節點（定義：`ND_subtract_float`），該節點會將圖形的&#x200B;**高度等級**（usage：`heightLevel`）輸出減去到高度紋理上。
+如果圖形中沒有該用法的輸出，則使用預設值 0.5。
+
++++ 高度減法範例
+
+```
+<subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
+  <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
+  <input name="in2" type="float" value="0.5" />
+</subtract>
+```
+
++++
+
+>[!INFO]
+> 
+> 只要圖表中有「Height」輸出， `displacementshader` 分支就會存在於 MaterialX 檔案中。
+> 
+> 然而，匯出位移時並非必須&#x200B;*使用「高度比例」與「高度等級」的輸出*。\
+> 在這些情況下，預設值 1.0 與 0.5 將分別使用：
 >
->用來控制位移效果強度的材質 `Height scale` 屬性目前尚未匯出至 MaterialX，詳見 [下方的限制](#limitations) 。
+> * 圖中沒有輸出為 `heightScale` / `heightLevel` 使用量的項目。
+> * 圖中包含預期使用量的輸出，但其值為 *貼圖，目前不支援貼圖*。
+
+以下是一個圖輸出透過 、 `heightScale`及 `heightLevel` 使用法明確設定位移設定`height`的範例：
+
+![materialx-export-height-outputs.png](export-materialx.resources/materialx-export-height-outputs.png){align="center" width="80%" zoomable="yes"}\
+*請注意 `heightScale` ，使用量是設定在「高度刻度」輸出上。*
 
 ### 色彩管理
 
@@ -293,11 +312,3 @@ Designer 使用 MaterialX **版本 1.38**。
 |:--|:--|:--|:--|
 | **遺產** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
 | **OCIO** | 從設定檔 | `raw` | 從設定檔 |
-
-
-### 限制
-
-**高度比例尺**
-
-如果圖表定義了使用法的`heightScale`輸出，Designer 目前無法將此值匯出到「Geometry」`displacementshader`的輸入。`scale`\
-因此，目前應在檔案中手動設定此值，或在使用該檔案的 MaterialX 圖形編輯器中設定。
