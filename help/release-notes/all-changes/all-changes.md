@@ -10,15 +10,35 @@ helpx_tags: ""
 title: 所有變更
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # 所有變更
 
 ## 版本 16
+
+### 16.1.1
+
+*（2026年12月15日發行）*
+
+**補充：**
+
+* [引擎]將 Substance Engine 更新至 9.8.0 版本
+* [匯出]&#x200B;[MaterialX]將匯出的圖形結構扁平化，以簡化在第三方應用程式中的編輯
+
+**已修正：**
+
+* [3D 檢視]&#x200B;[MacOS]使用光柵化器或 GPU 路徑追蹤器更新材質時發生記憶體洩漏
+* [匯出]&#x200B;[MaterialX]匯出的位移圖中缺少高度刻度輸出
+* [匯出]&#x200B;[MaterialX]法線貼圖節點使用錯誤的輸入類型
+* [資料庫]Illustrator 畫板僅在原始檔案匯入封包後才會出現
+* [資料庫]對於包含某些非標準 Unicode 字元的檔名，縮圖不會自動重新整理
+* [屬性]連續編輯以列舉參數於圖實例時，不會單獨記錄在復原歷史中
+* [資源]無法匯入檔名中帶有特殊字元的 Photoshop 檔案
+* [資源]無法匯入檔名中帶有特殊字元的 Illustrator 檔案
 
 ### 16.1.0
 
