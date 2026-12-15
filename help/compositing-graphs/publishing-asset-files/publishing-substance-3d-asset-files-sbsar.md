@@ -20,7 +20,7 @@ ht-degree: 0%
 
 本頁說明 Substance 3D Designer 如何將套件發佈為 <b>Substance 3D 資產</b> 檔案，這是一種帶有 <b>SBSAR</b> 副檔名的特殊檔案格式，適用於 Substance 生態系統及其他支援它的應用程式。
 
-通常使用 Substance 的 3D 資產比點陣圖更好，因為它更靈活且輕巧。 如果你是在 Substance 3D Painter、Sampler](https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/home) 或 [Player](https://helpx.adobe.com/substance-3d-player/home.html) 中使用它們，使用[「傳送至...」會更快。功能](../../interface/the-explorer-window/send-to-interoperability/send-to-interoperability.md)。 [](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/home)[
+通常使用 Substance 的 3D 資產比點陣圖更好，因為它更靈活且輕巧。 如果你是在 Substance 3D Painter、Sampler[&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/home) 或 [Player](https://helpx.adobe.com/substance-3d-player/home.html) 中使用它們，使用[「傳送至...」會更快。功能](../../interface/the-explorer-window/send-to-interoperability/send-to-interoperability.md)。 [&#128279;](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/home)
 
 ![簡化](publishing-substance-3d-asset-files-sbsar.resources/exportflow.png "發佈 SBSAR 檔案 簡化發佈 SBSAR 檔案")
 
@@ -32,7 +32,7 @@ ht-degree: 0%
 * 已發佈的套件完全獨立<b></b>：所有所需資源都嵌入於檔案中。這代表它們比 SBS 檔案更容易分享。
 * Substance 3D 資產的輸出可以完全動態</b>呈現<b>。[解析度不設定;可修改曝光參數。](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) 然而，已無法編輯圖表。
 * Substance 3D 資產可在 Designer 之外使用，無論是在所有 Adobe Substance 3D 產品、Adobe Dimension 以及任何具備 [Substance 整合的](https://experienceleague.adobe.com/en/docs/substance-3d/ecosystem/home)應用程式中。
-* 出版和匯出](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)是不同的[，務必清楚了解兩者的差異。
+* 出版和匯出[&#128279;](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)是不同的，務必清楚了解兩者的差異。
 
 ## 準備發佈
 
@@ -41,8 +41,8 @@ ht-degree: 0%
 * 確保圖形解析度（[輸出大小](../../compositing-graphs/output-size/output-size.md)）設定為&#x200B;*「相對於父[*&#x200B;繼承」方法](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)，這表示解析度是動態的，可以即時變更。
 * 請確保 [圖表輸出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 已正確設定，包含名稱、標籤及使用標籤。
 * 請確保 [參數（如有需要）已正確](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)組織並命名。
-* 如果圖表描述某種材料，請將其材料模型](../graph-parameters/graph-parameters.md)屬性設[為該材料的模型。
-* 請確保所有 Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點的輸出大小](../../compositing-graphs/output-size/output-size.md)屬性都設定為 *Absolute [* 繼承方法](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)。[[若非如此，其參考 [的 Bitmap 資源](../../resources/bitmap-resource/bitmap-resource.md) 會在已發佈的 Substance 3D 資產檔案中以預設 <b>的 256\*256</b> 解析度儲存，這會影響*&#x200B;一個或多個輸出的品質* 。
+* 如果圖表描述某種材料，請將其材料模型[&#128279;](../graph-parameters/graph-parameters.md)屬性設為該材料的模型。
+* 請確保所有 Bitmap[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 節點的輸出大小[&#128279;](../../compositing-graphs/output-size/output-size.md)屬性都設定為 *Absolute [* 繼承方法](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)。若非如此，其參考 [的 Bitmap 資源](../../resources/bitmap-resource/bitmap-resource.md) 會在已發佈的 Substance 3D 資產檔案中以預設 <b>的 256\*256</b> 解析度儲存，這會影響*&#x200B;一個或多個輸出的品質* 。
 * 如果套件中存在不應該在 Designer 以外可用的圖表（例如僅在特定情境下運作的輔助或「工具」子圖），請將它們設定為隱藏在其屬性中。 請見下文。
 
 ## 出版方法
@@ -150,5 +150,5 @@ ht-degree: 0%
 
 * 已發佈的 Substance 3D 資產套件是一種單向檔案格式。 你無法將 Substance 3D 資產「反編譯」回 Substance 3D 檔案（SBS）。 唯一能「編輯」Substance 3D 資產的方法，就是編輯原始的 Substance 3D 檔案。 你仍然可以將 Substance 3D 資產套件內容作為新 Substance 圖表中的節點使用（開啟並拖放），所以這並不是很大的限制。
 * Substance 3D 資產檔案有版本可推斷相容性。 核心 Substance 引擎會不時更新，加入新功能。 使用這些功能的套件需要被支援這些新功能的應用程式讀取。 這並非所有 Substance 應用程式的問題，因為它們都是同時更新的，但外掛與整合的相容性延遲可能會較長。\
-  請使用專案偏好設定](../../interface/preferences-window/project-settings/project-settings.md)中的 [Substance Engine 相容性顯示選項來追蹤任何潛在問題。
+  請使用專案偏好設定[&#128279;](../../interface/preferences-window/project-settings/project-settings.md)中的 Substance Engine 相容性顯示選項來追蹤任何潛在問題。
 * 部分暴露的參數——例如 *靜態* 參數——一旦圖表作為 Substance 3D 資產的一部分發佈，就會被 *隱藏* 。 請參閱[「暴露參數](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」頁面的[限制](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)章節，了解這些參數的清單並進一步了解靜態參數的一般性。
