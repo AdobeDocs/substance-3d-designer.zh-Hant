@@ -10,15 +10,24 @@ helpx_tags: ""
 title: 所有變更
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # 所有變更
 
 ## 版本 16
+
+### 16.1.2
+
+*（2026年12月18日發行）*
+
+**已修正：**
+
+* [圖形]在「屬性」中編輯圖形類型與材料模型屬性時，無法正確儲存
+* [圖表]在約有 50 個或以上可見節點的函數圖表中進行平移或放大時，幀率會降低
 
 ### 16.1.1
 
